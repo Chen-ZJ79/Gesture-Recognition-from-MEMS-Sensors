@@ -1,3 +1,448 @@
+# import os
+# import argparse
+# import time
+# import random
+# import torch
+# import numpy as np
+# import torch.nn as nn
+# import torch.nn.functional as F
+# import torch.optim as optim
+# from torch.utils.data import DataLoader
+# from sklearn.metrics import confusion_matrix
+# from sklearn.metrics import f1_score
+# from torch.utils.tensorboard import SummaryWriter
+#
+# from dataset.HAR_dataset import HARDataset
+# from utils.logger import initialize_logger, record_result
+# from configs import args, dict_to_markdown
+# from tqdm import tqdm, trange
+# from models.CAGE_Attention import CAGE as DS_CAN_model
+# from sklearn.decomposition import PCA
+# import matplotlib.pyplot as plt
+#
+# use_cuda = torch.cuda.is_available()
+# device = torch.device('cuda' if use_cuda else 'cpu')
+#
+#
+# def set_seed(seed, use_cuda=True):
+#     random.seed(seed)
+#     np.random.seed(seed)
+#     torch.manual_seed(seed)
+#     if use_cuda:
+#         torch.cuda.manual_seed_all(seed)
+#
+#
+# def get_model(n_feat, n_cls):
+#     if args.seed:
+#         set_seed(args.seed, use_cuda)
+#
+#     if args.lambda_ssl > 0:
+#         proj_dim = args.proj_dim
+#     else:
+#         proj_dim = 0
+#
+#     model = DS_CAN_model(n_feat // 2, n_cls, proj_dim).to(device)
+#     if args.load_model != '':
+#         pre_enc = {k: v for k, v in torch.load(args.load_model).items() if k.split('.')[0] != 'classifier'}
+#         model.load_state_dict(pre_enc, strict=False)
+#
+#     optimizer = optim.Adam(params=model.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay)
+#     scheduler = optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs, eta_min=1e-5)
+#     return model, optimizer, scheduler
+#
+#
+# def train():
+#     train_loader = DataLoader(train_set, batch_size=args.batch_size, shuffle=True,
+#                               num_workers=args.num_workers, pin_memory=True)
+#     val_loader = DataLoader(val_set, batch_size=args.batch_size,
+#                             num_workers=args.num_workers, pin_memory=True)
+#
+#     model, optimizer, scheduler = get_model(n_feat, n_cls)
+#     criterion_cls = nn.CrossEntropyLoss()
+#     best_f1 = 0.0
+#     best_epoch = 0
+#
+#     # 日志初始化
+#     result = open(os.path.join(args.save_folder, 'result.txt'), 'w+')
+#     writer = SummaryWriter(log_dir=args.save_folder)
+#
+#     print("==> Start training...")
+#     for epoch in trange(args.epochs, desc='Training'):
+#         model.train()
+#         total_num, total_loss = 0, 0.0
+#         cls_gt, cls_pred = [], []
+#
+#         # 训练阶段
+#         for batch_idx, (data, label) in enumerate(train_loader):
+#             data = data.to(device).float()
+#             label = label.to(device).long()
+#
+#             # 传感器数据分割
+#             n_device = data.shape[1] // 6
+#             accel_x = data[:, :3 * n_device, :]
+#             gyro_x = data[:, 3 * n_device:, :]
+#
+#             # 前向传播
+#             ssl_logits, cls_output, ssl_labels = model(accel_x, gyro_x)
+#
+#             # 损失计算
+#             cls_loss = criterion_cls(cls_output, label)
+#             ssl_loss = F.cross_entropy(ssl_logits, ssl_labels)
+#             loss = args.lambda_cls * cls_loss + args.lambda_ssl * ssl_loss
+#
+#             # 反向传播
+#             optimizer.zero_grad()
+#             loss.backward()
+#             optimizer.step()
+#
+#             # 监控指标计算
+#             total_loss += loss.item() * len(label)
+#             total_num += len(label)
+#             _, predicted = torch.max(cls_output, 1)
+#             cls_gt.append(label.cpu())
+#             cls_pred.append(predicted.cpu())
+#
+#             # 每20个batch打印信息
+#             if batch_idx % 20 == 0:
+#                 temp = model.temperature.data.exp().item()
+#                 print(f'Epoch: [{epoch}/{args.epochs}], Batch: [{batch_idx}] - '
+#                       f'loss: {loss.item():.4f}, temperature: {temp:.4f}')
+#
+#         # 每个epoch的统计信息
+#         avg_loss = total_loss / total_num
+#         cls_gt = torch.cat(cls_gt).numpy()
+#         cls_pred = torch.cat(cls_pred).numpy()
+#         acc_train = (cls_pred == cls_gt).mean() * 100
+#         f1_train = f1_score(cls_gt, cls_pred, average='weighted')
+#
+#         # 记录TensorBoard
+#         writer.add_scalar('Train/Loss', avg_loss, epoch)
+#         writer.add_scalar('Train/Acc', acc_train, epoch)
+#         writer.add_scalar('Train/F1', f1_train, epoch)
+#         writer.add_scalar('Hyperparam/Temperature', model.temperature.data.exp().item(), epoch)
+#
+#         # 验证阶段
+#         val_acc, val_f1 = evaluate(model, val_loader, epoch, writer)
+#
+#         # 保存最佳模型
+#         if val_f1 > best_f1:
+#             best_f1 = val_f1
+#             best_acc = val_acc
+#             best_epoch = epoch
+#             torch.save(model.state_dict(), os.path.join(args.save_folder, 'best.pth'))
+#             c_mat = confusion_matrix(cls_gt, cls_pred)
+#
+#         # 学习率调度
+#         if not args.pretrain:
+#             scheduler.step()
+#
+#         # 日志记录
+#         logger.info(f'Epoch [{epoch}/{args.epochs}] - '
+#                     f'Loss: {avg_loss:.4f} | '
+#                     f'Train Acc: {acc_train:.2f}% | '
+#                     f'Train F1: {f1_train:.4f} | '
+#                     f'Val Acc: {val_acc:.2f}% | '
+#                     f'Val F1: {val_f1:.4f}')
+#
+#     # 保存最终模型
+#     torch.save(model.state_dict(), os.path.join(args.save_folder, 'final.pth'))
+#     print(f'Best val F1: {best_f1:.4f} at epoch {best_epoch}')
+#     record_result(result, best_epoch, best_acc, best_f1, c_mat)
+#     writer.close()
+#
+#
+# def evaluate(model, loader, epoch, writer=None, is_test=False):
+#     model.eval()
+#     total_loss = 0.0
+#     cls_gt, cls_pred = [], []
+#
+#     with torch.no_grad():
+#         for data, label in loader:
+#             data = data.to(device).float()
+#             label = label.to(device).long()
+#
+#             n_device = data.shape[1] // 6
+#             accel_x = data[:, :3 * n_device, :]
+#             gyro_x = data[:, 3 * n_device:, :]
+#
+#             ssl_logits, cls_output, ssl_labels = model(accel_x, gyro_x)
+#
+#             # 损失计算
+#             cls_loss = F.cross_entropy(cls_output, label)
+#             ssl_loss = F.cross_entropy(ssl_logits, ssl_labels)
+#             loss = args.lambda_cls * cls_loss + args.lambda_ssl * ssl_loss
+#
+#             total_loss += loss.item() * len(label)
+#             _, predicted = torch.max(cls_output, 1)
+#             cls_gt.append(label.cpu())
+#             cls_pred.append(predicted.cpu())
+#
+#     # 统计指标
+#     avg_loss = total_loss / len(loader.dataset)
+#     cls_gt = torch.cat(cls_gt).numpy()
+#     cls_pred = torch.cat(cls_pred).numpy()
+#     acc = (cls_pred == cls_gt).mean() * 100
+#     f1 = f1_score(cls_gt, cls_pred, average='weighted')
+#
+#     # TensorBoard记录
+#     if writer is not None:
+#         mode = 'Test' if is_test else 'Val'
+#         writer.add_scalar(f'{mode}/Loss', avg_loss, epoch)
+#         writer.add_scalar(f'{mode}/Acc', acc, epoch)
+#         writer.add_scalar(f'{mode}/F1', f1, epoch)
+#
+#     return acc, f1
+#
+#
+# if __name__ == "__main__":
+#     # 参数解析与初始化
+#     print(dict_to_markdown(vars(args)))
+#
+#     # 数据加载
+#     train_set = HARDataset(dataset=args.dataset, split='train',
+#                            window_width=args.window_width,
+#                            clean=args.no_clean,
+#                            include_null=args.no_null,
+#                            use_portion=args.train_portion)
+#     val_set = HARDataset(dataset=args.dataset, split='val',
+#                          window_width=args.window_width,
+#                          clean=args.no_clean,
+#                          include_null=args.no_null)
+#     test_set = HARDataset(dataset=args.dataset, split='test',
+#                           window_width=args.window_width,
+#                           clean=args.no_clean,
+#                           include_null=args.no_null)
+#
+#     # 特征归一化
+#     if args.normalize:
+#         train_set.normalize(train_set.mean, train_set.std)
+#         val_set.normalize(train_set.mean, train_set.std)
+#         test_set.normalize(train_set.mean, train_set.std)
+#
+#     n_feat = train_set.feat_dim
+#     n_cls = train_set.n_actions
+#
+#     # 保存路径设置
+#     args.save_folder = os.path.join(args.model_path, args.dataset,
+#                                     'DS_CAN_modelention', args.trial)
+#     os.makedirs(args.save_folder, exist_ok=True)
+#
+#     # 日志初始化
+#     logger = initialize_logger(os.path.join(args.save_folder, 'train.log'))
+#     logger.info(f"Training configuration:\n{dict_to_markdown(vars(args))}")
+#
+#     # 开始训练
+#     train()
+#
+#     # 最终测试
+#     test_loader = DataLoader(test_set, batch_size=args.batch_size,
+#                              num_workers=args.num_workers, pin_memory=True)
+#     model, _, _ = get_model(n_feat, n_cls)
+#     model.load_state_dict(torch.load(os.path.join(args.save_folder, 'best.pth')))
+#     test_acc, test_f1 = evaluate(model, test_loader, epoch=0, writer=None, is_test=True)
+#     logger.info(f'Final Test Acc: {test_acc:.2f}% | Test F1: {test_f1:.4f}')
+#
+#     # 可视化代码（保持原有实现不变）
+#     # ... [原有的可视化代码部分]
+#
+#     # ============== 改进的散点图可视化 ==============
+#     ##### SSL特征可视化（优化散点图版本） #####
+#     # 重新加载最佳模型
+#     model.load_state_dict(torch.load(os.path.join(args.save_folder, 'best.pth')))
+#     model.eval()
+#
+#     gesture_names = {
+#         0: 'SWIPE_RIGHT', 1: 'SWIPE_LEFT', 2: 'SWIPE_UP', 3: 'SWIPE_DOWN',
+#         4: 'SWIPE_UPRIGHT', 5: 'SWIPE_UPLEFT', 6: 'SWIPE_DOWNRIGHT', 7: 'SWIPE_DOWNLEFT',
+#         8: 'POKE_RIGHT', 9: 'POKE_LEFT', 10: 'POKE_UP', 11: 'POKE_DOWN',
+#         12: 'V_SHAPE', 13: 'X_SHAPE', 14: 'CIR_HOR_CLK', 15: 'CIR_HOR_CCLK',
+#         16: 'CIR_VER_CLK', 17: 'CIR_VER_CCLK', 18: 'TWIST_CLK', 19: 'TWIST_CCLK'
+#     }
+#
+#
+#     # 定义特征提取函数（保持不变）
+#     def extract_ssl_features(model, dataloader):
+#         all_features = []
+#         all_labels = []
+#         with torch.no_grad():
+#             for data, labels in tqdm(dataloader):
+#                 data = data.to(device).float()
+#                 n_device = data.shape[1] // 6  # 自动计算设备数
+#                 accel = data[:, :3 * n_device, :]
+#                 gyro = data[:, 3 * n_device:, :]
+#                 ssl_features, _ = model(accel, gyro)  # 关键：提取SSL特征
+#                 all_features.append(ssl_features.cpu().numpy())
+#                 all_labels.append(labels.cpu().numpy())
+#         return np.concatenate(all_features), np.concatenate(all_labels)
+#
+#
+#     # 提取测试集特征（保持不变）
+#     test_loader_viz = DataLoader(test_set, batch_size=args.batch_size, shuffle=False)
+#     ssl_features, labels = extract_ssl_features(model, test_loader_viz)
+#
+#     # PCA降维（保持不变）
+#     pca = PCA(n_components=2)
+#     features_2d = pca.fit_transform(ssl_features)
+#
+#     # 创建带透明度的颜色映射
+#     cmap = plt.cm.tab20
+#     color_list = [cmap(i % 20) for i in range(len(gesture_names))]
+#
+#     plt.figure(figsize=(16, 10))
+#
+#     # 绘制散点（按类别循环）
+#     for label in np.unique(labels):
+#         mask = labels == label
+#         if sum(mask) < 1: continue
+#
+#         # 散点参数设置
+#         plt.scatter(
+#             features_2d[mask, 0],
+#             features_2d[mask, 1],
+#             c=[color_list[label]],  # 类别颜色
+#             alpha=0.4,  # 透明度控制重叠可见性
+#             s=30,  # 点大小
+#             edgecolor='none',
+#             label=gesture_names[label]
+#         )
+#
+#         # 标注类别中心（带样本数）
+#         center = np.median(features_2d[mask], axis=0)
+#         count = sum(mask)
+#         plt.text(
+#             center[0], center[1],
+#             f'{gesture_names[label]}\n(n={count})',
+#             fontsize=8,
+#             ha='center',
+#             va='center',
+#             bbox=dict(facecolor='white', alpha=0.8, edgecolor='none', boxstyle='round,pad=0.2')
+#         )
+#
+#     # 添加统计参考线
+#     plt.axhline(0, color='gray', linestyle='--', alpha=0.3)
+#     plt.axvline(0, color='gray', linestyle='--', alpha=0.3)
+#
+#     # 装饰图表
+#     plt.xlabel('Principal Component 1', fontsize=12, labelpad=10)
+#     plt.ylabel('Principal Component 2', fontsize=12, labelpad=10)
+#     plt.title(f'SSL Feature Space Visualization ({args.dataset})\n2D PCA Projection with Class Distribution',
+#               fontsize=14, pad=20)
+#
+#     # 优化图例（显示大类）
+#     handles, labels = plt.gca().get_legend_handles_labels()
+#     unique_labels = dict(zip(labels, handles))
+#     plt.legend(unique_labels.values(), unique_labels.keys(),
+#                bbox_to_anchor=(1.05, 1),
+#                loc='upper left',
+#                frameon=True,
+#                framealpha=0.9,
+#                title="Gesture Classes")
+#
+#     plt.grid(alpha=0.2)
+#     plt.tight_layout()
+#
+#     # 保存图像
+#     viz_path = os.path.join(args.save_folder, 'ssl_feature_scatter.png')
+#     plt.savefig(viz_path, dpi=300, bbox_inches='tight')
+#     print(f"=> Scatter visualization saved to {viz_path}")
+#     plt.show()
+# # #
+# # # ============== 新增可视化代码块 ==============
+# #     ##### SSL特征可视化（新增部分） #####
+# #     # 重新加载最佳模型（确保使用最佳参数）
+# #     model.load_state_dict(torch.load(os.path.join(args.save_folder, 'best.pth')))
+# #     model.eval()
+# #
+# #     gesture_names = {
+# #         0: 'SWIPE_RIGHT', 1: 'SWIPE_LEFT', 2: 'SWIPE_UP', 3: 'SWIPE_DOWN',
+# #         4: 'SWIPE_UPRIGHT', 5: 'SWIPE_UPLEFT', 6: 'SWIPE_DOWNRIGHT', 7: 'SWIPE_DOWNLEFT',
+# #         8: 'POKE_RIGHT', 9: 'POKE_LEFT', 10: 'POKE_UP', 11: 'POKE_DOWN',
+# #         12: 'V_SHAPE', 13: 'X_SHAPE', 14: 'CIR_HOR_CLK', 15: 'CIR_HOR_CCLK',
+# #         16: 'CIR_VER_CLK', 17: 'CIR_VER_CCLK', 18: 'TWIST_CLK', 19: 'TWIST_CCLK'
+# #     }
+# #
+# #
+# #     # 定义特征提取函数
+# #     def extract_ssl_features(model, dataloader):
+# #         all_features = []
+# #         all_labels = []
+# #         with torch.no_grad():
+# #             for data, labels in tqdm(dataloader):
+# #                 data = data.to(device).float()
+# #                 n_device = data.shape[1] // 6  # 自动计算设备数
+# #                 accel = data[:, :3 * n_device, :]
+# #                 gyro = data[:, 3 * n_device:, :]
+# #                 ssl_features, _ = model(accel, gyro)  # 关键：提取SSL特征
+# #                 all_features.append(ssl_features.cpu().numpy())
+# #                 all_labels.append(labels.cpu().numpy())
+# #         return np.concatenate(all_features), np.concatenate(all_labels)
+# #
+# #
+# #     # 提取测试集特征
+# #     test_loader_viz = DataLoader(test_set, batch_size=args.batch_size, shuffle=False)  # 注意shuffle=False
+# #     ssl_features, labels = extract_ssl_features(model, test_loader_viz)
+# #
+# #     # PCA降维
+# #     pca = PCA(n_components=2)
+# #     features_2d = pca.fit_transform(ssl_features)
+# #
+# #     # 计算统计量
+# #     class_stats = {}
+# #     for label in np.unique(labels):
+# #         mask = labels == label
+# #         if sum(mask) < 2: continue  # 跳过样本不足的类别
+# #         class_features = features_2d[mask]
+# #         class_stats[label] = {
+# #             'mean': np.mean(class_features, axis=0),
+# #             'std': np.std(class_features, axis=0),
+# #             'count': sum(mask)
+# #         }
+# #
+# #     # 绘制图像
+# #     plt.figure(figsize=(14, 8))
+# #     colors = plt.cm.tab20(np.linspace(0, 1, len(class_stats)))
+# #
+# #     for idx, label in enumerate(class_stats):
+# #         stats = class_stats[label]
+# #         # 绘制95%置信椭圆
+# #         ellipse = plt.matplotlib.patches.Ellipse(
+# #             xy=stats['mean'],
+# #             width=2 * stats['std'][0],
+# #             height=2 * stats['std'][1],
+# #             angle=0,
+# #             color=colors[idx],
+# #             alpha=0.2
+# #         )
+# #         plt.gca().add_patch(ellipse)
+# #
+# #         # 标注均值点
+# #         plt.scatter(stats['mean'][0], stats['mean'][1],
+# #                     color=colors[idx],
+# #                     edgecolor='black',
+# #                     s=100,
+# #                     label=f"{gesture_names[label]} (n={stats['count']})")
+# #
+# #     # 装饰图表
+# #     plt.xlabel('Principal Component 1', fontsize=12)
+# #     plt.ylabel('Principal Component 2', fontsize=12)
+# #     plt.title(f'Self-Supervised Feature Distribution ({args.dataset})\nEllipses show 95% confidence regions',
+# #               fontsize=14)
+# #     plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left', frameon=False)
+# #     plt.grid(alpha=0.3)
+# #
+# #     # 保存到模型目录
+# #     viz_path = os.path.join(args.save_folder, 'ssl_feature_viz.png')
+# #     plt.savefig(viz_path, dpi=300, bbox_inches='tight')
+# #     print(f"=> Visualization saved to {viz_path}")
+# #     plt.show()
+# #
+# #
+# #
+# #
+# #
+# #
+# #
+
 import os
 import argparse
 import time
@@ -16,15 +461,16 @@ from dataset.HAR_dataset import HARDataset
 from utils.logger import initialize_logger, record_result
 from configs import args, dict_to_markdown
 from tqdm import tqdm, trange
-from models.DS_SCAN_contrastive import DS_SCAN_contrastive as DS_SCAN_contrastive_model
-from sklearn.decomposition import PCA  
+from models.DS_CAN import DS_CAN as DS_CAN_model
+from sklearn.decomposition import PCA  # New import
 import matplotlib.pyplot as plt
+
 
 use_cuda = torch.cuda.is_available()
 device = torch.device('cuda' if use_cuda else 'cpu')
 
 def set_seed(seed, use_cuda=True):
-    # Fix random seed for reproducibility
+    # fix seed
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -40,7 +486,7 @@ def get_model(n_feat, n_cls):
     else:
         proj_dim = 0
 
-    model = DS_SCAN_contrastive_model(n_feat // 2, n_cls, proj_dim).to(device)
+    model = DS_CAN_model(n_feat // 2, n_cls, proj_dim).to(device)
     if args.load_model != '':
         pre_enc = {k: v for k, v in torch.load(args.load_model).items() if k.split('.')[0] != 'classifier'}
         model.load_state_dict(pre_enc, strict=False)
@@ -404,7 +850,7 @@ if __name__ == "__main__":
     n_feat = train_set.feat_dim
     n_cls = train_set.n_actions
 
-    args.save_folder = os.path.join(args.model_path, args.dataset, 'CAGE_ssl', args.trial)
+    args.save_folder = os.path.join(args.model_path, args.dataset, 'DS_CAN', args.trial)
     #if not args.no_clean:
     #    args.save_folder = os.path.join(args.model_path, args.dataset + '_Xclean', 'CAGE', args.trial)
     if not os.path.isdir(args.save_folder):
@@ -415,10 +861,10 @@ if __name__ == "__main__":
     logger = initialize_logger(log_dir)
     writer = SummaryWriter(args.save_folder + '/run')
 
-    # Train
+    #train
     train()
 
-    # Test
+    # test
     test_loader = DataLoader(test_set, batch_size=args.batch_size, shuffle=True, drop_last=False,
                               num_workers=args.num_workers, pin_memory=True)
     val_loader = DataLoader(val_set, batch_size=args.batch_size, shuffle=True, drop_last=False,

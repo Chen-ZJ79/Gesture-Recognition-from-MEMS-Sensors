@@ -62,9 +62,9 @@ class Encoder(nn.Module):
         return out.mean(dim=-1)  # [batch, channels]
 
 
-class DS_SCAN(nn.Module):
+class DS_CAN(nn.Module):
     def __init__(self, n_feat, n_cls, proj_dim=0):
-        super(DS_SCAN, self).__init__()
+        super(DS_CAN, self).__init__()
         self.proj_dim = proj_dim
         self.enc_A = Encoder(n_feat, 64)
         self.enc_G = Encoder(n_feat, 64)
@@ -171,5 +171,5 @@ class DS_SCAN(nn.Module):
     #         return ssl_logits, cls_output, (e_accel, e_gyro)
     #     return ssl_logits, cls_output
 if __name__ == "__main__":
-    model = DS_SCAN(3, 6, 64)
+    model = DS_CAN(3, 6, 64)
     print(sum(p.numel() for p in model.parameters() if p.requires_grad))

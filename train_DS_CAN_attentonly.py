@@ -16,7 +16,7 @@ from dataset.HAR_dataset import HARDataset
 from utils.logger import initialize_logger, record_result
 from configs import args, dict_to_markdown
 from tqdm import tqdm, trange
-from models.DS_SCAN_attentonly import DS_SCAN_attentonly as DS_SCAN_attentonly_model    
+from models.DS_CAN_attentonly import DS_CAN_attentonly as DS_CAN_attentonly_model    
 from sklearn.decomposition import PCA  
 import matplotlib.pyplot as plt
 
@@ -41,7 +41,7 @@ def get_model(n_feat, n_cls):
     else:
         proj_dim = 0
 
-    model = DS_SCAN_attentonly_model(n_feat // 2, n_cls, proj_dim).to(device)
+    model = DS_CAN_attentonly_model(n_feat // 2, n_cls, proj_dim).to(device)
     if args.load_model != '':
         pre_enc = {k: v for k, v in torch.load(args.load_model).items() if k.split('.')[0] != 'classifier'}
         model.load_state_dict(pre_enc, strict=False)
@@ -433,7 +433,7 @@ if __name__ == "__main__":
     n_feat = train_set.feat_dim
     n_cls = train_set.n_actions
 
-    args.save_folder = os.path.join(args.model_path, args.dataset, 'DS_SCAN_simple', args.trial)
+    args.save_folder = os.path.join(args.model_path, args.dataset, 'DS_CAN_simple', args.trial)
     #if not args.no_clean:
     #    args.save_folder = os.path.join(args.model_path, args.dataset + '_Xclean', 'CAGE', args.trial)
     if not os.path.isdir(args.save_folder):

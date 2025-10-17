@@ -128,9 +128,9 @@ class Encoder(nn.Module):
 #             param.requires_grad = False
 
 
-class DS_SCAN_simple(nn.Module):
+class DS_CAN_attentonly(nn.Module):
     def __init__(self, n_feat, n_cls, proj_dim=0):
-        super(DS_SCAN_simple, self).__init__()
+        super(DS_CAN_attentonly, self).__init__()
         self.proj_dim = proj_dim
         self.enc_A = Encoder(n_feat, 64)
         self.enc_G = Encoder(n_feat, 64)
@@ -229,5 +229,5 @@ class DS_SCAN_simple(nn.Module):
 #     print(sum(p.numel() for p in model.parameters() if p.requires_grad))
 
 if __name__ == "__main__":
-    model = DS_SCAN_simple(3, 6, 64)
+    model = DS_CAN_attentonly(3, 6, 64)
     print(sum(p.numel() for p in model.parameters() if p.requires_grad))

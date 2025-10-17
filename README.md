@@ -1,10 +1,10 @@
-# DS-SCAN: Dual-Sensor Self-Supervised Contrastive Attention Network
+# DS-CAN: Dual-Sensor Self-Supervised Contrastive Attention Network
 
-A PyTorch implementation of DS-SCAN, a novel approach for Human Activity Recognition (HAR) that combines self-supervised contrastive learning with multi-head attention mechanisms for dual-sensor (accelerometer and gyroscope) data.
+A PyTorch implementation of DS-CAN, a novel approach for Human Activity Recognition (HAR) that combines self-supervised contrastive learning with multi-head attention mechanisms for dual-sensor (accelerometer and gyroscope) data.
 
 ## 🚀 Overview
 
-DS-SCAN is designed to improve human activity recognition by leveraging:
+DS-CAN is designed to improve human activity recognition by leveraging:
 - **Self-supervised contrastive learning** for better feature representation
 - **Multi-head attention mechanisms** for sensor fusion
 - **Dual-sensor processing** (accelerometer + gyroscope)
@@ -29,11 +29,11 @@ DS-SCAN is designed to improve human activity recognition by leveraging:
 ## 📁 Project Structure
 
 ```
-DS-SCAN/
+DS-CAN/
 ├── models/                          # Model implementations
-│   ├── DS_SCAN.py                   # Main DS-SCAN model with attention
-│   ├── DS_SCAN_contrastive.py       # DS-SCAN with enhanced contrastive learning
-│   ├── DS_SCAN_attentonly.py        # DS-SCAN with attention only
+│   ├── DS_CAN.py                    # Main DS-CAN model with attention
+│   ├── DS_CAN_contrastive.py        # DS-CAN with enhanced contrastive learning
+│   ├── DS_CAN_attentonly.py         # DS-CAN with attention only
 │   ├── Baseline_CNN.py              # Baseline CNN model
 │   ├── LSTM.py                      # Classic LSTM model
 │   ├── DeepConvLSTM.py              # Deep Convolutional LSTM
@@ -49,9 +49,9 @@ DS-SCAN/
 ├── utils/                           # Utility functions
 │   └── logger.py                    # Logging utilities
 ├── save/                            # Model checkpoints and results
-├── train_DS_SCAN.py                 # Training script for main DS-SCAN
-├── train_DS_SCAN_contrastive.py     # Training script for contrastive DS-SCAN
-├── train_DS_SCAN_attentonly.py      # Training script for attention-only DS-SCAN
+├── train_DS_CAN.py                  # Training script for main DS-CAN
+├── train_DS_CAN_contrastive.py      # Training script for contrastive DS-CAN
+├── train_DS_CAN_attentonly.py       # Training script for attention-only DS-CAN
 ├── train_CAGE.py                     # Training script for CAGE model
 ├── train_baseline.py                 # Training script for baseline models
 ├── train_CAE.py                      # Training script for ConvAE
@@ -93,17 +93,17 @@ data/
 │   └── test_Y_36.npy
 ```
 
-### 2. Train DS-SCAN Model
+### 2. Train DS-CAN Model
 
 ```bash
-# Train main DS-SCAN model
-python train_DS_SCAN.py --dataset DMG6 --epochs 200 --batch_size 128
+# Train main DS-CAN model
+python train_DS_CAN.py --dataset DMG6 --epochs 200 --batch_size 128
 
-# Train contrastive DS-SCAN model
-python train_DS_SCAN_contrastive.py --dataset DMG6 --epochs 200 --lambda_ssl 1.0 --lambda_cls 1.0
+# Train contrastive DS-CAN model
+python train_DS_CAN_contrastive.py --dataset DMG6 --epochs 200 --lambda_ssl 1.0 --lambda_cls 1.0
 
-# Train attention-only DS-SCAN model
-python train_DS_SCAN_attentonly.py --dataset DMG6 --epochs 200 --num_heads 4
+# Train attention-only DS-CAN model
+python train_DS_CAN_attentonly.py --dataset DMG6 --epochs 200 --num_heads 4
 ```
 
 ### 3. Train Baseline Models
@@ -152,11 +152,11 @@ if dataset == 'DMG6':
 
 ## 🧠 Model Architectures
 
-### DS-SCAN Models
+### DS-CAN Models
 
-1. **DS_SCAN**: Main model with multi-head attention and improved contrastive loss
-2. **DS_SCAN_contrastive**: Enhanced version with improved contrastive loss
-3. **DS_SCAN_attentonly**: Attention-only version without contrastive learning
+1. **DS_CAN**: Main model with multi-head attention and improved contrastive loss
+2. **DS_CAN_contrastive**: Enhanced version with improved contrastive loss
+3. **DS_CAN_attentonly**: Attention-only version without contrastive learning
 
 ### Key Features
 
