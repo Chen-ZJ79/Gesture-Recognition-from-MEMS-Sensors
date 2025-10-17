@@ -1,0 +1,33 @@
+2025-05-26 16:49:23 - TensorFlow version 2.18.0 available.
+2025-05-26 16:49:23 - PyTorch version 2.1.2 available.
+2025-05-26 16:49:23 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 17:00:44 - TensorFlow version 2.18.0 available.
+2025-05-26 17:00:44 - PyTorch version 2.1.2 available.
+2025-05-26 17:00:44 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 17:45:30 - TensorFlow version 2.18.0 available.
+2025-05-26 17:45:30 - PyTorch version 2.1.2 available.
+2025-05-26 17:45:30 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 17:48:35 - Epoch: [0/200] - loss:8.6020, train acc: 22.51%, train F1: 0.2200 | ssl acc: 2.61%
+2025-05-26 17:51:52 - TensorFlow version 2.18.0 available.
+2025-05-26 17:51:52 - PyTorch version 2.1.2 available.
+2025-05-26 17:51:52 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 17:54:48 - Epoch: [0/200] - loss:8.6020, train acc: 22.51%, train F1: 0.2200 | ssl acc: 2.61%
+2025-05-26 18:48:02 - TensorFlow version 2.18.0 available.
+2025-05-26 18:48:02 - PyTorch version 2.1.2 available.
+2025-05-26 18:48:02 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 18:52:19 - Epoch: [0/200] - loss:7.8937, train acc: 23.38%, train F1: 0.2283 | ssl acc: 0.00%
+2025-05-26 18:57:44 - TensorFlow version 2.18.0 available.
+2025-05-26 18:57:44 - PyTorch version 2.1.2 available.
+2025-05-26 18:57:44 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 19:08:23 - TensorFlow version 2.18.0 available.
+2025-05-26 19:08:23 - PyTorch version 2.1.2 available.
+2025-05-26 19:08:23 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 19:10:41 - TensorFlow version 2.18.0 available.
+2025-05-26 19:10:41 - PyTorch version 2.1.2 available.
+2025-05-26 19:10:41 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 22:50:06 - TensorFlow version 2.18.0 available.
+2025-05-26 22:50:06 - PyTorch version 2.1.2 available.
+2025-05-26 22:50:06 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 23:04:02 - TensorFlow version 2.18.0 available.
+2025-05-26 23:04:02 - PyTorch version 2.1.2 available.
+2025-05-26 23:04:02 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .

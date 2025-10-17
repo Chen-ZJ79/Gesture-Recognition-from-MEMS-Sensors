@@ -1,0 +1,1893 @@
+2025-03-24 17:29:53 - TensorFlow version 2.18.0 available.
+2025-03-24 17:29:53 - PyTorch version 2.1.2 available.
+2025-03-24 17:29:53 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-03-24 17:32:19 - TensorFlow version 2.18.0 available.
+2025-03-24 17:32:19 - PyTorch version 2.1.2 available.
+2025-03-24 17:32:19 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-03-24 17:32:57 - Epoch: [0/200] - loss:0.0026, train acc: 27.22%, train F1: 0.2682 | ssl acc: 2.12%
+2025-03-24 17:33:31 - => val acc (cls): 12.29%, val F1 (cls): 0.0515 / val acc (ssl): 2.48%
+2025-03-24 17:33:31 - => cls_loss: 2.4653 / ssl_loss: 4.0970
+2025-03-24 17:34:07 - Epoch: [1/200] - loss:0.0024, train acc: 40.24%, train F1: 0.3977 | ssl acc: 4.00%
+2025-03-24 17:34:40 - => val acc (cls): 42.76%, val F1 (cls): 0.4223 / val acc (ssl): 4.00%
+2025-03-24 17:34:40 - => cls_loss: 1.7878 / ssl_loss: 4.0723
+2025-03-24 17:35:16 - Epoch: [2/200] - loss:0.0022, train acc: 48.24%, train F1: 0.4786 | ssl acc: 4.16%
+2025-03-24 17:35:49 - => val acc (cls): 58.10%, val F1 (cls): 0.5732 / val acc (ssl): 4.95%
+2025-03-24 17:35:49 - => cls_loss: 1.2775 / ssl_loss: 3.9086
+2025-03-24 17:36:26 - Epoch: [3/200] - loss:0.0022, train acc: 51.84%, train F1: 0.5173 | ssl acc: 5.71%
+2025-03-24 17:36:58 - => val acc (cls): 58.57%, val F1 (cls): 0.5897 / val acc (ssl): 6.48%
+2025-03-24 17:36:58 - => cls_loss: 1.2359 / ssl_loss: 3.8459
+2025-03-24 17:37:36 - Epoch: [4/200] - loss:0.0021, train acc: 55.47%, train F1: 0.5541 | ssl acc: 7.27%
+2025-03-24 17:38:13 - => val acc (cls): 67.52%, val F1 (cls): 0.6755 / val acc (ssl): 5.81%
+2025-03-24 17:38:13 - => cls_loss: 1.0843 / ssl_loss: 3.8322
+2025-03-24 17:38:52 - Epoch: [5/200] - loss:0.0020, train acc: 58.98%, train F1: 0.5899 | ssl acc: 6.98%
+2025-03-24 17:39:25 - => val acc (cls): 65.05%, val F1 (cls): 0.6517 / val acc (ssl): 10.00%
+2025-03-24 17:39:25 - => cls_loss: 1.0562 / ssl_loss: 3.7378
+2025-03-24 17:40:03 - Epoch: [6/200] - loss:0.0020, train acc: 60.57%, train F1: 0.6050 | ssl acc: 8.00%
+2025-03-24 17:40:36 - => val acc (cls): 62.67%, val F1 (cls): 0.6401 / val acc (ssl): 7.90%
+2025-03-24 17:40:36 - => cls_loss: 1.1209 / ssl_loss: 3.7291
+2025-03-24 17:41:13 - Epoch: [7/200] - loss:0.0019, train acc: 63.02%, train F1: 0.6304 | ssl acc: 10.04%
+2025-03-24 17:41:46 - => val acc (cls): 70.86%, val F1 (cls): 0.7064 / val acc (ssl): 10.95%
+2025-03-24 17:41:46 - => cls_loss: 0.9486 / ssl_loss: 3.6647
+2025-03-24 17:42:24 - Epoch: [8/200] - loss:0.0019, train acc: 63.67%, train F1: 0.6367 | ssl acc: 9.96%
+2025-03-24 17:42:57 - => val acc (cls): 75.33%, val F1 (cls): 0.7533 / val acc (ssl): 10.00%
+2025-03-24 17:42:57 - => cls_loss: 0.8164 / ssl_loss: 3.6187
+2025-03-24 17:43:34 - Epoch: [9/200] - loss:0.0018, train acc: 68.00%, train F1: 0.6800 | ssl acc: 11.31%
+2025-03-24 17:44:07 - => val acc (cls): 75.05%, val F1 (cls): 0.7511 / val acc (ssl): 14.00%
+2025-03-24 17:44:07 - => cls_loss: 0.7951 / ssl_loss: 3.5431
+2025-03-24 17:44:45 - Epoch: [10/200] - loss:0.0018, train acc: 68.20%, train F1: 0.6818 | ssl acc: 12.82%
+2025-03-24 17:45:19 - => val acc (cls): 78.67%, val F1 (cls): 0.7871 / val acc (ssl): 11.62%
+2025-03-24 17:45:19 - => cls_loss: 0.7130 / ssl_loss: 3.4930
+2025-03-24 17:46:02 - Epoch: [11/200] - loss:0.0018, train acc: 69.67%, train F1: 0.6970 | ssl acc: 14.90%
+2025-03-24 17:46:37 - => val acc (cls): 75.14%, val F1 (cls): 0.7525 / val acc (ssl): 12.38%
+2025-03-24 17:46:37 - => cls_loss: 0.7994 / ssl_loss: 3.5368
+2025-03-24 17:47:18 - Epoch: [12/200] - loss:0.0018, train acc: 70.33%, train F1: 0.7037 | ssl acc: 15.39%
+2025-03-24 17:47:53 - => val acc (cls): 80.00%, val F1 (cls): 0.8010 / val acc (ssl): 14.29%
+2025-03-24 17:47:53 - => cls_loss: 0.6800 / ssl_loss: 3.4068
+2025-03-24 17:48:34 - Epoch: [13/200] - loss:0.0017, train acc: 71.27%, train F1: 0.7128 | ssl acc: 15.55%
+2025-03-24 17:49:08 - => val acc (cls): 79.71%, val F1 (cls): 0.8001 / val acc (ssl): 15.81%
+2025-03-24 17:49:08 - => cls_loss: 0.6588 / ssl_loss: 3.3559
+2025-03-24 17:49:48 - Epoch: [14/200] - loss:0.0017, train acc: 71.88%, train F1: 0.7190 | ssl acc: 17.18%
+2025-03-24 17:50:22 - => val acc (cls): 81.14%, val F1 (cls): 0.8153 / val acc (ssl): 15.62%
+2025-03-24 17:50:22 - => cls_loss: 0.6504 / ssl_loss: 3.3427
+2025-03-24 17:51:02 - Epoch: [15/200] - loss:0.0017, train acc: 71.80%, train F1: 0.7181 | ssl acc: 17.55%
+2025-03-24 17:51:35 - => val acc (cls): 81.90%, val F1 (cls): 0.8188 / val acc (ssl): 17.52%
+2025-03-24 17:51:35 - => cls_loss: 0.5989 / ssl_loss: 3.2738
+2025-03-24 17:52:16 - Epoch: [16/200] - loss:0.0016, train acc: 74.08%, train F1: 0.7403 | ssl acc: 18.69%
+2025-03-24 17:52:49 - => val acc (cls): 81.71%, val F1 (cls): 0.8208 / val acc (ssl): 17.90%
+2025-03-24 17:52:49 - => cls_loss: 0.5773 / ssl_loss: 3.2390
+2025-03-24 17:53:30 - Epoch: [17/200] - loss:0.0016, train acc: 75.14%, train F1: 0.7515 | ssl acc: 18.24%
+2025-03-24 17:54:04 - => val acc (cls): 83.90%, val F1 (cls): 0.8405 / val acc (ssl): 17.14%
+2025-03-24 17:54:04 - => cls_loss: 0.5566 / ssl_loss: 3.2400
+2025-03-24 17:54:45 - Epoch: [18/200] - loss:0.0016, train acc: 76.29%, train F1: 0.7629 | ssl acc: 19.14%
+2025-03-24 17:55:18 - => val acc (cls): 83.81%, val F1 (cls): 0.8431 / val acc (ssl): 16.76%
+2025-03-24 17:55:18 - => cls_loss: 0.5428 / ssl_loss: 3.1898
+2025-03-24 17:56:03 - Epoch: [19/200] - loss:0.0015, train acc: 78.04%, train F1: 0.7801 | ssl acc: 20.41%
+2025-03-24 17:56:44 - => val acc (cls): 83.33%, val F1 (cls): 0.8324 / val acc (ssl): 19.62%
+2025-03-24 17:56:44 - => cls_loss: 0.5164 / ssl_loss: 3.1148
+2025-03-24 17:57:31 - Epoch: [20/200] - loss:0.0015, train acc: 78.57%, train F1: 0.7858 | ssl acc: 22.20%
+2025-03-24 17:58:12 - => val acc (cls): 86.38%, val F1 (cls): 0.8637 / val acc (ssl): 22.57%
+2025-03-24 17:58:12 - => cls_loss: 0.4496 / ssl_loss: 3.0314
+2025-03-24 17:59:18 - Epoch: [21/200] - loss:0.0014, train acc: 80.45%, train F1: 0.8043 | ssl acc: 25.10%
+2025-03-24 17:59:59 - => val acc (cls): 86.76%, val F1 (cls): 0.8680 / val acc (ssl): 22.86%
+2025-03-24 17:59:59 - => cls_loss: 0.4308 / ssl_loss: 3.0036
+2025-03-24 18:00:40 - Epoch: [22/200] - loss:0.0014, train acc: 80.24%, train F1: 0.8022 | ssl acc: 25.80%
+2025-03-24 18:01:29 - => val acc (cls): 88.00%, val F1 (cls): 0.8803 / val acc (ssl): 22.29%
+2025-03-24 18:01:29 - => cls_loss: 0.4140 / ssl_loss: 2.9808
+2025-03-24 18:02:23 - Epoch: [23/200] - loss:0.0014, train acc: 79.06%, train F1: 0.7904 | ssl acc: 25.47%
+2025-03-24 18:03:07 - => val acc (cls): 88.38%, val F1 (cls): 0.8840 / val acc (ssl): 21.71%
+2025-03-24 18:03:07 - => cls_loss: 0.4055 / ssl_loss: 2.9830
+2025-03-24 18:04:00 - Epoch: [24/200] - loss:0.0014, train acc: 81.31%, train F1: 0.8129 | ssl acc: 25.59%
+2025-03-24 18:04:56 - => val acc (cls): 87.62%, val F1 (cls): 0.8759 / val acc (ssl): 24.48%
+2025-03-24 18:04:56 - => cls_loss: 0.4267 / ssl_loss: 2.9152
+2025-03-24 18:05:54 - Epoch: [25/200] - loss:0.0014, train acc: 80.94%, train F1: 0.8091 | ssl acc: 25.31%
+2025-03-24 18:06:35 - => val acc (cls): 87.81%, val F1 (cls): 0.8788 / val acc (ssl): 23.62%
+2025-03-24 18:06:35 - => cls_loss: 0.4188 / ssl_loss: 2.8989
+2025-03-24 18:07:14 - Epoch: [26/200] - loss:0.0014, train acc: 80.90%, train F1: 0.8090 | ssl acc: 27.06%
+2025-03-24 18:07:47 - => val acc (cls): 88.00%, val F1 (cls): 0.8799 / val acc (ssl): 25.33%
+2025-03-24 18:07:47 - => cls_loss: 0.3774 / ssl_loss: 2.8501
+2025-03-24 18:08:25 - Epoch: [27/200] - loss:0.0013, train acc: 81.43%, train F1: 0.8143 | ssl acc: 28.16%
+2025-03-24 18:08:58 - => val acc (cls): 87.52%, val F1 (cls): 0.8752 / val acc (ssl): 25.43%
+2025-03-24 18:08:58 - => cls_loss: 0.4031 / ssl_loss: 2.8461
+2025-03-24 18:09:35 - Epoch: [28/200] - loss:0.0013, train acc: 80.45%, train F1: 0.8042 | ssl acc: 27.67%
+2025-03-24 18:10:08 - => val acc (cls): 88.19%, val F1 (cls): 0.8820 / val acc (ssl): 26.67%
+2025-03-24 18:10:08 - => cls_loss: 0.3850 / ssl_loss: 2.8041
+2025-03-24 18:10:45 - Epoch: [29/200] - loss:0.0013, train acc: 81.35%, train F1: 0.8135 | ssl acc: 29.27%
+2025-03-24 18:11:18 - => val acc (cls): 89.05%, val F1 (cls): 0.8908 / val acc (ssl): 23.52%
+2025-03-24 18:11:18 - => cls_loss: 0.3752 / ssl_loss: 2.7893
+2025-03-24 18:11:55 - Epoch: [30/200] - loss:0.0013, train acc: 82.78%, train F1: 0.8277 | ssl acc: 31.35%
+2025-03-24 18:12:28 - => val acc (cls): 88.19%, val F1 (cls): 0.8820 / val acc (ssl): 26.29%
+2025-03-24 18:12:28 - => cls_loss: 0.3754 / ssl_loss: 2.7350
+2025-03-24 18:13:08 - Epoch: [31/200] - loss:0.0013, train acc: 83.55%, train F1: 0.8354 | ssl acc: 31.55%
+2025-03-24 18:13:42 - => val acc (cls): 89.62%, val F1 (cls): 0.8962 / val acc (ssl): 25.14%
+2025-03-24 18:13:42 - => cls_loss: 0.3551 / ssl_loss: 2.7391
+2025-03-24 18:14:20 - Epoch: [32/200] - loss:0.0013, train acc: 81.88%, train F1: 0.8185 | ssl acc: 31.14%
+2025-03-24 18:14:53 - => val acc (cls): 88.67%, val F1 (cls): 0.8863 / val acc (ssl): 24.00%
+2025-03-24 18:14:53 - => cls_loss: 0.3613 / ssl_loss: 2.7407
+2025-03-24 18:15:30 - Epoch: [33/200] - loss:0.0012, train acc: 82.86%, train F1: 0.8287 | ssl acc: 30.90%
+2025-03-24 18:16:03 - => val acc (cls): 89.05%, val F1 (cls): 0.8902 / val acc (ssl): 28.38%
+2025-03-24 18:16:03 - => cls_loss: 0.3710 / ssl_loss: 2.6509
+2025-03-24 18:16:41 - Epoch: [34/200] - loss:0.0012, train acc: 83.88%, train F1: 0.8386 | ssl acc: 34.12%
+2025-03-24 18:17:14 - => val acc (cls): 89.43%, val F1 (cls): 0.8942 / val acc (ssl): 29.52%
+2025-03-24 18:17:14 - => cls_loss: 0.3406 / ssl_loss: 2.6364
+2025-03-24 18:17:51 - Epoch: [35/200] - loss:0.0012, train acc: 82.78%, train F1: 0.8273 | ssl acc: 34.20%
+2025-03-24 18:18:24 - => val acc (cls): 89.52%, val F1 (cls): 0.8954 / val acc (ssl): 29.24%
+2025-03-24 18:18:24 - => cls_loss: 0.3621 / ssl_loss: 2.6025
+2025-03-24 18:19:01 - Epoch: [36/200] - loss:0.0012, train acc: 84.00%, train F1: 0.8399 | ssl acc: 34.00%
+2025-03-24 18:19:34 - => val acc (cls): 89.71%, val F1 (cls): 0.8970 / val acc (ssl): 29.33%
+2025-03-24 18:19:34 - => cls_loss: 0.3360 / ssl_loss: 2.5289
+2025-03-24 18:20:11 - Epoch: [37/200] - loss:0.0012, train acc: 84.16%, train F1: 0.8416 | ssl acc: 35.96%
+2025-03-24 18:20:44 - => val acc (cls): 88.95%, val F1 (cls): 0.8895 / val acc (ssl): 26.38%
+2025-03-24 18:20:44 - => cls_loss: 0.3471 / ssl_loss: 2.5703
+2025-03-24 18:21:21 - Epoch: [38/200] - loss:0.0012, train acc: 82.29%, train F1: 0.8230 | ssl acc: 35.35%
+2025-03-24 18:21:54 - => val acc (cls): 90.10%, val F1 (cls): 0.9011 / val acc (ssl): 31.43%
+2025-03-24 18:21:54 - => cls_loss: 0.3447 / ssl_loss: 2.4668
+2025-03-24 18:22:31 - Epoch: [39/200] - loss:0.0011, train acc: 85.51%, train F1: 0.8552 | ssl acc: 37.39%
+2025-03-24 18:23:04 - => val acc (cls): 90.57%, val F1 (cls): 0.9058 / val acc (ssl): 30.67%
+2025-03-24 18:23:04 - => cls_loss: 0.3274 / ssl_loss: 2.4651
+2025-03-24 18:23:41 - Epoch: [40/200] - loss:0.0011, train acc: 84.65%, train F1: 0.8460 | ssl acc: 38.90%
+2025-03-24 18:24:14 - => val acc (cls): 90.29%, val F1 (cls): 0.9028 / val acc (ssl): 32.95%
+2025-03-24 18:24:14 - => cls_loss: 0.3212 / ssl_loss: 2.3788
+2025-03-24 18:24:51 - Epoch: [41/200] - loss:0.0011, train acc: 84.94%, train F1: 0.8493 | ssl acc: 38.69%
+2025-03-24 18:25:24 - => val acc (cls): 90.38%, val F1 (cls): 0.9038 / val acc (ssl): 32.00%
+2025-03-24 18:25:24 - => cls_loss: 0.3120 / ssl_loss: 2.3695
+2025-03-24 18:26:01 - Epoch: [42/200] - loss:0.0011, train acc: 85.47%, train F1: 0.8546 | ssl acc: 40.49%
+2025-03-24 18:26:34 - => val acc (cls): 90.48%, val F1 (cls): 0.9049 / val acc (ssl): 33.90%
+2025-03-24 18:26:34 - => cls_loss: 0.3121 / ssl_loss: 2.3623
+2025-03-24 18:27:11 - Epoch: [43/200] - loss:0.0011, train acc: 85.35%, train F1: 0.8532 | ssl acc: 39.47%
+2025-03-24 18:27:44 - => val acc (cls): 91.43%, val F1 (cls): 0.9146 / val acc (ssl): 34.67%
+2025-03-24 18:27:44 - => cls_loss: 0.2991 / ssl_loss: 2.3252
+2025-03-24 18:28:22 - Epoch: [44/200] - loss:0.0010, train acc: 85.76%, train F1: 0.8573 | ssl acc: 40.94%
+2025-03-24 18:28:57 - => val acc (cls): 90.48%, val F1 (cls): 0.9048 / val acc (ssl): 35.81%
+2025-03-24 18:28:57 - => cls_loss: 0.2955 / ssl_loss: 2.2872
+2025-03-24 18:29:37 - Epoch: [45/200] - loss:0.0010, train acc: 85.76%, train F1: 0.8575 | ssl acc: 40.16%
+2025-03-24 18:30:10 - => val acc (cls): 90.76%, val F1 (cls): 0.9076 / val acc (ssl): 35.90%
+2025-03-24 18:30:10 - => cls_loss: 0.2975 / ssl_loss: 2.2908
+2025-03-24 18:30:50 - Epoch: [46/200] - loss:0.0010, train acc: 85.31%, train F1: 0.8533 | ssl acc: 41.47%
+2025-03-24 18:31:24 - => val acc (cls): 90.57%, val F1 (cls): 0.9059 / val acc (ssl): 35.14%
+2025-03-24 18:31:24 - => cls_loss: 0.2983 / ssl_loss: 2.2791
+2025-03-24 18:32:05 - Epoch: [47/200] - loss:0.0010, train acc: 86.57%, train F1: 0.8657 | ssl acc: 41.39%
+2025-03-24 18:32:39 - => val acc (cls): 91.14%, val F1 (cls): 0.9116 / val acc (ssl): 34.38%
+2025-03-24 18:32:39 - => cls_loss: 0.2939 / ssl_loss: 2.2603
+2025-03-24 18:33:19 - Epoch: [48/200] - loss:0.0010, train acc: 86.12%, train F1: 0.8611 | ssl acc: 41.76%
+2025-03-24 18:33:53 - => val acc (cls): 90.76%, val F1 (cls): 0.9076 / val acc (ssl): 34.38%
+2025-03-24 18:33:53 - => cls_loss: 0.3114 / ssl_loss: 2.2372
+2025-03-24 18:34:33 - Epoch: [49/200] - loss:0.0010, train acc: 86.41%, train F1: 0.8641 | ssl acc: 42.41%
+2025-03-24 18:35:07 - => val acc (cls): 90.95%, val F1 (cls): 0.9096 / val acc (ssl): 36.57%
+2025-03-24 18:35:07 - => cls_loss: 0.2931 / ssl_loss: 2.2219
+2025-03-24 18:35:47 - Epoch: [50/200] - loss:0.0010, train acc: 86.69%, train F1: 0.8669 | ssl acc: 43.22%
+2025-03-24 18:36:21 - => val acc (cls): 91.05%, val F1 (cls): 0.9108 / val acc (ssl): 36.29%
+2025-03-24 18:36:21 - => cls_loss: 0.2970 / ssl_loss: 2.2148
+2025-03-24 18:37:01 - Epoch: [51/200] - loss:0.0010, train acc: 86.08%, train F1: 0.8610 | ssl acc: 42.53%
+2025-03-24 18:37:34 - => val acc (cls): 90.29%, val F1 (cls): 0.9029 / val acc (ssl): 36.29%
+2025-03-24 18:37:34 - => cls_loss: 0.3104 / ssl_loss: 2.2120
+2025-03-24 18:38:15 - Epoch: [52/200] - loss:0.0010, train acc: 87.06%, train F1: 0.8706 | ssl acc: 44.45%
+2025-03-24 18:38:49 - => val acc (cls): 90.86%, val F1 (cls): 0.9086 / val acc (ssl): 36.57%
+2025-03-24 18:38:49 - => cls_loss: 0.2962 / ssl_loss: 2.1970
+2025-03-24 18:39:30 - Epoch: [53/200] - loss:0.0010, train acc: 86.94%, train F1: 0.8693 | ssl acc: 44.73%
+2025-03-24 18:40:04 - => val acc (cls): 91.33%, val F1 (cls): 0.9131 / val acc (ssl): 36.67%
+2025-03-24 18:40:04 - => cls_loss: 0.2877 / ssl_loss: 2.1659
+2025-03-24 18:40:45 - Epoch: [54/200] - loss:0.0010, train acc: 86.61%, train F1: 0.8662 | ssl acc: 43.80%
+2025-03-24 18:41:19 - => val acc (cls): 91.14%, val F1 (cls): 0.9116 / val acc (ssl): 36.57%
+2025-03-24 18:41:19 - => cls_loss: 0.2865 / ssl_loss: 2.1593
+2025-03-24 18:41:59 - Epoch: [55/200] - loss:0.0009, train acc: 87.84%, train F1: 0.8784 | ssl acc: 44.73%
+2025-03-24 18:42:33 - => val acc (cls): 91.33%, val F1 (cls): 0.9133 / val acc (ssl): 38.57%
+2025-03-24 18:42:33 - => cls_loss: 0.2881 / ssl_loss: 2.1256
+2025-03-24 18:43:14 - Epoch: [56/200] - loss:0.0009, train acc: 87.14%, train F1: 0.8714 | ssl acc: 44.53%
+2025-03-24 18:43:49 - => val acc (cls): 91.43%, val F1 (cls): 0.9144 / val acc (ssl): 36.86%
+2025-03-24 18:43:49 - => cls_loss: 0.2715 / ssl_loss: 2.1249
+2025-03-24 18:44:29 - Epoch: [57/200] - loss:0.0009, train acc: 86.57%, train F1: 0.8657 | ssl acc: 46.33%
+2025-03-24 18:45:04 - => val acc (cls): 91.52%, val F1 (cls): 0.9152 / val acc (ssl): 36.76%
+2025-03-24 18:45:04 - => cls_loss: 0.2760 / ssl_loss: 2.1272
+2025-03-24 18:45:45 - Epoch: [58/200] - loss:0.0009, train acc: 87.39%, train F1: 0.8739 | ssl acc: 45.27%
+2025-03-24 18:46:19 - => val acc (cls): 91.14%, val F1 (cls): 0.9114 / val acc (ssl): 39.14%
+2025-03-24 18:46:19 - => cls_loss: 0.2788 / ssl_loss: 2.0983
+2025-03-24 18:46:59 - Epoch: [59/200] - loss:0.0009, train acc: 86.29%, train F1: 0.8628 | ssl acc: 43.43%
+2025-03-24 18:47:33 - => val acc (cls): 91.24%, val F1 (cls): 0.9123 / val acc (ssl): 37.24%
+2025-03-24 18:47:33 - => cls_loss: 0.2768 / ssl_loss: 2.1313
+2025-03-24 18:48:13 - Epoch: [60/200] - loss:0.0009, train acc: 87.35%, train F1: 0.8733 | ssl acc: 47.18%
+2025-03-24 18:48:47 - => val acc (cls): 92.19%, val F1 (cls): 0.9219 / val acc (ssl): 38.76%
+2025-03-24 18:48:47 - => cls_loss: 0.2598 / ssl_loss: 2.0697
+2025-03-24 18:49:27 - Epoch: [61/200] - loss:0.0009, train acc: 87.47%, train F1: 0.8745 | ssl acc: 48.00%
+2025-03-24 18:50:01 - => val acc (cls): 91.24%, val F1 (cls): 0.9125 / val acc (ssl): 38.76%
+2025-03-24 18:50:01 - => cls_loss: 0.2770 / ssl_loss: 2.0555
+2025-03-24 18:50:40 - Epoch: [62/200] - loss:0.0009, train acc: 87.80%, train F1: 0.8780 | ssl acc: 48.16%
+2025-03-24 18:51:14 - => val acc (cls): 92.19%, val F1 (cls): 0.9218 / val acc (ssl): 41.33%
+2025-03-24 18:51:14 - => cls_loss: 0.2646 / ssl_loss: 2.0308
+2025-03-24 18:51:54 - Epoch: [63/200] - loss:0.0009, train acc: 87.67%, train F1: 0.8765 | ssl acc: 47.84%
+2025-03-24 18:52:27 - => val acc (cls): 91.62%, val F1 (cls): 0.9163 / val acc (ssl): 39.24%
+2025-03-24 18:52:27 - => cls_loss: 0.2653 / ssl_loss: 2.0204
+2025-03-24 18:53:07 - Epoch: [64/200] - loss:0.0009, train acc: 88.61%, train F1: 0.8859 | ssl acc: 48.12%
+2025-03-24 18:53:41 - => val acc (cls): 92.00%, val F1 (cls): 0.9199 / val acc (ssl): 39.43%
+2025-03-24 18:53:41 - => cls_loss: 0.2654 / ssl_loss: 2.0326
+2025-03-24 18:54:21 - Epoch: [65/200] - loss:0.0009, train acc: 88.04%, train F1: 0.8802 | ssl acc: 48.45%
+2025-03-24 18:54:54 - => val acc (cls): 91.71%, val F1 (cls): 0.9174 / val acc (ssl): 38.10%
+2025-03-24 18:54:54 - => cls_loss: 0.2640 / ssl_loss: 2.0692
+2025-03-24 18:55:34 - Epoch: [66/200] - loss:0.0009, train acc: 86.94%, train F1: 0.8693 | ssl acc: 48.49%
+2025-03-24 18:56:08 - => val acc (cls): 91.90%, val F1 (cls): 0.9193 / val acc (ssl): 40.95%
+2025-03-24 18:56:08 - => cls_loss: 0.2629 / ssl_loss: 2.0197
+2025-03-24 18:56:47 - Epoch: [67/200] - loss:0.0009, train acc: 88.49%, train F1: 0.8851 | ssl acc: 48.04%
+2025-03-24 18:57:20 - => val acc (cls): 92.29%, val F1 (cls): 0.9228 / val acc (ssl): 37.90%
+2025-03-24 18:57:20 - => cls_loss: 0.2497 / ssl_loss: 2.0276
+2025-03-24 18:58:00 - Epoch: [68/200] - loss:0.0009, train acc: 87.92%, train F1: 0.8791 | ssl acc: 49.18%
+2025-03-24 18:58:34 - => val acc (cls): 91.71%, val F1 (cls): 0.9175 / val acc (ssl): 39.33%
+2025-03-24 18:58:34 - => cls_loss: 0.2678 / ssl_loss: 2.0019
+2025-03-24 18:59:14 - Epoch: [69/200] - loss:0.0009, train acc: 88.20%, train F1: 0.8822 | ssl acc: 48.45%
+2025-03-24 18:59:47 - => val acc (cls): 92.10%, val F1 (cls): 0.9210 / val acc (ssl): 40.48%
+2025-03-24 18:59:47 - => cls_loss: 0.2600 / ssl_loss: 1.9905
+2025-03-24 19:00:27 - Epoch: [70/200] - loss:0.0009, train acc: 87.96%, train F1: 0.8797 | ssl acc: 48.86%
+2025-03-24 19:01:00 - => val acc (cls): 92.29%, val F1 (cls): 0.9230 / val acc (ssl): 40.00%
+2025-03-24 19:01:00 - => cls_loss: 0.2520 / ssl_loss: 2.0041
+2025-03-24 19:01:40 - Epoch: [71/200] - loss:0.0008, train acc: 87.92%, train F1: 0.8792 | ssl acc: 50.29%
+2025-03-24 19:02:13 - => val acc (cls): 92.19%, val F1 (cls): 0.9221 / val acc (ssl): 39.81%
+2025-03-24 19:02:13 - => cls_loss: 0.2489 / ssl_loss: 2.0011
+2025-03-24 19:02:53 - Epoch: [72/200] - loss:0.0008, train acc: 87.88%, train F1: 0.8788 | ssl acc: 50.20%
+2025-03-24 19:03:26 - => val acc (cls): 92.48%, val F1 (cls): 0.9246 / val acc (ssl): 41.52%
+2025-03-24 19:03:26 - => cls_loss: 0.2546 / ssl_loss: 1.9805
+2025-03-24 19:04:06 - Epoch: [73/200] - loss:0.0008, train acc: 88.08%, train F1: 0.8809 | ssl acc: 50.00%
+2025-03-24 19:04:39 - => val acc (cls): 91.81%, val F1 (cls): 0.9182 / val acc (ssl): 40.86%
+2025-03-24 19:04:39 - => cls_loss: 0.2556 / ssl_loss: 1.9693
+2025-03-24 19:05:19 - Epoch: [74/200] - loss:0.0008, train acc: 87.47%, train F1: 0.8748 | ssl acc: 49.71%
+2025-03-24 19:05:52 - => val acc (cls): 91.90%, val F1 (cls): 0.9192 / val acc (ssl): 40.29%
+2025-03-24 19:05:52 - => cls_loss: 0.2504 / ssl_loss: 2.0081
+2025-03-24 19:06:32 - Epoch: [75/200] - loss:0.0008, train acc: 89.22%, train F1: 0.8923 | ssl acc: 49.51%
+2025-03-24 19:07:05 - => val acc (cls): 92.00%, val F1 (cls): 0.9197 / val acc (ssl): 39.52%
+2025-03-24 19:07:06 - => cls_loss: 0.2570 / ssl_loss: 1.9884
+2025-03-24 19:07:45 - Epoch: [76/200] - loss:0.0008, train acc: 88.86%, train F1: 0.8888 | ssl acc: 51.02%
+2025-03-24 19:08:18 - => val acc (cls): 92.10%, val F1 (cls): 0.9208 / val acc (ssl): 40.57%
+2025-03-24 19:08:18 - => cls_loss: 0.2515 / ssl_loss: 1.9568
+2025-03-24 19:08:58 - Epoch: [77/200] - loss:0.0008, train acc: 88.69%, train F1: 0.8871 | ssl acc: 50.98%
+2025-03-24 19:09:31 - => val acc (cls): 92.57%, val F1 (cls): 0.9255 / val acc (ssl): 43.05%
+2025-03-24 19:09:31 - => cls_loss: 0.2536 / ssl_loss: 1.9217
+2025-03-24 19:10:11 - Epoch: [78/200] - loss:0.0008, train acc: 88.53%, train F1: 0.8850 | ssl acc: 50.00%
+2025-03-24 19:10:45 - => val acc (cls): 92.57%, val F1 (cls): 0.9257 / val acc (ssl): 41.05%
+2025-03-24 19:10:45 - => cls_loss: 0.2490 / ssl_loss: 1.9527
+2025-03-24 19:11:25 - Epoch: [79/200] - loss:0.0008, train acc: 87.76%, train F1: 0.8774 | ssl acc: 51.39%
+2025-03-24 19:11:58 - => val acc (cls): 92.10%, val F1 (cls): 0.9208 / val acc (ssl): 42.19%
+2025-03-24 19:11:58 - => cls_loss: 0.2512 / ssl_loss: 1.9259
+2025-03-24 19:12:37 - Epoch: [80/200] - loss:0.0008, train acc: 87.67%, train F1: 0.8766 | ssl acc: 50.49%
+2025-03-24 19:13:11 - => val acc (cls): 92.29%, val F1 (cls): 0.9227 / val acc (ssl): 39.62%
+2025-03-24 19:13:11 - => cls_loss: 0.2506 / ssl_loss: 1.9406
+2025-03-24 19:13:51 - Epoch: [81/200] - loss:0.0008, train acc: 88.08%, train F1: 0.8809 | ssl acc: 52.00%
+2025-03-24 19:14:24 - => val acc (cls): 92.95%, val F1 (cls): 0.9294 / val acc (ssl): 41.14%
+2025-03-24 19:14:24 - => cls_loss: 0.2410 / ssl_loss: 1.9402
+2025-03-24 19:15:04 - Epoch: [82/200] - loss:0.0008, train acc: 88.61%, train F1: 0.8861 | ssl acc: 52.04%
+2025-03-24 19:15:37 - => val acc (cls): 92.67%, val F1 (cls): 0.9268 / val acc (ssl): 39.81%
+2025-03-24 19:15:37 - => cls_loss: 0.2398 / ssl_loss: 1.9202
+2025-03-24 19:16:17 - Epoch: [83/200] - loss:0.0008, train acc: 87.55%, train F1: 0.8756 | ssl acc: 51.06%
+2025-03-24 19:16:50 - => val acc (cls): 92.38%, val F1 (cls): 0.9237 / val acc (ssl): 40.76%
+2025-03-24 19:16:50 - => cls_loss: 0.2428 / ssl_loss: 1.9244
+2025-03-24 19:17:31 - Epoch: [84/200] - loss:0.0008, train acc: 89.43%, train F1: 0.8941 | ssl acc: 51.18%
+2025-03-24 19:18:04 - => val acc (cls): 92.57%, val F1 (cls): 0.9257 / val acc (ssl): 41.43%
+2025-03-24 19:18:04 - => cls_loss: 0.2455 / ssl_loss: 1.9243
+2025-03-24 19:18:44 - Epoch: [85/200] - loss:0.0008, train acc: 88.53%, train F1: 0.8853 | ssl acc: 52.41%
+2025-03-24 19:19:17 - => val acc (cls): 93.05%, val F1 (cls): 0.9304 / val acc (ssl): 41.43%
+2025-03-24 19:19:17 - => cls_loss: 0.2348 / ssl_loss: 1.9352
+2025-03-24 19:19:58 - Epoch: [86/200] - loss:0.0008, train acc: 88.69%, train F1: 0.8869 | ssl acc: 51.18%
+2025-03-24 19:20:31 - => val acc (cls): 92.38%, val F1 (cls): 0.9238 / val acc (ssl): 43.52%
+2025-03-24 19:20:31 - => cls_loss: 0.2448 / ssl_loss: 1.9063
+2025-03-24 19:21:11 - Epoch: [87/200] - loss:0.0008, train acc: 88.04%, train F1: 0.8803 | ssl acc: 51.96%
+2025-03-24 19:21:44 - => val acc (cls): 92.76%, val F1 (cls): 0.9277 / val acc (ssl): 40.19%
+2025-03-24 19:21:44 - => cls_loss: 0.2394 / ssl_loss: 1.9279
+2025-03-24 19:22:24 - Epoch: [88/200] - loss:0.0008, train acc: 89.31%, train F1: 0.8929 | ssl acc: 51.59%
+2025-03-24 19:22:58 - => val acc (cls): 92.19%, val F1 (cls): 0.9220 / val acc (ssl): 42.19%
+2025-03-24 19:22:58 - => cls_loss: 0.2470 / ssl_loss: 1.9080
+2025-03-24 19:23:38 - Epoch: [89/200] - loss:0.0008, train acc: 88.69%, train F1: 0.8869 | ssl acc: 52.45%
+2025-03-24 19:24:11 - => val acc (cls): 92.76%, val F1 (cls): 0.9276 / val acc (ssl): 41.05%
+2025-03-24 19:24:11 - => cls_loss: 0.2428 / ssl_loss: 1.9137
+2025-03-24 19:24:51 - Epoch: [90/200] - loss:0.0008, train acc: 89.71%, train F1: 0.8970 | ssl acc: 51.27%
+2025-03-24 19:25:25 - => val acc (cls): 92.95%, val F1 (cls): 0.9293 / val acc (ssl): 40.19%
+2025-03-24 19:25:25 - => cls_loss: 0.2445 / ssl_loss: 1.9185
+2025-03-24 19:26:05 - Epoch: [91/200] - loss:0.0008, train acc: 89.39%, train F1: 0.8938 | ssl acc: 52.00%
+2025-03-24 19:26:39 - => val acc (cls): 91.90%, val F1 (cls): 0.9192 / val acc (ssl): 42.57%
+2025-03-24 19:26:39 - => cls_loss: 0.2513 / ssl_loss: 1.8975
+2025-03-24 19:27:18 - Epoch: [92/200] - loss:0.0008, train acc: 88.61%, train F1: 0.8861 | ssl acc: 51.35%
+2025-03-24 19:27:51 - => val acc (cls): 92.48%, val F1 (cls): 0.9245 / val acc (ssl): 42.48%
+2025-03-24 19:27:51 - => cls_loss: 0.2463 / ssl_loss: 1.9009
+2025-03-24 19:28:30 - Epoch: [93/200] - loss:0.0008, train acc: 90.08%, train F1: 0.9006 | ssl acc: 52.90%
+2025-03-24 19:29:04 - => val acc (cls): 93.33%, val F1 (cls): 0.9332 / val acc (ssl): 41.62%
+2025-03-24 19:29:04 - => cls_loss: 0.2347 / ssl_loss: 1.8932
+2025-03-24 19:29:43 - Epoch: [94/200] - loss:0.0008, train acc: 88.08%, train F1: 0.8806 | ssl acc: 53.22%
+2025-03-24 19:30:17 - => val acc (cls): 93.05%, val F1 (cls): 0.9304 / val acc (ssl): 41.05%
+2025-03-24 19:30:17 - => cls_loss: 0.2398 / ssl_loss: 1.9075
+2025-03-24 19:30:57 - Epoch: [95/200] - loss:0.0008, train acc: 88.08%, train F1: 0.8810 | ssl acc: 52.86%
+2025-03-24 19:31:30 - => val acc (cls): 92.86%, val F1 (cls): 0.9288 / val acc (ssl): 42.67%
+2025-03-24 19:31:30 - => cls_loss: 0.2343 / ssl_loss: 1.8970
+2025-03-24 19:32:11 - Epoch: [96/200] - loss:0.0008, train acc: 89.96%, train F1: 0.8995 | ssl acc: 53.31%
+2025-03-24 19:32:44 - => val acc (cls): 93.33%, val F1 (cls): 0.9334 / val acc (ssl): 42.48%
+2025-03-24 19:32:44 - => cls_loss: 0.2375 / ssl_loss: 1.8968
+2025-03-24 19:33:24 - Epoch: [97/200] - loss:0.0008, train acc: 88.33%, train F1: 0.8833 | ssl acc: 52.82%
+2025-03-24 19:33:58 - => val acc (cls): 93.14%, val F1 (cls): 0.9315 / val acc (ssl): 41.71%
+2025-03-24 19:33:58 - => cls_loss: 0.2351 / ssl_loss: 1.9041
+2025-03-24 19:34:37 - Epoch: [98/200] - loss:0.0008, train acc: 89.80%, train F1: 0.8980 | ssl acc: 53.18%
+2025-03-24 19:35:10 - => val acc (cls): 93.05%, val F1 (cls): 0.9304 / val acc (ssl): 42.29%
+2025-03-24 19:35:10 - => cls_loss: 0.2388 / ssl_loss: 1.9039
+2025-03-24 19:35:50 - Epoch: [99/200] - loss:0.0008, train acc: 89.43%, train F1: 0.8940 | ssl acc: 54.24%
+2025-03-24 19:36:24 - => val acc (cls): 92.86%, val F1 (cls): 0.9286 / val acc (ssl): 41.90%
+2025-03-24 19:36:24 - => cls_loss: 0.2384 / ssl_loss: 1.8812
+2025-03-24 19:37:03 - Epoch: [100/200] - loss:0.0008, train acc: 88.78%, train F1: 0.8878 | ssl acc: 54.00%
+2025-03-24 19:37:36 - => val acc (cls): 92.29%, val F1 (cls): 0.9231 / val acc (ssl): 42.38%
+2025-03-24 19:37:36 - => cls_loss: 0.2410 / ssl_loss: 1.8754
+2025-03-24 19:38:17 - Epoch: [101/200] - loss:0.0008, train acc: 88.41%, train F1: 0.8839 | ssl acc: 52.53%
+2025-03-24 19:38:51 - => val acc (cls): 92.38%, val F1 (cls): 0.9238 / val acc (ssl): 42.29%
+2025-03-24 19:38:51 - => cls_loss: 0.2400 / ssl_loss: 1.8954
+2025-03-24 19:39:31 - Epoch: [102/200] - loss:0.0008, train acc: 88.41%, train F1: 0.8841 | ssl acc: 53.71%
+2025-03-24 19:40:05 - => val acc (cls): 93.05%, val F1 (cls): 0.9305 / val acc (ssl): 43.81%
+2025-03-24 19:40:05 - => cls_loss: 0.2410 / ssl_loss: 1.8633
+2025-03-24 19:40:45 - Epoch: [103/200] - loss:0.0008, train acc: 88.57%, train F1: 0.8858 | ssl acc: 53.14%
+2025-03-24 19:41:19 - => val acc (cls): 92.86%, val F1 (cls): 0.9286 / val acc (ssl): 44.19%
+2025-03-24 19:41:19 - => cls_loss: 0.2407 / ssl_loss: 1.8629
+2025-03-24 19:41:59 - Epoch: [104/200] - loss:0.0008, train acc: 89.43%, train F1: 0.8944 | ssl acc: 53.80%
+2025-03-24 19:42:32 - => val acc (cls): 92.29%, val F1 (cls): 0.9230 / val acc (ssl): 40.95%
+2025-03-24 19:42:32 - => cls_loss: 0.2376 / ssl_loss: 1.8912
+2025-03-24 19:43:14 - Epoch: [105/200] - loss:0.0008, train acc: 89.02%, train F1: 0.8904 | ssl acc: 52.73%
+2025-03-24 19:43:48 - => val acc (cls): 93.24%, val F1 (cls): 0.9323 / val acc (ssl): 42.57%
+2025-03-24 19:43:48 - => cls_loss: 0.2298 / ssl_loss: 1.8615
+2025-03-24 19:44:29 - Epoch: [106/200] - loss:0.0008, train acc: 89.18%, train F1: 0.8918 | ssl acc: 53.76%
+2025-03-24 19:45:03 - => val acc (cls): 93.24%, val F1 (cls): 0.9324 / val acc (ssl): 41.52%
+2025-03-24 19:45:03 - => cls_loss: 0.2366 / ssl_loss: 1.8806
+2025-03-24 19:45:43 - Epoch: [107/200] - loss:0.0008, train acc: 88.98%, train F1: 0.8898 | ssl acc: 55.47%
+2025-03-24 19:46:17 - => val acc (cls): 92.76%, val F1 (cls): 0.9276 / val acc (ssl): 42.57%
+2025-03-24 19:46:17 - => cls_loss: 0.2390 / ssl_loss: 1.8675
+2025-03-24 19:46:57 - Epoch: [108/200] - loss:0.0008, train acc: 88.98%, train F1: 0.8900 | ssl acc: 54.53%
+2025-03-24 19:47:31 - => val acc (cls): 92.95%, val F1 (cls): 0.9295 / val acc (ssl): 40.67%
+2025-03-24 19:47:31 - => cls_loss: 0.2344 / ssl_loss: 1.8601
+2025-03-24 19:48:11 - Epoch: [109/200] - loss:0.0008, train acc: 89.76%, train F1: 0.8974 | ssl acc: 55.14%
+2025-03-24 19:48:46 - => val acc (cls): 92.95%, val F1 (cls): 0.9295 / val acc (ssl): 42.00%
+2025-03-24 19:48:46 - => cls_loss: 0.2323 / ssl_loss: 1.8614
+2025-03-24 19:49:25 - Epoch: [110/200] - loss:0.0007, train acc: 89.47%, train F1: 0.8947 | ssl acc: 55.10%
+2025-03-24 19:49:59 - => val acc (cls): 92.95%, val F1 (cls): 0.9295 / val acc (ssl): 41.62%
+2025-03-24 19:49:59 - => cls_loss: 0.2355 / ssl_loss: 1.8684
+2025-03-24 19:50:39 - Epoch: [111/200] - loss:0.0008, train acc: 89.06%, train F1: 0.8904 | ssl acc: 54.04%
+2025-03-24 19:51:12 - => val acc (cls): 92.86%, val F1 (cls): 0.9287 / val acc (ssl): 40.76%
+2025-03-24 19:51:12 - => cls_loss: 0.2347 / ssl_loss: 1.8678
+2025-03-24 19:51:52 - Epoch: [112/200] - loss:0.0008, train acc: 87.92%, train F1: 0.8792 | ssl acc: 54.16%
+2025-03-24 19:52:26 - => val acc (cls): 92.10%, val F1 (cls): 0.9212 / val acc (ssl): 42.29%
+2025-03-24 19:52:26 - => cls_loss: 0.2435 / ssl_loss: 1.8689
+2025-03-24 19:53:06 - Epoch: [113/200] - loss:0.0008, train acc: 88.49%, train F1: 0.8848 | ssl acc: 54.86%
+2025-03-24 19:53:40 - => val acc (cls): 93.05%, val F1 (cls): 0.9306 / val acc (ssl): 42.19%
+2025-03-24 19:53:40 - => cls_loss: 0.2341 / ssl_loss: 1.8538
+2025-03-24 19:54:19 - Epoch: [114/200] - loss:0.0008, train acc: 88.29%, train F1: 0.8827 | ssl acc: 53.43%
+2025-03-24 19:54:53 - => val acc (cls): 92.76%, val F1 (cls): 0.9275 / val acc (ssl): 41.81%
+2025-03-24 19:54:53 - => cls_loss: 0.2369 / ssl_loss: 1.8757
+2025-03-24 19:55:32 - Epoch: [115/200] - loss:0.0008, train acc: 88.94%, train F1: 0.8893 | ssl acc: 54.41%
+2025-03-24 19:56:06 - => val acc (cls): 92.95%, val F1 (cls): 0.9296 / val acc (ssl): 43.14%
+2025-03-24 19:56:06 - => cls_loss: 0.2324 / ssl_loss: 1.8606
+2025-03-24 19:56:46 - Epoch: [116/200] - loss:0.0008, train acc: 88.61%, train F1: 0.8863 | ssl acc: 55.10%
+2025-03-24 19:57:19 - => val acc (cls): 93.05%, val F1 (cls): 0.9304 / val acc (ssl): 43.24%
+2025-03-24 19:57:19 - => cls_loss: 0.2372 / ssl_loss: 1.8538
+2025-03-24 19:57:58 - Epoch: [117/200] - loss:0.0008, train acc: 88.24%, train F1: 0.8825 | ssl acc: 54.41%
+2025-03-24 19:58:31 - => val acc (cls): 93.43%, val F1 (cls): 0.9342 / val acc (ssl): 43.90%
+2025-03-24 19:58:31 - => cls_loss: 0.2323 / ssl_loss: 1.8381
+2025-03-24 19:59:11 - Epoch: [118/200] - loss:0.0007, train acc: 89.35%, train F1: 0.8935 | ssl acc: 53.84%
+2025-03-24 19:59:44 - => val acc (cls): 93.05%, val F1 (cls): 0.9306 / val acc (ssl): 43.43%
+2025-03-24 19:59:44 - => cls_loss: 0.2318 / ssl_loss: 1.8603
+2025-03-24 20:00:25 - Epoch: [119/200] - loss:0.0007, train acc: 89.39%, train F1: 0.8938 | ssl acc: 53.35%
+2025-03-24 20:00:58 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 42.86%
+2025-03-24 20:00:58 - => cls_loss: 0.2314 / ssl_loss: 1.8677
+2025-03-24 20:01:38 - Epoch: [120/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8903 | ssl acc: 54.37%
+2025-03-24 20:02:11 - => val acc (cls): 93.24%, val F1 (cls): 0.9323 / val acc (ssl): 43.14%
+2025-03-24 20:02:11 - => cls_loss: 0.2290 / ssl_loss: 1.8596
+2025-03-24 20:02:52 - Epoch: [121/200] - loss:0.0007, train acc: 89.27%, train F1: 0.8926 | ssl acc: 56.08%
+2025-03-24 20:03:25 - => val acc (cls): 92.67%, val F1 (cls): 0.9268 / val acc (ssl): 44.48%
+2025-03-24 20:03:25 - => cls_loss: 0.2370 / ssl_loss: 1.8301
+2025-03-24 20:04:05 - Epoch: [122/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8931 | ssl acc: 55.96%
+2025-03-24 20:04:38 - => val acc (cls): 93.24%, val F1 (cls): 0.9324 / val acc (ssl): 44.67%
+2025-03-24 20:04:38 - => cls_loss: 0.2326 / ssl_loss: 1.8645
+2025-03-24 20:05:18 - Epoch: [123/200] - loss:0.0007, train acc: 88.45%, train F1: 0.8846 | ssl acc: 53.80%
+2025-03-24 20:05:51 - => val acc (cls): 93.52%, val F1 (cls): 0.9351 / val acc (ssl): 41.81%
+2025-03-24 20:05:51 - => cls_loss: 0.2283 / ssl_loss: 1.8666
+2025-03-24 20:06:31 - Epoch: [124/200] - loss:0.0007, train acc: 89.06%, train F1: 0.8906 | ssl acc: 54.53%
+2025-03-24 20:07:05 - => val acc (cls): 93.33%, val F1 (cls): 0.9332 / val acc (ssl): 42.76%
+2025-03-24 20:07:05 - => cls_loss: 0.2302 / ssl_loss: 1.8519
+2025-03-24 20:07:45 - Epoch: [125/200] - loss:0.0008, train acc: 88.86%, train F1: 0.8885 | ssl acc: 53.55%
+2025-03-24 20:08:17 - => val acc (cls): 93.43%, val F1 (cls): 0.9342 / val acc (ssl): 44.38%
+2025-03-24 20:08:17 - => cls_loss: 0.2290 / ssl_loss: 1.8388
+2025-03-24 20:08:58 - Epoch: [126/200] - loss:0.0007, train acc: 89.92%, train F1: 0.8992 | ssl acc: 55.06%
+2025-03-24 20:09:31 - => val acc (cls): 93.14%, val F1 (cls): 0.9315 / val acc (ssl): 43.52%
+2025-03-24 20:09:31 - => cls_loss: 0.2337 / ssl_loss: 1.8540
+2025-03-24 20:10:12 - Epoch: [127/200] - loss:0.0007, train acc: 89.14%, train F1: 0.8913 | ssl acc: 54.65%
+2025-03-24 20:10:45 - => val acc (cls): 93.14%, val F1 (cls): 0.9314 / val acc (ssl): 44.19%
+2025-03-24 20:10:45 - => cls_loss: 0.2339 / ssl_loss: 1.8467
+2025-03-24 20:11:24 - Epoch: [128/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8901 | ssl acc: 54.69%
+2025-03-24 20:11:58 - => val acc (cls): 93.05%, val F1 (cls): 0.9305 / val acc (ssl): 42.00%
+2025-03-24 20:11:58 - => cls_loss: 0.2350 / ssl_loss: 1.8669
+2025-03-24 20:12:37 - Epoch: [129/200] - loss:0.0007, train acc: 89.63%, train F1: 0.8962 | ssl acc: 56.12%
+2025-03-24 20:13:10 - => val acc (cls): 93.43%, val F1 (cls): 0.9343 / val acc (ssl): 41.52%
+2025-03-24 20:13:10 - => cls_loss: 0.2280 / ssl_loss: 1.8536
+2025-03-24 20:13:50 - Epoch: [130/200] - loss:0.0007, train acc: 90.20%, train F1: 0.9018 | ssl acc: 54.24%
+2025-03-24 20:14:23 - => val acc (cls): 93.33%, val F1 (cls): 0.9334 / val acc (ssl): 42.38%
+2025-03-24 20:14:23 - => cls_loss: 0.2295 / ssl_loss: 1.8546
+2025-03-24 20:15:04 - Epoch: [131/200] - loss:0.0007, train acc: 88.37%, train F1: 0.8836 | ssl acc: 54.57%
+2025-03-24 20:15:37 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 43.24%
+2025-03-24 20:15:37 - => cls_loss: 0.2295 / ssl_loss: 1.8476
+2025-03-24 20:16:18 - Epoch: [132/200] - loss:0.0007, train acc: 88.78%, train F1: 0.8877 | ssl acc: 54.78%
+2025-03-24 20:16:51 - => val acc (cls): 92.86%, val F1 (cls): 0.9287 / val acc (ssl): 43.14%
+2025-03-24 20:16:51 - => cls_loss: 0.2312 / ssl_loss: 1.8375
+2025-03-24 20:17:33 - Epoch: [133/200] - loss:0.0007, train acc: 90.78%, train F1: 0.9076 | ssl acc: 56.20%
+2025-03-24 20:18:12 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 42.19%
+2025-03-24 20:18:12 - => cls_loss: 0.2253 / ssl_loss: 1.8407
+2025-03-24 20:18:54 - Epoch: [134/200] - loss:0.0007, train acc: 88.86%, train F1: 0.8885 | ssl acc: 55.14%
+2025-03-24 20:19:32 - => val acc (cls): 92.95%, val F1 (cls): 0.9297 / val acc (ssl): 42.48%
+2025-03-24 20:19:32 - => cls_loss: 0.2362 / ssl_loss: 1.8625
+2025-03-24 20:20:16 - Epoch: [135/200] - loss:0.0007, train acc: 88.65%, train F1: 0.8867 | ssl acc: 55.31%
+2025-03-24 20:20:55 - => val acc (cls): 93.33%, val F1 (cls): 0.9334 / val acc (ssl): 45.14%
+2025-03-24 20:20:55 - => cls_loss: 0.2324 / ssl_loss: 1.8312
+2025-03-24 20:21:38 - Epoch: [136/200] - loss:0.0007, train acc: 89.18%, train F1: 0.8918 | ssl acc: 55.51%
+2025-03-24 20:22:16 - => val acc (cls): 93.62%, val F1 (cls): 0.9361 / val acc (ssl): 43.62%
+2025-03-24 20:22:16 - => cls_loss: 0.2282 / ssl_loss: 1.8382
+2025-03-24 20:23:00 - Epoch: [137/200] - loss:0.0007, train acc: 90.08%, train F1: 0.9010 | ssl acc: 54.69%
+2025-03-24 20:23:37 - => val acc (cls): 92.95%, val F1 (cls): 0.9297 / val acc (ssl): 42.19%
+2025-03-24 20:23:37 - => cls_loss: 0.2340 / ssl_loss: 1.8411
+2025-03-24 20:24:21 - Epoch: [138/200] - loss:0.0007, train acc: 89.18%, train F1: 0.8917 | ssl acc: 55.63%
+2025-03-24 20:24:59 - => val acc (cls): 93.52%, val F1 (cls): 0.9353 / val acc (ssl): 42.67%
+2025-03-24 20:24:59 - => cls_loss: 0.2303 / ssl_loss: 1.8511
+2025-03-24 20:25:42 - Epoch: [139/200] - loss:0.0007, train acc: 88.94%, train F1: 0.8895 | ssl acc: 54.57%
+2025-03-24 20:26:19 - => val acc (cls): 92.76%, val F1 (cls): 0.9277 / val acc (ssl): 41.24%
+2025-03-24 20:26:19 - => cls_loss: 0.2351 / ssl_loss: 1.8540
+2025-03-24 20:27:03 - Epoch: [140/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8901 | ssl acc: 56.04%
+2025-03-24 20:27:41 - => val acc (cls): 93.05%, val F1 (cls): 0.9306 / val acc (ssl): 43.14%
+2025-03-24 20:27:41 - => cls_loss: 0.2305 / ssl_loss: 1.8359
+2025-03-24 20:28:25 - Epoch: [141/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8933 | ssl acc: 54.00%
+2025-03-24 20:29:02 - => val acc (cls): 93.43%, val F1 (cls): 0.9342 / val acc (ssl): 42.95%
+2025-03-24 20:29:02 - => cls_loss: 0.2324 / ssl_loss: 1.8352
+2025-03-24 20:29:45 - Epoch: [142/200] - loss:0.0007, train acc: 88.45%, train F1: 0.8844 | ssl acc: 55.35%
+2025-03-24 20:30:21 - => val acc (cls): 93.24%, val F1 (cls): 0.9324 / val acc (ssl): 43.33%
+2025-03-24 20:30:21 - => cls_loss: 0.2324 / ssl_loss: 1.8342
+2025-03-24 20:31:04 - Epoch: [143/200] - loss:0.0007, train acc: 89.39%, train F1: 0.8938 | ssl acc: 56.16%
+2025-03-24 20:31:41 - => val acc (cls): 92.67%, val F1 (cls): 0.9268 / val acc (ssl): 43.05%
+2025-03-24 20:31:41 - => cls_loss: 0.2395 / ssl_loss: 1.8383
+2025-03-24 20:32:24 - Epoch: [144/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8903 | ssl acc: 55.10%
+2025-03-24 20:33:02 - => val acc (cls): 92.95%, val F1 (cls): 0.9294 / val acc (ssl): 41.52%
+2025-03-24 20:33:02 - => cls_loss: 0.2340 / ssl_loss: 1.8396
+2025-03-24 20:33:43 - Epoch: [145/200] - loss:0.0007, train acc: 89.67%, train F1: 0.8966 | ssl acc: 57.63%
+2025-03-24 20:34:20 - => val acc (cls): 92.95%, val F1 (cls): 0.9296 / val acc (ssl): 43.71%
+2025-03-24 20:34:20 - => cls_loss: 0.2324 / ssl_loss: 1.8392
+2025-03-24 20:35:02 - Epoch: [146/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8909 | ssl acc: 55.22%
+2025-03-24 20:35:39 - => val acc (cls): 93.71%, val F1 (cls): 0.9371 / val acc (ssl): 44.10%
+2025-03-24 20:35:39 - => cls_loss: 0.2309 / ssl_loss: 1.8302
+2025-03-24 20:36:22 - Epoch: [147/200] - loss:0.0007, train acc: 89.55%, train F1: 0.8955 | ssl acc: 55.63%
+2025-03-24 20:36:59 - => val acc (cls): 92.67%, val F1 (cls): 0.9268 / val acc (ssl): 44.29%
+2025-03-24 20:36:59 - => cls_loss: 0.2394 / ssl_loss: 1.8222
+2025-03-24 20:37:42 - Epoch: [148/200] - loss:0.0007, train acc: 87.67%, train F1: 0.8767 | ssl acc: 56.00%
+2025-03-24 20:38:20 - => val acc (cls): 93.43%, val F1 (cls): 0.9343 / val acc (ssl): 41.33%
+2025-03-24 20:38:20 - => cls_loss: 0.2305 / ssl_loss: 1.8577
+2025-03-24 20:39:03 - Epoch: [149/200] - loss:0.0007, train acc: 88.49%, train F1: 0.8846 | ssl acc: 55.06%
+2025-03-24 20:39:41 - => val acc (cls): 93.62%, val F1 (cls): 0.9361 / val acc (ssl): 43.90%
+2025-03-24 20:39:41 - => cls_loss: 0.2254 / ssl_loss: 1.8202
+2025-03-24 20:40:25 - Epoch: [150/200] - loss:0.0007, train acc: 90.16%, train F1: 0.9015 | ssl acc: 56.29%
+2025-03-24 20:41:04 - => val acc (cls): 93.05%, val F1 (cls): 0.9306 / val acc (ssl): 43.52%
+2025-03-24 20:41:04 - => cls_loss: 0.2338 / ssl_loss: 1.8373
+2025-03-24 20:41:48 - Epoch: [151/200] - loss:0.0007, train acc: 88.69%, train F1: 0.8869 | ssl acc: 54.12%
+2025-03-24 20:42:26 - => val acc (cls): 92.86%, val F1 (cls): 0.9286 / val acc (ssl): 42.19%
+2025-03-24 20:42:26 - => cls_loss: 0.2351 / ssl_loss: 1.8273
+2025-03-24 20:43:09 - Epoch: [152/200] - loss:0.0007, train acc: 88.53%, train F1: 0.8851 | ssl acc: 55.18%
+2025-03-24 20:43:48 - => val acc (cls): 93.71%, val F1 (cls): 0.9371 / val acc (ssl): 43.05%
+2025-03-24 20:43:48 - => cls_loss: 0.2266 / ssl_loss: 1.8396
+2025-03-24 20:44:32 - Epoch: [153/200] - loss:0.0007, train acc: 89.43%, train F1: 0.8942 | ssl acc: 56.90%
+2025-03-24 20:45:11 - => val acc (cls): 93.43%, val F1 (cls): 0.9342 / val acc (ssl): 43.81%
+2025-03-24 20:45:11 - => cls_loss: 0.2270 / ssl_loss: 1.8280
+2025-03-24 20:45:55 - Epoch: [154/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8909 | ssl acc: 56.20%
+2025-03-24 20:46:33 - => val acc (cls): 92.95%, val F1 (cls): 0.9295 / val acc (ssl): 42.95%
+2025-03-24 20:46:33 - => cls_loss: 0.2361 / ssl_loss: 1.8385
+2025-03-24 20:47:17 - Epoch: [155/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8910 | ssl acc: 56.16%
+2025-03-24 20:47:56 - => val acc (cls): 93.43%, val F1 (cls): 0.9343 / val acc (ssl): 44.48%
+2025-03-24 20:47:56 - => cls_loss: 0.2307 / ssl_loss: 1.8417
+2025-03-24 20:48:38 - Epoch: [156/200] - loss:0.0007, train acc: 89.27%, train F1: 0.8928 | ssl acc: 55.84%
+2025-03-24 20:49:16 - => val acc (cls): 93.14%, val F1 (cls): 0.9316 / val acc (ssl): 44.10%
+2025-03-24 20:49:16 - => cls_loss: 0.2302 / ssl_loss: 1.8252
+2025-03-24 20:50:01 - Epoch: [157/200] - loss:0.0007, train acc: 88.49%, train F1: 0.8848 | ssl acc: 54.98%
+2025-03-24 20:50:38 - => val acc (cls): 93.14%, val F1 (cls): 0.9315 / val acc (ssl): 43.24%
+2025-03-24 20:50:38 - => cls_loss: 0.2320 / ssl_loss: 1.8470
+2025-03-24 20:51:22 - Epoch: [158/200] - loss:0.0007, train acc: 89.96%, train F1: 0.8994 | ssl acc: 55.18%
+2025-03-24 20:51:59 - => val acc (cls): 93.33%, val F1 (cls): 0.9332 / val acc (ssl): 42.86%
+2025-03-24 20:51:59 - => cls_loss: 0.2371 / ssl_loss: 1.8358
+2025-03-24 20:52:43 - Epoch: [159/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8901 | ssl acc: 55.71%
+2025-03-24 20:53:18 - => val acc (cls): 93.05%, val F1 (cls): 0.9304 / val acc (ssl): 43.81%
+2025-03-24 20:53:18 - => cls_loss: 0.2333 / ssl_loss: 1.8380
+2025-03-24 20:54:02 - Epoch: [160/200] - loss:0.0007, train acc: 89.59%, train F1: 0.8958 | ssl acc: 55.92%
+2025-03-24 20:54:36 - => val acc (cls): 93.14%, val F1 (cls): 0.9314 / val acc (ssl): 43.24%
+2025-03-24 20:54:36 - => cls_loss: 0.2372 / ssl_loss: 1.8347
+2025-03-24 20:55:16 - Epoch: [161/200] - loss:0.0007, train acc: 88.61%, train F1: 0.8859 | ssl acc: 54.78%
+2025-03-24 20:55:49 - => val acc (cls): 93.24%, val F1 (cls): 0.9325 / val acc (ssl): 41.62%
+2025-03-24 20:55:49 - => cls_loss: 0.2319 / ssl_loss: 1.8409
+2025-03-24 20:56:29 - Epoch: [162/200] - loss:0.0007, train acc: 88.49%, train F1: 0.8850 | ssl acc: 55.76%
+2025-03-24 20:57:02 - => val acc (cls): 93.14%, val F1 (cls): 0.9314 / val acc (ssl): 43.14%
+2025-03-24 20:57:02 - => cls_loss: 0.2303 / ssl_loss: 1.8261
+2025-03-24 20:57:41 - Epoch: [163/200] - loss:0.0007, train acc: 88.82%, train F1: 0.8881 | ssl acc: 56.86%
+2025-03-24 20:58:15 - => val acc (cls): 92.76%, val F1 (cls): 0.9278 / val acc (ssl): 42.29%
+2025-03-24 20:58:15 - => cls_loss: 0.2317 / ssl_loss: 1.8369
+2025-03-24 20:58:55 - Epoch: [164/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8931 | ssl acc: 54.94%
+2025-03-24 20:59:29 - => val acc (cls): 93.81%, val F1 (cls): 0.9382 / val acc (ssl): 44.57%
+2025-03-24 20:59:29 - => cls_loss: 0.2268 / ssl_loss: 1.8231
+2025-03-24 21:00:09 - Epoch: [165/200] - loss:0.0007, train acc: 88.90%, train F1: 0.8890 | ssl acc: 55.84%
+2025-03-24 21:00:42 - => val acc (cls): 93.43%, val F1 (cls): 0.9344 / val acc (ssl): 44.67%
+2025-03-24 21:00:42 - => cls_loss: 0.2284 / ssl_loss: 1.8260
+2025-03-24 21:01:22 - Epoch: [166/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8910 | ssl acc: 55.27%
+2025-03-24 21:01:56 - => val acc (cls): 92.86%, val F1 (cls): 0.9285 / val acc (ssl): 42.19%
+2025-03-24 21:01:56 - => cls_loss: 0.2361 / ssl_loss: 1.8542
+2025-03-24 21:02:35 - Epoch: [167/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8931 | ssl acc: 53.84%
+2025-03-24 21:03:09 - => val acc (cls): 93.43%, val F1 (cls): 0.9341 / val acc (ssl): 42.19%
+2025-03-24 21:03:09 - => cls_loss: 0.2299 / ssl_loss: 1.8287
+2025-03-24 21:03:48 - Epoch: [168/200] - loss:0.0007, train acc: 89.22%, train F1: 0.8921 | ssl acc: 56.65%
+2025-03-24 21:04:22 - => val acc (cls): 93.62%, val F1 (cls): 0.9363 / val acc (ssl): 42.57%
+2025-03-24 21:04:22 - => cls_loss: 0.2281 / ssl_loss: 1.8526
+2025-03-24 21:05:01 - Epoch: [169/200] - loss:0.0007, train acc: 88.20%, train F1: 0.8822 | ssl acc: 55.31%
+2025-03-24 21:05:36 - => val acc (cls): 93.71%, val F1 (cls): 0.9371 / val acc (ssl): 41.62%
+2025-03-24 21:05:36 - => cls_loss: 0.2276 / ssl_loss: 1.8405
+2025-03-24 21:06:15 - Epoch: [170/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8901 | ssl acc: 56.49%
+2025-03-24 21:06:49 - => val acc (cls): 93.62%, val F1 (cls): 0.9362 / val acc (ssl): 43.14%
+2025-03-24 21:06:49 - => cls_loss: 0.2255 / ssl_loss: 1.8332
+2025-03-24 21:07:29 - Epoch: [171/200] - loss:0.0007, train acc: 90.41%, train F1: 0.9041 | ssl acc: 56.33%
+2025-03-24 21:08:02 - => val acc (cls): 92.95%, val F1 (cls): 0.9293 / val acc (ssl): 42.19%
+2025-03-24 21:08:02 - => cls_loss: 0.2339 / ssl_loss: 1.8566
+2025-03-24 21:08:43 - Epoch: [172/200] - loss:0.0007, train acc: 89.63%, train F1: 0.8964 | ssl acc: 54.04%
+2025-03-24 21:09:16 - => val acc (cls): 92.76%, val F1 (cls): 0.9276 / val acc (ssl): 43.90%
+2025-03-24 21:09:16 - => cls_loss: 0.2342 / ssl_loss: 1.8532
+2025-03-24 21:09:56 - Epoch: [173/200] - loss:0.0007, train acc: 89.27%, train F1: 0.8926 | ssl acc: 56.16%
+2025-03-24 21:10:29 - => val acc (cls): 93.05%, val F1 (cls): 0.9305 / val acc (ssl): 44.29%
+2025-03-24 21:10:29 - => cls_loss: 0.2298 / ssl_loss: 1.8242
+2025-03-24 21:11:10 - Epoch: [174/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8933 | ssl acc: 54.57%
+2025-03-24 21:11:43 - => val acc (cls): 93.43%, val F1 (cls): 0.9344 / val acc (ssl): 43.52%
+2025-03-24 21:11:43 - => cls_loss: 0.2259 / ssl_loss: 1.8498
+2025-03-24 21:12:23 - Epoch: [175/200] - loss:0.0007, train acc: 89.27%, train F1: 0.8925 | ssl acc: 55.67%
+2025-03-24 21:12:57 - => val acc (cls): 93.43%, val F1 (cls): 0.9343 / val acc (ssl): 43.33%
+2025-03-24 21:12:57 - => cls_loss: 0.2303 / ssl_loss: 1.8317
+2025-03-24 21:13:36 - Epoch: [176/200] - loss:0.0007, train acc: 88.49%, train F1: 0.8847 | ssl acc: 55.63%
+2025-03-24 21:14:10 - => val acc (cls): 93.62%, val F1 (cls): 0.9361 / val acc (ssl): 43.62%
+2025-03-24 21:14:10 - => cls_loss: 0.2254 / ssl_loss: 1.8395
+2025-03-24 21:14:50 - Epoch: [177/200] - loss:0.0007, train acc: 88.41%, train F1: 0.8839 | ssl acc: 56.20%
+2025-03-24 21:15:23 - => val acc (cls): 93.52%, val F1 (cls): 0.9353 / val acc (ssl): 43.05%
+2025-03-24 21:15:23 - => cls_loss: 0.2309 / ssl_loss: 1.8444
+2025-03-24 21:16:03 - Epoch: [178/200] - loss:0.0007, train acc: 88.82%, train F1: 0.8881 | ssl acc: 55.39%
+2025-03-24 21:16:36 - => val acc (cls): 93.81%, val F1 (cls): 0.9381 / val acc (ssl): 41.81%
+2025-03-24 21:16:36 - => cls_loss: 0.2252 / ssl_loss: 1.8410
+2025-03-24 21:17:15 - Epoch: [179/200] - loss:0.0007, train acc: 90.08%, train F1: 0.9009 | ssl acc: 54.90%
+2025-03-24 21:17:49 - => val acc (cls): 93.33%, val F1 (cls): 0.9334 / val acc (ssl): 43.90%
+2025-03-24 21:17:49 - => cls_loss: 0.2309 / ssl_loss: 1.8355
+2025-03-24 21:18:28 - Epoch: [180/200] - loss:0.0007, train acc: 88.78%, train F1: 0.8878 | ssl acc: 55.59%
+2025-03-24 21:19:02 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 43.52%
+2025-03-24 21:19:02 - => cls_loss: 0.2283 / ssl_loss: 1.8147
+2025-03-24 21:19:41 - Epoch: [181/200] - loss:0.0007, train acc: 89.47%, train F1: 0.8947 | ssl acc: 54.53%
+2025-03-24 21:20:15 - => val acc (cls): 93.33%, val F1 (cls): 0.9333 / val acc (ssl): 42.10%
+2025-03-24 21:20:15 - => cls_loss: 0.2286 / ssl_loss: 1.8330
+2025-03-24 21:20:54 - Epoch: [182/200] - loss:0.0007, train acc: 89.80%, train F1: 0.8980 | ssl acc: 56.94%
+2025-03-24 21:21:28 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 45.33%
+2025-03-24 21:21:28 - => cls_loss: 0.2289 / ssl_loss: 1.8133
+2025-03-24 21:22:08 - Epoch: [183/200] - loss:0.0007, train acc: 89.22%, train F1: 0.8921 | ssl acc: 56.90%
+2025-03-24 21:22:41 - => val acc (cls): 93.52%, val F1 (cls): 0.9352 / val acc (ssl): 43.05%
+2025-03-24 21:22:41 - => cls_loss: 0.2286 / ssl_loss: 1.8285
+2025-03-24 21:23:20 - Epoch: [184/200] - loss:0.0007, train acc: 89.71%, train F1: 0.8972 | ssl acc: 56.04%
+2025-03-24 21:23:54 - => val acc (cls): 93.33%, val F1 (cls): 0.9333 / val acc (ssl): 44.57%
+2025-03-24 21:23:54 - => cls_loss: 0.2366 / ssl_loss: 1.8135
+2025-03-24 21:24:34 - Epoch: [185/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8903 | ssl acc: 54.78%
+2025-03-24 21:25:08 - => val acc (cls): 93.62%, val F1 (cls): 0.9361 / val acc (ssl): 43.81%
+2025-03-24 21:25:08 - => cls_loss: 0.2297 / ssl_loss: 1.8248
+2025-03-24 21:25:48 - Epoch: [186/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8911 | ssl acc: 55.55%
+2025-03-24 21:26:21 - => val acc (cls): 92.95%, val F1 (cls): 0.9294 / val acc (ssl): 43.05%
+2025-03-24 21:26:21 - => cls_loss: 0.2336 / ssl_loss: 1.8265
+2025-03-24 21:27:01 - Epoch: [187/200] - loss:0.0007, train acc: 89.31%, train F1: 0.8930 | ssl acc: 55.06%
+2025-03-24 21:27:34 - => val acc (cls): 93.14%, val F1 (cls): 0.9313 / val acc (ssl): 43.33%
+2025-03-24 21:27:34 - => cls_loss: 0.2317 / ssl_loss: 1.8282
+2025-03-24 21:28:14 - Epoch: [188/200] - loss:0.0007, train acc: 89.02%, train F1: 0.8902 | ssl acc: 56.37%
+2025-03-24 21:28:47 - => val acc (cls): 93.43%, val F1 (cls): 0.9342 / val acc (ssl): 41.71%
+2025-03-24 21:28:47 - => cls_loss: 0.2307 / ssl_loss: 1.8496
+2025-03-24 21:29:27 - Epoch: [189/200] - loss:0.0007, train acc: 88.65%, train F1: 0.8864 | ssl acc: 56.78%
+2025-03-24 21:30:01 - => val acc (cls): 93.14%, val F1 (cls): 0.9314 / val acc (ssl): 44.19%
+2025-03-24 21:30:01 - => cls_loss: 0.2292 / ssl_loss: 1.8189
+2025-03-24 21:30:41 - Epoch: [190/200] - loss:0.0007, train acc: 89.80%, train F1: 0.8979 | ssl acc: 57.22%
+2025-03-24 21:31:15 - => val acc (cls): 93.33%, val F1 (cls): 0.9334 / val acc (ssl): 44.10%
+2025-03-24 21:31:15 - => cls_loss: 0.2293 / ssl_loss: 1.8291
+2025-03-24 21:31:54 - Epoch: [191/200] - loss:0.0007, train acc: 89.47%, train F1: 0.8949 | ssl acc: 56.69%
+2025-03-24 21:32:28 - => val acc (cls): 93.52%, val F1 (cls): 0.9353 / val acc (ssl): 44.57%
+2025-03-24 21:32:28 - => cls_loss: 0.2290 / ssl_loss: 1.8186
+2025-03-24 21:33:08 - Epoch: [192/200] - loss:0.0007, train acc: 89.47%, train F1: 0.8947 | ssl acc: 56.82%
+2025-03-24 21:33:41 - => val acc (cls): 93.05%, val F1 (cls): 0.9305 / val acc (ssl): 43.33%
+2025-03-24 21:33:41 - => cls_loss: 0.2332 / ssl_loss: 1.8209
+2025-03-24 21:34:21 - Epoch: [193/200] - loss:0.0007, train acc: 90.12%, train F1: 0.9012 | ssl acc: 55.14%
+2025-03-24 21:34:54 - => val acc (cls): 93.43%, val F1 (cls): 0.9343 / val acc (ssl): 44.19%
+2025-03-24 21:34:54 - => cls_loss: 0.2314 / ssl_loss: 1.8465
+2025-03-24 21:35:33 - Epoch: [194/200] - loss:0.0007, train acc: 88.90%, train F1: 0.8891 | ssl acc: 55.22%
+2025-03-24 21:36:07 - => val acc (cls): 93.14%, val F1 (cls): 0.9315 / val acc (ssl): 42.57%
+2025-03-24 21:36:07 - => cls_loss: 0.2326 / ssl_loss: 1.8470
+2025-03-24 21:36:46 - Epoch: [195/200] - loss:0.0007, train acc: 88.94%, train F1: 0.8893 | ssl acc: 54.73%
+2025-03-24 21:37:20 - => val acc (cls): 93.14%, val F1 (cls): 0.9313 / val acc (ssl): 43.14%
+2025-03-24 21:37:20 - => cls_loss: 0.2327 / ssl_loss: 1.8466
+2025-03-24 21:38:00 - Epoch: [196/200] - loss:0.0007, train acc: 88.82%, train F1: 0.8881 | ssl acc: 55.67%
+2025-03-24 21:38:33 - => val acc (cls): 92.86%, val F1 (cls): 0.9285 / val acc (ssl): 44.10%
+2025-03-24 21:38:33 - => cls_loss: 0.2350 / ssl_loss: 1.8063
+2025-03-24 21:39:14 - Epoch: [197/200] - loss:0.0007, train acc: 89.39%, train F1: 0.8938 | ssl acc: 56.24%
+2025-03-24 21:39:48 - => val acc (cls): 93.62%, val F1 (cls): 0.9362 / val acc (ssl): 43.05%
+2025-03-24 21:39:48 - => cls_loss: 0.2286 / ssl_loss: 1.8277
+2025-03-24 21:40:30 - Epoch: [198/200] - loss:0.0007, train acc: 88.98%, train F1: 0.8898 | ssl acc: 55.18%
+2025-03-24 21:41:04 - => val acc (cls): 93.52%, val F1 (cls): 0.9351 / val acc (ssl): 43.05%
+2025-03-24 21:41:04 - => cls_loss: 0.2272 / ssl_loss: 1.8180
+2025-03-24 21:41:43 - Epoch: [199/200] - loss:0.0007, train acc: 89.10%, train F1: 0.8911 | ssl acc: 54.49%
+2025-03-24 21:42:15 - => val acc (cls): 93.62%, val F1 (cls): 0.9362 / val acc (ssl): 46.48%
+2025-03-24 21:42:15 - => cls_loss: 0.2256 / ssl_loss: 1.8166
+2025-03-24 21:42:52 - => test acc: 93.70%, test F1: 0.9370 / ssl acc: 45.43%
+2025-03-24 21:43:40 - => test acc: 93.89%, test F1: 0.9389 / ssl acc: 45.38%
+2025-03-24 21:44:33 - => test acc: 93.62%, test F1: 0.9362 / ssl acc: 44.10%
+2025-05-21 21:32:49 - TensorFlow version 2.18.0 available.
+2025-05-21 21:32:49 - PyTorch version 2.1.2 available.
+2025-05-21 21:32:49 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-21 21:34:45 - Epoch: [0/200] - loss:0.0001, train acc: 27.45%, train F1: 0.2682 | ssl acc: 17.73%
+2025-05-21 21:35:51 - => val acc (cls): 42.90%, val F1 (cls): 0.4102 / val acc (ssl): 35.17%
+2025-05-21 21:35:51 - => cls_loss: 1.6531 / ssl_loss: 2.6710
+2025-05-21 21:37:23 - Epoch: [1/200] - loss:0.0001, train acc: 35.89%, train F1: 0.3531 | ssl acc: 39.67%
+2025-05-21 21:38:33 - => val acc (cls): 48.55%, val F1 (cls): 0.4710 / val acc (ssl): 43.81%
+2025-05-21 21:38:33 - => cls_loss: 1.4799 / ssl_loss: 2.0213
+2025-05-21 21:40:15 - Epoch: [2/200] - loss:0.0001, train acc: 39.72%, train F1: 0.3921 | ssl acc: 46.37%
+2025-05-21 21:41:07 - => val acc (cls): 53.63%, val F1 (cls): 0.5253 / val acc (ssl): 46.36%
+2025-05-21 21:41:07 - => cls_loss: 1.3621 / ssl_loss: 1.8547
+2025-05-21 21:43:05 - Epoch: [3/200] - loss:0.0001, train acc: 42.21%, train F1: 0.4176 | ssl acc: 49.60%
+2025-05-21 21:44:00 - => val acc (cls): 55.69%, val F1 (cls): 0.5485 / val acc (ssl): 50.05%
+2025-05-21 21:44:00 - => cls_loss: 1.3220 / ssl_loss: 1.7194
+2025-05-21 21:45:36 - Epoch: [4/200] - loss:0.0001, train acc: 43.62%, train F1: 0.4323 | ssl acc: 52.02%
+2025-05-21 21:46:52 - => val acc (cls): 56.40%, val F1 (cls): 0.5521 / val acc (ssl): 52.76%
+2025-05-21 21:46:52 - => cls_loss: 1.2836 / ssl_loss: 1.6033
+2025-05-21 21:48:09 - Epoch: [5/200] - loss:0.0001, train acc: 44.82%, train F1: 0.4440 | ssl acc: 54.30%
+2025-05-21 21:49:15 - => val acc (cls): 58.30%, val F1 (cls): 0.5728 / val acc (ssl): 52.59%
+2025-05-21 21:49:15 - => cls_loss: 1.2309 / ssl_loss: 1.5817
+2025-05-21 21:50:49 - Epoch: [6/200] - loss:0.0001, train acc: 45.69%, train F1: 0.4532 | ssl acc: 55.56%
+2025-05-21 21:51:44 - => val acc (cls): 60.61%, val F1 (cls): 0.5974 / val acc (ssl): 57.69%
+2025-05-21 21:51:44 - => cls_loss: 1.1883 / ssl_loss: 1.4497
+2025-05-21 21:53:37 - Epoch: [7/200] - loss:0.0001, train acc: 46.65%, train F1: 0.4627 | ssl acc: 57.27%
+2025-05-21 21:54:36 - => val acc (cls): 61.28%, val F1 (cls): 0.6042 / val acc (ssl): 58.02%
+2025-05-21 21:54:36 - => cls_loss: 1.1648 / ssl_loss: 1.4119
+2025-05-21 21:56:15 - Epoch: [8/200] - loss:0.0001, train acc: 47.62%, train F1: 0.4724 | ssl acc: 59.48%
+2025-05-21 21:57:31 - => val acc (cls): 61.58%, val F1 (cls): 0.6068 / val acc (ssl): 60.38%
+2025-05-21 21:57:31 - => cls_loss: 1.1778 / ssl_loss: 1.3395
+2025-05-21 21:59:03 - Epoch: [9/200] - loss:0.0001, train acc: 48.17%, train F1: 0.4783 | ssl acc: 60.58%
+2025-05-21 22:00:05 - => val acc (cls): 62.80%, val F1 (cls): 0.6199 / val acc (ssl): 61.08%
+2025-05-21 22:00:05 - => cls_loss: 1.1350 / ssl_loss: 1.3116
+2025-05-21 22:01:53 - Epoch: [10/200] - loss:0.0001, train acc: 48.70%, train F1: 0.4838 | ssl acc: 62.03%
+2025-05-21 22:02:43 - => val acc (cls): 62.87%, val F1 (cls): 0.6230 / val acc (ssl): 62.07%
+2025-05-21 22:02:43 - => cls_loss: 1.1387 / ssl_loss: 1.2921
+2025-05-21 22:04:48 - Epoch: [11/200] - loss:0.0000, train acc: 49.12%, train F1: 0.4875 | ssl acc: 63.01%
+2025-05-21 22:05:36 - => val acc (cls): 64.52%, val F1 (cls): 0.6381 / val acc (ssl): 61.58%
+2025-05-21 22:05:36 - => cls_loss: 1.0968 / ssl_loss: 1.2826
+2025-05-21 22:07:30 - Epoch: [12/200] - loss:0.0000, train acc: 49.19%, train F1: 0.4886 | ssl acc: 64.26%
+2025-05-21 22:08:39 - => val acc (cls): 64.62%, val F1 (cls): 0.6410 / val acc (ssl): 63.95%
+2025-05-21 22:08:39 - => cls_loss: 1.1001 / ssl_loss: 1.2216
+2025-05-21 22:10:17 - Epoch: [13/200] - loss:0.0000, train acc: 49.45%, train F1: 0.4913 | ssl acc: 65.21%
+2025-05-21 22:11:20 - => val acc (cls): 64.98%, val F1 (cls): 0.6435 / val acc (ssl): 62.81%
+2025-05-21 22:11:20 - => cls_loss: 1.0840 / ssl_loss: 1.2358
+2025-05-21 22:13:12 - Epoch: [14/200] - loss:0.0000, train acc: 50.13%, train F1: 0.4979 | ssl acc: 66.51%
+2025-05-21 22:14:01 - => val acc (cls): 66.19%, val F1 (cls): 0.6545 / val acc (ssl): 65.40%
+2025-05-21 22:14:01 - => cls_loss: 1.0698 / ssl_loss: 1.1387
+2025-05-21 22:16:22 - Epoch: [15/200] - loss:0.0000, train acc: 50.44%, train F1: 0.5010 | ssl acc: 66.96%
+2025-05-21 22:17:09 - => val acc (cls): 65.71%, val F1 (cls): 0.6508 / val acc (ssl): 64.91%
+2025-05-21 22:17:09 - => cls_loss: 1.0733 / ssl_loss: 1.1543
+2025-05-21 22:19:02 - Epoch: [16/200] - loss:0.0000, train acc: 50.48%, train F1: 0.5018 | ssl acc: 68.17%
+2025-05-21 22:20:10 - => val acc (cls): 66.62%, val F1 (cls): 0.6597 / val acc (ssl): 67.58%
+2025-05-21 22:20:10 - => cls_loss: 1.0554 / ssl_loss: 1.0690
+2025-05-21 22:21:46 - Epoch: [17/200] - loss:0.0000, train acc: 50.90%, train F1: 0.5061 | ssl acc: 68.90%
+2025-05-21 22:22:51 - => val acc (cls): 65.81%, val F1 (cls): 0.6525 / val acc (ssl): 68.74%
+2025-05-21 22:22:51 - => cls_loss: 1.0528 / ssl_loss: 1.0413
+2025-05-21 22:24:37 - Epoch: [18/200] - loss:0.0000, train acc: 51.24%, train F1: 0.5096 | ssl acc: 68.89%
+2025-05-21 22:25:28 - => val acc (cls): 65.90%, val F1 (cls): 0.6519 / val acc (ssl): 69.07%
+2025-05-21 22:25:28 - => cls_loss: 1.0483 / ssl_loss: 1.0289
+2025-05-21 22:27:38 - Epoch: [19/200] - loss:0.0000, train acc: 51.62%, train F1: 0.5137 | ssl acc: 69.98%
+2025-05-21 22:28:30 - => val acc (cls): 67.03%, val F1 (cls): 0.6665 / val acc (ssl): 71.02%
+2025-05-21 22:28:30 - => cls_loss: 1.0429 / ssl_loss: 0.9909
+2025-05-21 22:30:25 - Epoch: [20/200] - loss:0.0000, train acc: 52.59%, train F1: 0.5233 | ssl acc: 73.67%
+2025-05-21 22:31:28 - => val acc (cls): 67.46%, val F1 (cls): 0.6691 / val acc (ssl): 72.93%
+2025-05-21 22:31:28 - => cls_loss: 1.0145 / ssl_loss: 0.9232
+2025-05-21 22:33:08 - Epoch: [21/200] - loss:0.0000, train acc: 52.56%, train F1: 0.5226 | ssl acc: 73.70%
+2025-05-21 22:34:23 - => val acc (cls): 68.20%, val F1 (cls): 0.6768 / val acc (ssl): 72.60%
+2025-05-21 22:34:23 - => cls_loss: 0.9999 / ssl_loss: 0.9079
+2025-05-21 22:35:54 - Epoch: [22/200] - loss:0.0000, train acc: 53.07%, train F1: 0.5276 | ssl acc: 74.11%
+2025-05-21 22:36:56 - => val acc (cls): 68.03%, val F1 (cls): 0.6743 / val acc (ssl): 72.17%
+2025-05-21 22:36:56 - => cls_loss: 1.0290 / ssl_loss: 0.9284
+2025-05-21 22:38:48 - Epoch: [23/200] - loss:0.0000, train acc: 53.15%, train F1: 0.5289 | ssl acc: 74.91%
+2025-05-21 22:39:41 - => val acc (cls): 68.88%, val F1 (cls): 0.6835 / val acc (ssl): 73.01%
+2025-05-21 22:39:41 - => cls_loss: 0.9925 / ssl_loss: 0.8910
+2025-05-21 22:41:41 - Epoch: [24/200] - loss:0.0000, train acc: 53.17%, train F1: 0.5290 | ssl acc: 75.16%
+2025-05-21 22:42:35 - => val acc (cls): 68.34%, val F1 (cls): 0.6786 / val acc (ssl): 73.71%
+2025-05-21 22:42:35 - => cls_loss: 1.0006 / ssl_loss: 0.8794
+2025-05-21 22:44:23 - Epoch: [25/200] - loss:0.0000, train acc: 53.25%, train F1: 0.5297 | ssl acc: 75.20%
+2025-05-21 22:45:31 - => val acc (cls): 68.80%, val F1 (cls): 0.6847 / val acc (ssl): 70.93%
+2025-05-21 22:45:31 - => cls_loss: 0.9904 / ssl_loss: 0.9359
+2025-05-21 22:47:06 - Epoch: [26/200] - loss:0.0000, train acc: 53.55%, train F1: 0.5329 | ssl acc: 75.75%
+2025-05-21 22:48:07 - => val acc (cls): 69.16%, val F1 (cls): 0.6880 / val acc (ssl): 74.01%
+2025-05-21 22:48:07 - => cls_loss: 0.9882 / ssl_loss: 0.8515
+2025-05-21 22:50:00 - Epoch: [27/200] - loss:0.0000, train acc: 53.86%, train F1: 0.5358 | ssl acc: 75.89%
+2025-05-21 22:50:48 - => val acc (cls): 68.99%, val F1 (cls): 0.6849 / val acc (ssl): 73.65%
+2025-05-21 22:50:48 - => cls_loss: 0.9851 / ssl_loss: 0.8461
+2025-05-21 22:52:55 - Epoch: [28/200] - loss:0.0000, train acc: 53.86%, train F1: 0.5357 | ssl acc: 76.41%
+2025-05-21 22:53:44 - => val acc (cls): 69.65%, val F1 (cls): 0.6917 / val acc (ssl): 76.02%
+2025-05-21 22:53:44 - => cls_loss: 0.9668 / ssl_loss: 0.8111
+2025-05-21 22:55:40 - Epoch: [29/200] - loss:0.0000, train acc: 54.04%, train F1: 0.5376 | ssl acc: 76.43%
+2025-05-21 22:56:48 - => val acc (cls): 69.24%, val F1 (cls): 0.6878 / val acc (ssl): 74.74%
+2025-05-21 22:56:48 - => cls_loss: 0.9813 / ssl_loss: 0.8392
+2025-05-21 22:58:31 - Epoch: [30/200] - loss:0.0000, train acc: 54.04%, train F1: 0.5377 | ssl acc: 76.82%
+2025-05-21 22:59:33 - => val acc (cls): 69.17%, val F1 (cls): 0.6878 / val acc (ssl): 75.14%
+2025-05-21 22:59:33 - => cls_loss: 0.9708 / ssl_loss: 0.8178
+2025-05-21 23:01:25 - Epoch: [31/200] - loss:0.0000, train acc: 53.87%, train F1: 0.5358 | ssl acc: 76.87%
+2025-05-21 23:02:12 - => val acc (cls): 69.94%, val F1 (cls): 0.6958 / val acc (ssl): 72.38%
+2025-05-21 23:02:12 - => cls_loss: 0.9676 / ssl_loss: 0.8981
+2025-05-21 23:04:22 - Epoch: [32/200] - loss:0.0000, train acc: 54.21%, train F1: 0.5394 | ssl acc: 77.51%
+2025-05-21 23:05:13 - => val acc (cls): 69.37%, val F1 (cls): 0.6881 / val acc (ssl): 75.29%
+2025-05-21 23:05:13 - => cls_loss: 0.9707 / ssl_loss: 0.8145
+2025-05-21 23:07:05 - Epoch: [33/200] - loss:0.0000, train acc: 53.93%, train F1: 0.5365 | ssl acc: 77.43%
+2025-05-21 23:08:13 - => val acc (cls): 69.16%, val F1 (cls): 0.6860 / val acc (ssl): 75.62%
+2025-05-21 23:08:13 - => cls_loss: 0.9676 / ssl_loss: 0.8122
+2025-05-21 23:09:50 - Epoch: [34/200] - loss:0.0000, train acc: 54.25%, train F1: 0.5395 | ssl acc: 77.83%
+2025-05-21 23:11:09 - => val acc (cls): 70.11%, val F1 (cls): 0.6971 / val acc (ssl): 77.12%
+2025-05-21 23:11:09 - => cls_loss: 0.9652 / ssl_loss: 0.7826
+2025-05-21 23:12:49 - Epoch: [35/200] - loss:0.0000, train acc: 54.14%, train F1: 0.5384 | ssl acc: 78.07%
+2025-05-21 23:13:50 - => val acc (cls): 69.37%, val F1 (cls): 0.6904 / val acc (ssl): 76.84%
+2025-05-21 23:13:50 - => cls_loss: 0.9812 / ssl_loss: 0.7689
+2025-05-21 23:15:47 - Epoch: [36/200] - loss:0.0000, train acc: 54.63%, train F1: 0.5436 | ssl acc: 78.15%
+2025-05-21 23:16:40 - => val acc (cls): 69.93%, val F1 (cls): 0.6959 / val acc (ssl): 75.35%
+2025-05-21 23:16:40 - => cls_loss: 0.9600 / ssl_loss: 0.7985
+2025-05-21 23:18:36 - Epoch: [37/200] - loss:0.0000, train acc: 54.18%, train F1: 0.5393 | ssl acc: 78.19%
+2025-05-21 23:19:33 - => val acc (cls): 69.87%, val F1 (cls): 0.6931 / val acc (ssl): 77.30%
+2025-05-21 23:19:33 - => cls_loss: 0.9465 / ssl_loss: 0.7653
+2025-05-21 23:21:17 - Epoch: [38/200] - loss:0.0000, train acc: 54.66%, train F1: 0.5438 | ssl acc: 78.54%
+2025-05-21 23:22:26 - => val acc (cls): 70.30%, val F1 (cls): 0.6993 / val acc (ssl): 76.86%
+2025-05-21 23:22:26 - => cls_loss: 0.9540 / ssl_loss: 0.7588
+2025-05-21 23:24:04 - Epoch: [39/200] - loss:0.0000, train acc: 54.94%, train F1: 0.5466 | ssl acc: 78.54%
+2025-05-21 23:25:04 - => val acc (cls): 70.57%, val F1 (cls): 0.7026 / val acc (ssl): 77.07%
+2025-05-21 23:25:04 - => cls_loss: 0.9487 / ssl_loss: 0.7854
+2025-05-21 23:27:03 - Epoch: [40/200] - loss:0.0000, train acc: 55.16%, train F1: 0.5492 | ssl acc: 80.71%
+2025-05-21 23:27:59 - => val acc (cls): 70.57%, val F1 (cls): 0.7010 / val acc (ssl): 79.44%
+2025-05-21 23:27:59 - => cls_loss: 0.9492 / ssl_loss: 0.7057
+2025-05-21 23:30:15 - Epoch: [41/200] - loss:0.0000, train acc: 55.21%, train F1: 0.5493 | ssl acc: 80.70%
+2025-05-21 23:31:01 - => val acc (cls): 70.45%, val F1 (cls): 0.7005 / val acc (ssl): 79.20%
+2025-05-21 23:31:01 - => cls_loss: 0.9362 / ssl_loss: 0.7052
+2025-05-21 23:32:57 - Epoch: [42/200] - loss:0.0000, train acc: 54.87%, train F1: 0.5460 | ssl acc: 80.94%
+2025-05-21 23:34:01 - => val acc (cls): 71.06%, val F1 (cls): 0.7068 / val acc (ssl): 79.80%
+2025-05-21 23:34:01 - => cls_loss: 0.9439 / ssl_loss: 0.6833
+2025-05-21 23:35:43 - Epoch: [43/200] - loss:0.0000, train acc: 55.18%, train F1: 0.5492 | ssl acc: 81.12%
+2025-05-21 23:36:50 - => val acc (cls): 70.94%, val F1 (cls): 0.7051 / val acc (ssl): 79.64%
+2025-05-21 23:36:50 - => cls_loss: 0.9423 / ssl_loss: 0.6787
+2025-05-21 23:38:36 - Epoch: [44/200] - loss:0.0000, train acc: 55.59%, train F1: 0.5531 | ssl acc: 81.05%
+2025-05-21 23:39:28 - => val acc (cls): 70.81%, val F1 (cls): 0.7036 / val acc (ssl): 79.47%
+2025-05-21 23:39:28 - => cls_loss: 0.9263 / ssl_loss: 0.6845
+2025-05-21 23:41:32 - Epoch: [45/200] - loss:0.0000, train acc: 55.36%, train F1: 0.5508 | ssl acc: 81.38%
+2025-05-21 23:42:24 - => val acc (cls): 70.86%, val F1 (cls): 0.7039 / val acc (ssl): 80.44%
+2025-05-21 23:42:24 - => cls_loss: 0.9289 / ssl_loss: 0.6753
+2025-05-21 23:44:25 - Epoch: [46/200] - loss:0.0000, train acc: 55.71%, train F1: 0.5545 | ssl acc: 81.44%
+2025-05-21 23:45:25 - => val acc (cls): 71.34%, val F1 (cls): 0.7100 / val acc (ssl): 80.02%
+2025-05-21 23:45:25 - => cls_loss: 0.9199 / ssl_loss: 0.6750
+2025-05-21 23:47:06 - Epoch: [47/200] - loss:0.0000, train acc: 55.81%, train F1: 0.5556 | ssl acc: 81.33%
+2025-05-21 23:48:24 - => val acc (cls): 71.10%, val F1 (cls): 0.7070 / val acc (ssl): 80.44%
+2025-05-21 23:48:24 - => cls_loss: 0.9402 / ssl_loss: 0.6651
+2025-05-21 23:49:54 - Epoch: [48/200] - loss:0.0000, train acc: 55.50%, train F1: 0.5524 | ssl acc: 81.58%
+2025-05-21 23:51:00 - => val acc (cls): 71.26%, val F1 (cls): 0.7091 / val acc (ssl): 79.36%
+2025-05-21 23:51:00 - => cls_loss: 0.9259 / ssl_loss: 0.6797
+2025-05-21 23:52:45 - Epoch: [49/200] - loss:0.0000, train acc: 55.69%, train F1: 0.5546 | ssl acc: 81.86%
+2025-05-21 23:53:36 - => val acc (cls): 71.59%, val F1 (cls): 0.7126 / val acc (ssl): 80.01%
+2025-05-21 23:53:36 - => cls_loss: 0.9192 / ssl_loss: 0.6712
+2025-05-21 23:55:46 - Epoch: [50/200] - loss:0.0000, train acc: 55.77%, train F1: 0.5554 | ssl acc: 82.10%
+2025-05-21 23:56:35 - => val acc (cls): 71.77%, val F1 (cls): 0.7144 / val acc (ssl): 80.28%
+2025-05-21 23:56:35 - => cls_loss: 0.9149 / ssl_loss: 0.6730
+2025-05-21 23:58:32 - Epoch: [51/200] - loss:0.0000, train acc: 55.97%, train F1: 0.5571 | ssl acc: 82.03%
+2025-05-21 23:59:34 - => val acc (cls): 71.90%, val F1 (cls): 0.7157 / val acc (ssl): 80.88%
+2025-05-21 23:59:34 - => cls_loss: 0.9199 / ssl_loss: 0.6563
+2025-05-22 00:01:13 - Epoch: [52/200] - loss:0.0000, train acc: 55.97%, train F1: 0.5572 | ssl acc: 82.20%
+2025-05-22 00:02:19 - => val acc (cls): 71.35%, val F1 (cls): 0.7106 / val acc (ssl): 80.08%
+2025-05-22 00:02:19 - => cls_loss: 0.9139 / ssl_loss: 0.6667
+2025-05-22 00:04:08 - Epoch: [53/200] - loss:0.0000, train acc: 55.96%, train F1: 0.5569 | ssl acc: 82.34%
+2025-05-22 00:05:01 - => val acc (cls): 71.49%, val F1 (cls): 0.7117 / val acc (ssl): 80.88%
+2025-05-22 00:05:01 - => cls_loss: 0.9235 / ssl_loss: 0.6586
+2025-05-22 00:07:22 - Epoch: [54/200] - loss:0.0000, train acc: 55.45%, train F1: 0.5522 | ssl acc: 82.45%
+2025-05-22 00:08:10 - => val acc (cls): 71.10%, val F1 (cls): 0.7066 / val acc (ssl): 80.14%
+2025-05-22 00:08:10 - => cls_loss: 0.9314 / ssl_loss: 0.6741
+2025-05-22 00:10:18 - Epoch: [55/200] - loss:0.0000, train acc: 56.16%, train F1: 0.5590 | ssl acc: 82.28%
+2025-05-22 00:11:17 - => val acc (cls): 71.43%, val F1 (cls): 0.7111 / val acc (ssl): 80.32%
+2025-05-22 00:11:17 - => cls_loss: 0.9310 / ssl_loss: 0.6695
+2025-05-22 00:13:08 - Epoch: [56/200] - loss:0.0000, train acc: 55.96%, train F1: 0.5570 | ssl acc: 82.42%
+2025-05-22 00:14:15 - => val acc (cls): 71.85%, val F1 (cls): 0.7150 / val acc (ssl): 80.90%
+2025-05-22 00:14:15 - => cls_loss: 0.9123 / ssl_loss: 0.6436
+2025-05-22 00:16:07 - Epoch: [57/200] - loss:0.0000, train acc: 56.22%, train F1: 0.5595 | ssl acc: 82.46%
+2025-05-22 00:17:09 - => val acc (cls): 71.96%, val F1 (cls): 0.7157 / val acc (ssl): 81.45%
+2025-05-22 00:17:09 - => cls_loss: 0.9196 / ssl_loss: 0.6347
+2025-05-22 00:19:03 - Epoch: [58/200] - loss:0.0000, train acc: 55.88%, train F1: 0.5563 | ssl acc: 82.44%
+2025-05-22 00:19:54 - => val acc (cls): 71.20%, val F1 (cls): 0.7095 / val acc (ssl): 80.92%
+2025-05-22 00:19:54 - => cls_loss: 0.9311 / ssl_loss: 0.6363
+2025-05-22 00:22:03 - Epoch: [59/200] - loss:0.0000, train acc: 56.01%, train F1: 0.5576 | ssl acc: 82.67%
+2025-05-22 00:22:57 - => val acc (cls): 71.02%, val F1 (cls): 0.7058 / val acc (ssl): 81.39%
+2025-05-22 00:22:57 - => cls_loss: 0.9229 / ssl_loss: 0.6289
+2025-05-22 00:24:48 - Epoch: [60/200] - loss:0.0000, train acc: 56.66%, train F1: 0.5639 | ssl acc: 83.72%
+2025-05-22 00:25:59 - => val acc (cls): 71.41%, val F1 (cls): 0.7107 / val acc (ssl): 82.08%
+2025-05-22 00:25:59 - => cls_loss: 0.9271 / ssl_loss: 0.6171
+2025-05-22 00:27:33 - Epoch: [61/200] - loss:0.0000, train acc: 56.48%, train F1: 0.5627 | ssl acc: 83.81%
+2025-05-22 00:28:46 - => val acc (cls): 71.54%, val F1 (cls): 0.7118 / val acc (ssl): 81.83%
+2025-05-22 00:28:46 - => cls_loss: 0.9136 / ssl_loss: 0.6136
+2025-05-22 00:30:24 - Epoch: [62/200] - loss:0.0000, train acc: 56.58%, train F1: 0.5631 | ssl acc: 83.92%
+2025-05-22 00:31:21 - => val acc (cls): 71.66%, val F1 (cls): 0.7131 / val acc (ssl): 82.02%
+2025-05-22 00:31:21 - => cls_loss: 0.9041 / ssl_loss: 0.6099
+2025-05-22 00:33:28 - Epoch: [63/200] - loss:0.0000, train acc: 56.69%, train F1: 0.5645 | ssl acc: 83.86%
+2025-05-22 00:34:16 - => val acc (cls): 72.03%, val F1 (cls): 0.7166 / val acc (ssl): 81.74%
+2025-05-22 00:34:16 - => cls_loss: 0.9071 / ssl_loss: 0.6152
+2025-05-22 00:36:24 - Epoch: [64/200] - loss:0.0000, train acc: 56.42%, train F1: 0.5618 | ssl acc: 83.93%
+2025-05-22 00:37:16 - => val acc (cls): 72.11%, val F1 (cls): 0.7176 / val acc (ssl): 82.30%
+2025-05-22 00:37:16 - => cls_loss: 0.9043 / ssl_loss: 0.6152
+2025-05-22 00:39:05 - Epoch: [65/200] - loss:0.0000, train acc: 56.66%, train F1: 0.5641 | ssl acc: 83.97%
+2025-05-22 00:40:12 - => val acc (cls): 71.55%, val F1 (cls): 0.7124 / val acc (ssl): 82.16%
+2025-05-22 00:40:12 - => cls_loss: 0.9132 / ssl_loss: 0.6071
+2025-05-22 00:41:51 - Epoch: [66/200] - loss:0.0000, train acc: 56.83%, train F1: 0.5655 | ssl acc: 83.94%
+2025-05-22 00:42:54 - => val acc (cls): 72.48%, val F1 (cls): 0.7209 / val acc (ssl): 82.10%
+2025-05-22 00:42:54 - => cls_loss: 0.8868 / ssl_loss: 0.6067
+2025-05-22 00:44:53 - Epoch: [67/200] - loss:0.0000, train acc: 56.63%, train F1: 0.5635 | ssl acc: 84.02%
+2025-05-22 00:45:40 - => val acc (cls): 71.71%, val F1 (cls): 0.7131 / val acc (ssl): 82.14%
+2025-05-22 00:45:40 - => cls_loss: 0.9166 / ssl_loss: 0.6011
+2025-05-22 00:47:57 - Epoch: [68/200] - loss:0.0000, train acc: 56.69%, train F1: 0.5643 | ssl acc: 84.17%
+2025-05-22 00:48:44 - => val acc (cls): 72.18%, val F1 (cls): 0.7182 / val acc (ssl): 82.37%
+2025-05-22 00:48:44 - => cls_loss: 0.8950 / ssl_loss: 0.6020
+2025-05-22 00:50:45 - Epoch: [69/200] - loss:0.0000, train acc: 56.66%, train F1: 0.5640 | ssl acc: 84.16%
+2025-05-22 00:51:53 - => val acc (cls): 72.10%, val F1 (cls): 0.7182 / val acc (ssl): 82.22%
+2025-05-22 00:51:53 - => cls_loss: 0.9083 / ssl_loss: 0.5989
+2025-05-22 00:53:33 - Epoch: [70/200] - loss:0.0000, train acc: 56.49%, train F1: 0.5623 | ssl acc: 84.38%
+2025-05-22 00:54:43 - => val acc (cls): 71.98%, val F1 (cls): 0.7166 / val acc (ssl): 82.33%
+2025-05-22 00:54:43 - => cls_loss: 0.8935 / ssl_loss: 0.6025
+2025-05-22 00:56:29 - Epoch: [71/200] - loss:0.0000, train acc: 56.89%, train F1: 0.5666 | ssl acc: 84.21%
+2025-05-22 00:57:26 - => val acc (cls): 72.43%, val F1 (cls): 0.7205 / val acc (ssl): 82.92%
+2025-05-22 00:57:26 - => cls_loss: 0.8946 / ssl_loss: 0.5928
+2025-05-22 00:59:23 - Epoch: [72/200] - loss:0.0000, train acc: 56.85%, train F1: 0.5660 | ssl acc: 84.38%
+2025-05-22 01:00:18 - => val acc (cls): 72.44%, val F1 (cls): 0.7211 / val acc (ssl): 82.08%
+2025-05-22 01:00:18 - => cls_loss: 0.8902 / ssl_loss: 0.6025
+2025-05-22 01:02:22 - Epoch: [73/200] - loss:0.0000, train acc: 56.62%, train F1: 0.5638 | ssl acc: 84.31%
+2025-05-22 01:03:31 - => val acc (cls): 72.26%, val F1 (cls): 0.7195 / val acc (ssl): 82.50%
+2025-05-22 01:03:31 - => cls_loss: 0.8854 / ssl_loss: 0.5973
+2025-05-22 01:05:18 - Epoch: [74/200] - loss:0.0000, train acc: 56.58%, train F1: 0.5633 | ssl acc: 84.22%
+2025-05-22 01:06:33 - => val acc (cls): 72.02%, val F1 (cls): 0.7171 / val acc (ssl): 82.21%
+2025-05-22 01:06:33 - => cls_loss: 0.8982 / ssl_loss: 0.6103
+2025-05-22 01:08:07 - Epoch: [75/200] - loss:0.0000, train acc: 56.56%, train F1: 0.5632 | ssl acc: 84.25%
+2025-05-22 01:09:13 - => val acc (cls): 71.91%, val F1 (cls): 0.7159 / val acc (ssl): 82.54%
+2025-05-22 01:09:13 - => cls_loss: 0.9015 / ssl_loss: 0.6002
+2025-05-22 01:11:02 - Epoch: [76/200] - loss:0.0000, train acc: 56.65%, train F1: 0.5640 | ssl acc: 84.51%
+2025-05-22 01:11:50 - => val acc (cls): 72.49%, val F1 (cls): 0.7212 / val acc (ssl): 82.85%
+2025-05-22 01:11:50 - => cls_loss: 0.8891 / ssl_loss: 0.5973
+2025-05-22 01:14:06 - Epoch: [77/200] - loss:0.0000, train acc: 56.60%, train F1: 0.5633 | ssl acc: 84.40%
+2025-05-22 01:14:51 - => val acc (cls): 72.38%, val F1 (cls): 0.7202 / val acc (ssl): 82.60%
+2025-05-22 01:14:51 - => cls_loss: 0.8985 / ssl_loss: 0.6044
+2025-05-22 01:16:55 - Epoch: [78/200] - loss:0.0000, train acc: 56.87%, train F1: 0.5662 | ssl acc: 84.50%
+2025-05-22 01:17:57 - => val acc (cls): 72.02%, val F1 (cls): 0.7170 / val acc (ssl): 82.34%
+2025-05-22 01:17:57 - => cls_loss: 0.8962 / ssl_loss: 0.6065
+2025-05-22 01:19:43 - Epoch: [79/200] - loss:0.0000, train acc: 57.11%, train F1: 0.5686 | ssl acc: 84.43%
+2025-05-22 01:20:50 - => val acc (cls): 72.21%, val F1 (cls): 0.7188 / val acc (ssl): 82.99%
+2025-05-22 01:20:50 - => cls_loss: 0.8951 / ssl_loss: 0.5882
+2025-05-22 01:22:44 - Epoch: [80/200] - loss:0.0000, train acc: 56.92%, train F1: 0.5666 | ssl acc: 85.12%
+2025-05-22 01:23:40 - => val acc (cls): 72.28%, val F1 (cls): 0.7187 / val acc (ssl): 82.68%
+2025-05-22 01:23:40 - => cls_loss: 0.8923 / ssl_loss: 0.5842
+2025-05-22 01:25:47 - Epoch: [81/200] - loss:0.0000, train acc: 56.85%, train F1: 0.5661 | ssl acc: 84.99%
+2025-05-22 01:26:34 - => val acc (cls): 72.30%, val F1 (cls): 0.7190 / val acc (ssl): 82.81%
+2025-05-22 01:26:34 - => cls_loss: 0.9001 / ssl_loss: 0.5767
+2025-05-22 01:28:44 - Epoch: [82/200] - loss:0.0000, train acc: 56.67%, train F1: 0.5642 | ssl acc: 85.24%
+2025-05-22 01:29:35 - => val acc (cls): 72.15%, val F1 (cls): 0.7178 / val acc (ssl): 83.23%
+2025-05-22 01:29:35 - => cls_loss: 0.9003 / ssl_loss: 0.5702
+2025-05-22 01:31:29 - Epoch: [83/200] - loss:0.0000, train acc: 56.93%, train F1: 0.5669 | ssl acc: 85.15%
+2025-05-22 01:32:40 - => val acc (cls): 72.20%, val F1 (cls): 0.7186 / val acc (ssl): 82.70%
+2025-05-22 01:32:40 - => cls_loss: 0.8969 / ssl_loss: 0.5810
+2025-05-22 01:34:19 - Epoch: [84/200] - loss:0.0000, train acc: 57.18%, train F1: 0.5694 | ssl acc: 85.14%
+2025-05-22 01:35:29 - => val acc (cls): 72.18%, val F1 (cls): 0.7186 / val acc (ssl): 83.48%
+2025-05-22 01:35:29 - => cls_loss: 0.8962 / ssl_loss: 0.5781
+2025-05-22 01:37:13 - Epoch: [85/200] - loss:0.0000, train acc: 57.08%, train F1: 0.5687 | ssl acc: 85.33%
+2025-05-22 01:38:10 - => val acc (cls): 72.50%, val F1 (cls): 0.7221 / val acc (ssl): 82.87%
+2025-05-22 01:38:10 - => cls_loss: 0.8979 / ssl_loss: 0.5766
+2025-05-22 01:40:20 - Epoch: [86/200] - loss:0.0000, train acc: 56.94%, train F1: 0.5670 | ssl acc: 85.33%
+2025-05-22 01:41:14 - => val acc (cls): 72.15%, val F1 (cls): 0.7182 / val acc (ssl): 82.79%
+2025-05-22 01:41:14 - => cls_loss: 0.8926 / ssl_loss: 0.5773
+2025-05-22 01:43:13 - Epoch: [87/200] - loss:0.0000, train acc: 57.32%, train F1: 0.5709 | ssl acc: 85.45%
+2025-05-22 01:44:18 - => val acc (cls): 72.48%, val F1 (cls): 0.7220 / val acc (ssl): 83.13%
+2025-05-22 01:44:18 - => cls_loss: 0.8922 / ssl_loss: 0.5696
+2025-05-22 01:46:02 - Epoch: [88/200] - loss:0.0000, train acc: 57.26%, train F1: 0.5702 | ssl acc: 85.24%
+2025-05-22 01:47:11 - => val acc (cls): 72.42%, val F1 (cls): 0.7211 / val acc (ssl): 83.29%
+2025-05-22 01:47:11 - => cls_loss: 0.8961 / ssl_loss: 0.5763
+2025-05-22 01:48:53 - Epoch: [89/200] - loss:0.0000, train acc: 57.19%, train F1: 0.5692 | ssl acc: 85.19%
+2025-05-22 01:49:55 - => val acc (cls): 72.42%, val F1 (cls): 0.7202 / val acc (ssl): 82.89%
+2025-05-22 01:49:55 - => cls_loss: 0.8786 / ssl_loss: 0.5833
+2025-05-22 01:51:56 - Epoch: [90/200] - loss:0.0000, train acc: 57.03%, train F1: 0.5679 | ssl acc: 85.21%
+2025-05-22 01:52:44 - => val acc (cls): 72.26%, val F1 (cls): 0.7189 / val acc (ssl): 83.54%
+2025-05-22 01:52:44 - => cls_loss: 0.8967 / ssl_loss: 0.5609
+2025-05-22 01:54:58 - Epoch: [91/200] - loss:0.0000, train acc: 57.41%, train F1: 0.5718 | ssl acc: 85.35%
+2025-05-22 01:55:49 - => val acc (cls): 72.51%, val F1 (cls): 0.7213 / val acc (ssl): 83.35%
+2025-05-22 01:55:49 - => cls_loss: 0.8968 / ssl_loss: 0.5682
+2025-05-22 01:57:50 - Epoch: [92/200] - loss:0.0000, train acc: 57.27%, train F1: 0.5701 | ssl acc: 85.40%
+2025-05-22 01:59:00 - => val acc (cls): 72.81%, val F1 (cls): 0.7248 / val acc (ssl): 83.60%
+2025-05-22 01:59:00 - => cls_loss: 0.8850 / ssl_loss: 0.5770
+2025-05-22 02:00:43 - Epoch: [93/200] - loss:0.0000, train acc: 57.19%, train F1: 0.5694 | ssl acc: 85.32%
+2025-05-22 02:01:48 - => val acc (cls): 72.37%, val F1 (cls): 0.7206 / val acc (ssl): 83.25%
+2025-05-22 02:01:48 - => cls_loss: 0.8865 / ssl_loss: 0.5751
+2025-05-22 02:03:41 - Epoch: [94/200] - loss:0.0000, train acc: 57.49%, train F1: 0.5726 | ssl acc: 85.42%
+2025-05-22 02:04:33 - => val acc (cls): 72.68%, val F1 (cls): 0.7237 / val acc (ssl): 83.33%
+2025-05-22 02:04:33 - => cls_loss: 0.8808 / ssl_loss: 0.5721
+2025-05-22 02:06:44 - Epoch: [95/200] - loss:0.0000, train acc: 57.40%, train F1: 0.5714 | ssl acc: 85.36%
+2025-05-22 02:07:33 - => val acc (cls): 72.52%, val F1 (cls): 0.7216 / val acc (ssl): 83.38%
+2025-05-22 02:07:33 - => cls_loss: 0.8843 / ssl_loss: 0.5703
+2025-05-22 02:09:43 - Epoch: [96/200] - loss:0.0000, train acc: 57.21%, train F1: 0.5696 | ssl acc: 85.21%
+2025-05-22 02:10:40 - => val acc (cls): 72.80%, val F1 (cls): 0.7254 / val acc (ssl): 83.45%
+2025-05-22 02:10:40 - => cls_loss: 0.8893 / ssl_loss: 0.5724
+2025-05-22 02:12:25 - Epoch: [97/200] - loss:0.0000, train acc: 57.07%, train F1: 0.5682 | ssl acc: 85.51%
+2025-05-22 02:13:40 - => val acc (cls): 72.51%, val F1 (cls): 0.7219 / val acc (ssl): 83.68%
+2025-05-22 02:13:40 - => cls_loss: 0.8887 / ssl_loss: 0.5655
+2025-05-22 02:15:11 - Epoch: [98/200] - loss:0.0000, train acc: 57.29%, train F1: 0.5706 | ssl acc: 85.23%
+2025-05-22 02:16:27 - => val acc (cls): 72.35%, val F1 (cls): 0.7198 / val acc (ssl): 83.75%
+2025-05-22 02:16:27 - => cls_loss: 0.8846 / ssl_loss: 0.5567
+2025-05-22 02:18:13 - Epoch: [99/200] - loss:0.0000, train acc: 57.40%, train F1: 0.5714 | ssl acc: 85.32%
+2025-05-22 02:19:12 - => val acc (cls): 72.84%, val F1 (cls): 0.7254 / val acc (ssl): 83.59%
+2025-05-22 02:19:12 - => cls_loss: 0.8870 / ssl_loss: 0.5756
+2025-05-22 02:21:19 - Epoch: [100/200] - loss:0.0000, train acc: 57.39%, train F1: 0.5714 | ssl acc: 85.94%
+2025-05-22 02:22:11 - => val acc (cls): 72.74%, val F1 (cls): 0.7239 / val acc (ssl): 83.84%
+2025-05-22 02:22:11 - => cls_loss: 0.8832 / ssl_loss: 0.5664
+2025-05-22 02:24:08 - Epoch: [101/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5721 | ssl acc: 85.68%
+2025-05-22 02:25:08 - => val acc (cls): 72.82%, val F1 (cls): 0.7257 / val acc (ssl): 83.42%
+2025-05-22 02:25:08 - => cls_loss: 0.8810 / ssl_loss: 0.5667
+2025-05-22 02:26:52 - Epoch: [102/200] - loss:0.0000, train acc: 57.40%, train F1: 0.5714 | ssl acc: 85.75%
+2025-05-22 02:27:59 - => val acc (cls): 73.05%, val F1 (cls): 0.7274 / val acc (ssl): 83.70%
+2025-05-22 02:27:59 - => cls_loss: 0.8845 / ssl_loss: 0.5652
+2025-05-22 02:29:46 - Epoch: [103/200] - loss:0.0000, train acc: 57.43%, train F1: 0.5718 | ssl acc: 85.91%
+2025-05-22 02:30:43 - => val acc (cls): 72.90%, val F1 (cls): 0.7259 / val acc (ssl): 83.88%
+2025-05-22 02:30:43 - => cls_loss: 0.8762 / ssl_loss: 0.5616
+2025-05-22 02:32:45 - Epoch: [104/200] - loss:0.0000, train acc: 57.34%, train F1: 0.5711 | ssl acc: 85.67%
+2025-05-22 02:33:35 - => val acc (cls): 72.72%, val F1 (cls): 0.7242 / val acc (ssl): 83.59%
+2025-05-22 02:33:35 - => cls_loss: 0.8792 / ssl_loss: 0.5581
+2025-05-22 02:35:49 - Epoch: [105/200] - loss:0.0000, train acc: 57.37%, train F1: 0.5712 | ssl acc: 85.90%
+2025-05-22 02:36:37 - => val acc (cls): 72.86%, val F1 (cls): 0.7257 / val acc (ssl): 83.67%
+2025-05-22 02:36:37 - => cls_loss: 0.8738 / ssl_loss: 0.5641
+2025-05-22 02:38:34 - Epoch: [106/200] - loss:0.0000, train acc: 57.68%, train F1: 0.5745 | ssl acc: 85.85%
+2025-05-22 02:39:41 - => val acc (cls): 72.81%, val F1 (cls): 0.7256 / val acc (ssl): 83.78%
+2025-05-22 02:39:41 - => cls_loss: 0.8781 / ssl_loss: 0.5538
+2025-05-22 02:41:30 - Epoch: [107/200] - loss:0.0000, train acc: 57.74%, train F1: 0.5750 | ssl acc: 85.83%
+2025-05-22 02:42:35 - => val acc (cls): 72.86%, val F1 (cls): 0.7254 / val acc (ssl): 84.08%
+2025-05-22 02:42:35 - => cls_loss: 0.8747 / ssl_loss: 0.5523
+2025-05-22 02:44:30 - Epoch: [108/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5740 | ssl acc: 85.67%
+2025-05-22 02:45:22 - => val acc (cls): 72.44%, val F1 (cls): 0.7209 / val acc (ssl): 83.54%
+2025-05-22 02:45:22 - => cls_loss: 0.8839 / ssl_loss: 0.5561
+2025-05-22 02:47:32 - Epoch: [109/200] - loss:0.0000, train acc: 57.59%, train F1: 0.5734 | ssl acc: 85.96%
+2025-05-22 02:48:26 - => val acc (cls): 72.44%, val F1 (cls): 0.7211 / val acc (ssl): 84.00%
+2025-05-22 02:48:26 - => cls_loss: 0.8861 / ssl_loss: 0.5552
+2025-05-22 02:50:29 - Epoch: [110/200] - loss:0.0000, train acc: 57.62%, train F1: 0.5740 | ssl acc: 85.75%
+2025-05-22 02:51:34 - => val acc (cls): 72.56%, val F1 (cls): 0.7226 / val acc (ssl): 84.20%
+2025-05-22 02:51:34 - => cls_loss: 0.8811 / ssl_loss: 0.5563
+2025-05-22 02:53:18 - Epoch: [111/200] - loss:0.0000, train acc: 57.37%, train F1: 0.5710 | ssl acc: 85.72%
+2025-05-22 02:54:34 - => val acc (cls): 72.55%, val F1 (cls): 0.7223 / val acc (ssl): 84.14%
+2025-05-22 02:54:34 - => cls_loss: 0.8790 / ssl_loss: 0.5497
+2025-05-22 02:56:11 - Epoch: [112/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5722 | ssl acc: 86.00%
+2025-05-22 02:57:13 - => val acc (cls): 72.66%, val F1 (cls): 0.7228 / val acc (ssl): 83.68%
+2025-05-22 02:57:13 - => cls_loss: 0.8797 / ssl_loss: 0.5614
+2025-05-22 02:59:15 - Epoch: [113/200] - loss:0.0000, train acc: 57.42%, train F1: 0.5716 | ssl acc: 85.85%
+2025-05-22 03:00:07 - => val acc (cls): 72.69%, val F1 (cls): 0.7232 / val acc (ssl): 83.35%
+2025-05-22 03:00:07 - => cls_loss: 0.8786 / ssl_loss: 0.5609
+2025-05-22 03:02:16 - Epoch: [114/200] - loss:0.0000, train acc: 57.64%, train F1: 0.5740 | ssl acc: 85.72%
+2025-05-22 03:03:05 - => val acc (cls): 72.71%, val F1 (cls): 0.7242 / val acc (ssl): 83.97%
+2025-05-22 03:03:05 - => cls_loss: 0.8911 / ssl_loss: 0.5502
+2025-05-22 03:05:04 - Epoch: [115/200] - loss:0.0000, train acc: 57.35%, train F1: 0.5710 | ssl acc: 85.73%
+2025-05-22 03:06:10 - => val acc (cls): 72.78%, val F1 (cls): 0.7242 / val acc (ssl): 83.86%
+2025-05-22 03:06:10 - => cls_loss: 0.8774 / ssl_loss: 0.5591
+2025-05-22 03:07:55 - Epoch: [116/200] - loss:0.0000, train acc: 57.72%, train F1: 0.5746 | ssl acc: 85.71%
+2025-05-22 03:09:02 - => val acc (cls): 72.96%, val F1 (cls): 0.7265 / val acc (ssl): 83.72%
+2025-05-22 03:09:02 - => cls_loss: 0.8786 / ssl_loss: 0.5566
+2025-05-22 03:11:03 - Epoch: [117/200] - loss:0.0000, train acc: 57.43%, train F1: 0.5716 | ssl acc: 85.85%
+2025-05-22 03:11:55 - => val acc (cls): 72.87%, val F1 (cls): 0.7249 / val acc (ssl): 84.13%
+2025-05-22 03:11:55 - => cls_loss: 0.8734 / ssl_loss: 0.5512
+2025-05-22 03:14:07 - Epoch: [118/200] - loss:0.0000, train acc: 57.35%, train F1: 0.5708 | ssl acc: 85.84%
+2025-05-22 03:14:53 - => val acc (cls): 72.89%, val F1 (cls): 0.7256 / val acc (ssl): 84.08%
+2025-05-22 03:14:53 - => cls_loss: 0.8831 / ssl_loss: 0.5513
+2025-05-22 03:17:03 - Epoch: [119/200] - loss:0.0000, train acc: 57.50%, train F1: 0.5726 | ssl acc: 85.83%
+2025-05-22 03:17:55 - => val acc (cls): 72.92%, val F1 (cls): 0.7263 / val acc (ssl): 84.18%
+2025-05-22 03:17:55 - => cls_loss: 0.8791 / ssl_loss: 0.5523
+2025-05-22 03:19:49 - Epoch: [120/200] - loss:0.0000, train acc: 57.48%, train F1: 0.5725 | ssl acc: 86.16%
+2025-05-22 03:20:58 - => val acc (cls): 72.84%, val F1 (cls): 0.7254 / val acc (ssl): 84.05%
+2025-05-22 03:20:58 - => cls_loss: 0.8810 / ssl_loss: 0.5452
+2025-05-22 03:22:46 - Epoch: [121/200] - loss:0.0000, train acc: 57.29%, train F1: 0.5704 | ssl acc: 86.07%
+2025-05-22 03:23:53 - => val acc (cls): 72.62%, val F1 (cls): 0.7229 / val acc (ssl): 83.94%
+2025-05-22 03:23:53 - => cls_loss: 0.8951 / ssl_loss: 0.5524
+2025-05-22 03:25:38 - Epoch: [122/200] - loss:0.0000, train acc: 57.43%, train F1: 0.5719 | ssl acc: 86.08%
+2025-05-22 03:26:33 - => val acc (cls): 72.91%, val F1 (cls): 0.7250 / val acc (ssl): 83.75%
+2025-05-22 03:26:33 - => cls_loss: 0.8711 / ssl_loss: 0.5531
+2025-05-22 03:28:36 - Epoch: [123/200] - loss:0.0000, train acc: 57.93%, train F1: 0.5769 | ssl acc: 85.97%
+2025-05-22 03:29:34 - => val acc (cls): 72.91%, val F1 (cls): 0.7261 / val acc (ssl): 84.01%
+2025-05-22 03:29:34 - => cls_loss: 0.8803 / ssl_loss: 0.5512
+2025-05-22 03:31:29 - Epoch: [124/200] - loss:0.0000, train acc: 57.51%, train F1: 0.5730 | ssl acc: 86.14%
+2025-05-22 03:32:33 - => val acc (cls): 72.96%, val F1 (cls): 0.7264 / val acc (ssl): 83.74%
+2025-05-22 03:32:33 - => cls_loss: 0.8767 / ssl_loss: 0.5577
+2025-05-22 03:34:15 - Epoch: [125/200] - loss:0.0000, train acc: 57.67%, train F1: 0.5744 | ssl acc: 86.07%
+2025-05-22 03:35:25 - => val acc (cls): 72.92%, val F1 (cls): 0.7261 / val acc (ssl): 83.47%
+2025-05-22 03:35:25 - => cls_loss: 0.8735 / ssl_loss: 0.5537
+2025-05-22 03:37:06 - Epoch: [126/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5741 | ssl acc: 86.22%
+2025-05-22 03:38:08 - => val acc (cls): 72.94%, val F1 (cls): 0.7263 / val acc (ssl): 83.85%
+2025-05-22 03:38:08 - => cls_loss: 0.8787 / ssl_loss: 0.5593
+2025-05-22 03:40:07 - Epoch: [127/200] - loss:0.0000, train acc: 57.60%, train F1: 0.5736 | ssl acc: 85.89%
+2025-05-22 03:40:55 - => val acc (cls): 72.98%, val F1 (cls): 0.7268 / val acc (ssl): 84.18%
+2025-05-22 03:40:55 - => cls_loss: 0.8763 / ssl_loss: 0.5495
+2025-05-22 03:43:08 - Epoch: [128/200] - loss:0.0000, train acc: 57.55%, train F1: 0.5731 | ssl acc: 85.97%
+2025-05-22 03:43:57 - => val acc (cls): 72.68%, val F1 (cls): 0.7235 / val acc (ssl): 84.08%
+2025-05-22 03:43:57 - => cls_loss: 0.8780 / ssl_loss: 0.5542
+2025-05-22 03:45:57 - Epoch: [129/200] - loss:0.0000, train acc: 57.94%, train F1: 0.5771 | ssl acc: 86.07%
+2025-05-22 03:47:01 - => val acc (cls): 72.83%, val F1 (cls): 0.7250 / val acc (ssl): 84.00%
+2025-05-22 03:47:01 - => cls_loss: 0.8855 / ssl_loss: 0.5534
+2025-05-22 03:48:48 - Epoch: [130/200] - loss:0.0000, train acc: 57.53%, train F1: 0.5729 | ssl acc: 86.17%
+2025-05-22 03:49:55 - => val acc (cls): 72.70%, val F1 (cls): 0.7235 / val acc (ssl): 83.64%
+2025-05-22 03:49:55 - => cls_loss: 0.8806 / ssl_loss: 0.5567
+2025-05-22 03:51:53 - Epoch: [131/200] - loss:0.0000, train acc: 58.02%, train F1: 0.5779 | ssl acc: 86.19%
+2025-05-22 03:52:46 - => val acc (cls): 72.74%, val F1 (cls): 0.7243 / val acc (ssl): 83.99%
+2025-05-22 03:52:46 - => cls_loss: 0.8829 / ssl_loss: 0.5538
+2025-05-22 03:54:57 - Epoch: [132/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5739 | ssl acc: 86.27%
+2025-05-22 03:55:46 - => val acc (cls): 72.97%, val F1 (cls): 0.7261 / val acc (ssl): 83.80%
+2025-05-22 03:55:46 - => cls_loss: 0.8755 / ssl_loss: 0.5518
+2025-05-22 03:57:56 - Epoch: [133/200] - loss:0.0000, train acc: 57.64%, train F1: 0.5737 | ssl acc: 86.12%
+2025-05-22 03:58:54 - => val acc (cls): 72.50%, val F1 (cls): 0.7214 / val acc (ssl): 84.13%
+2025-05-22 03:58:54 - => cls_loss: 0.8873 / ssl_loss: 0.5498
+2025-05-22 04:00:42 - Epoch: [134/200] - loss:0.0000, train acc: 57.68%, train F1: 0.5745 | ssl acc: 86.04%
+2025-05-22 04:01:57 - => val acc (cls): 72.79%, val F1 (cls): 0.7245 / val acc (ssl): 84.28%
+2025-05-22 04:01:57 - => cls_loss: 0.8801 / ssl_loss: 0.5524
+2025-05-22 04:03:36 - Epoch: [135/200] - loss:0.0000, train acc: 57.68%, train F1: 0.5743 | ssl acc: 86.03%
+2025-05-22 04:04:45 - => val acc (cls): 72.86%, val F1 (cls): 0.7259 / val acc (ssl): 84.14%
+2025-05-22 04:04:45 - => cls_loss: 0.8778 / ssl_loss: 0.5513
+2025-05-22 04:06:36 - Epoch: [136/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5741 | ssl acc: 86.11%
+2025-05-22 04:07:33 - => val acc (cls): 72.78%, val F1 (cls): 0.7242 / val acc (ssl): 83.54%
+2025-05-22 04:07:33 - => cls_loss: 0.8690 / ssl_loss: 0.5615
+2025-05-22 04:09:39 - Epoch: [137/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5722 | ssl acc: 85.98%
+2025-05-22 04:10:29 - => val acc (cls): 72.68%, val F1 (cls): 0.7238 / val acc (ssl): 83.79%
+2025-05-22 04:10:29 - => cls_loss: 0.8899 / ssl_loss: 0.5526
+2025-05-22 04:12:21 - Epoch: [138/200] - loss:0.0000, train acc: 57.38%, train F1: 0.5713 | ssl acc: 86.27%
+2025-05-22 04:13:27 - => val acc (cls): 72.87%, val F1 (cls): 0.7258 / val acc (ssl): 83.57%
+2025-05-22 04:13:27 - => cls_loss: 0.8851 / ssl_loss: 0.5577
+2025-05-22 04:15:06 - Epoch: [139/200] - loss:0.0000, train acc: 57.69%, train F1: 0.5747 | ssl acc: 85.86%
+2025-05-22 04:16:18 - => val acc (cls): 72.57%, val F1 (cls): 0.7223 / val acc (ssl): 82.89%
+2025-05-22 04:16:18 - => cls_loss: 0.8838 / ssl_loss: 0.5621
+2025-05-22 04:18:12 - Epoch: [140/200] - loss:0.0000, train acc: 57.78%, train F1: 0.5755 | ssl acc: 85.99%
+2025-05-22 04:19:04 - => val acc (cls): 72.79%, val F1 (cls): 0.7249 / val acc (ssl): 83.80%
+2025-05-22 04:19:04 - => cls_loss: 0.8739 / ssl_loss: 0.5519
+2025-05-22 04:21:15 - Epoch: [141/200] - loss:0.0000, train acc: 57.17%, train F1: 0.5693 | ssl acc: 86.21%
+2025-05-22 04:22:02 - => val acc (cls): 72.59%, val F1 (cls): 0.7225 / val acc (ssl): 84.47%
+2025-05-22 04:22:02 - => cls_loss: 0.8754 / ssl_loss: 0.5533
+2025-05-22 04:24:03 - Epoch: [142/200] - loss:0.0000, train acc: 57.24%, train F1: 0.5704 | ssl acc: 86.12%
+2025-05-22 04:25:02 - => val acc (cls): 72.86%, val F1 (cls): 0.7254 / val acc (ssl): 84.22%
+2025-05-22 04:25:02 - => cls_loss: 0.8833 / ssl_loss: 0.5432
+2025-05-22 04:26:53 - Epoch: [143/200] - loss:0.0000, train acc: 57.18%, train F1: 0.5695 | ssl acc: 86.34%
+2025-05-22 04:28:00 - => val acc (cls): 72.60%, val F1 (cls): 0.7227 / val acc (ssl): 83.95%
+2025-05-22 04:28:00 - => cls_loss: 0.8837 / ssl_loss: 0.5534
+2025-05-22 04:29:46 - Epoch: [144/200] - loss:0.0000, train acc: 57.83%, train F1: 0.5758 | ssl acc: 86.20%
+2025-05-22 04:30:44 - => val acc (cls): 73.22%, val F1 (cls): 0.7291 / val acc (ssl): 84.49%
+2025-05-22 04:30:44 - => cls_loss: 0.8743 / ssl_loss: 0.5510
+2025-05-22 04:32:47 - Epoch: [145/200] - loss:0.0000, train acc: 58.02%, train F1: 0.5780 | ssl acc: 86.27%
+2025-05-22 04:33:41 - => val acc (cls): 72.54%, val F1 (cls): 0.7216 / val acc (ssl): 84.15%
+2025-05-22 04:33:41 - => cls_loss: 0.8781 / ssl_loss: 0.5445
+2025-05-22 04:35:50 - Epoch: [146/200] - loss:0.0000, train acc: 57.56%, train F1: 0.5731 | ssl acc: 86.09%
+2025-05-22 04:36:44 - => val acc (cls): 72.90%, val F1 (cls): 0.7261 / val acc (ssl): 84.26%
+2025-05-22 04:36:44 - => cls_loss: 0.8825 / ssl_loss: 0.5466
+2025-05-22 04:38:40 - Epoch: [147/200] - loss:0.0000, train acc: 57.69%, train F1: 0.5745 | ssl acc: 86.21%
+2025-05-22 04:39:48 - => val acc (cls): 72.83%, val F1 (cls): 0.7252 / val acc (ssl): 84.40%
+2025-05-22 04:39:48 - => cls_loss: 0.8746 / ssl_loss: 0.5426
+2025-05-22 04:41:26 - Epoch: [148/200] - loss:0.0000, train acc: 57.45%, train F1: 0.5720 | ssl acc: 86.31%
+2025-05-22 04:42:40 - => val acc (cls): 72.91%, val F1 (cls): 0.7252 / val acc (ssl): 83.94%
+2025-05-22 04:42:40 - => cls_loss: 0.8742 / ssl_loss: 0.5448
+2025-05-22 04:44:21 - Epoch: [149/200] - loss:0.0000, train acc: 57.86%, train F1: 0.5763 | ssl acc: 86.11%
+2025-05-22 04:45:20 - => val acc (cls): 72.79%, val F1 (cls): 0.7246 / val acc (ssl): 84.18%
+2025-05-22 04:45:20 - => cls_loss: 0.8808 / ssl_loss: 0.5451
+2025-05-22 04:47:18 - Epoch: [150/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5724 | ssl acc: 86.08%
+2025-05-22 04:48:07 - => val acc (cls): 73.06%, val F1 (cls): 0.7279 / val acc (ssl): 84.20%
+2025-05-22 04:48:07 - => cls_loss: 0.8678 / ssl_loss: 0.5430
+2025-05-22 04:50:17 - Epoch: [151/200] - loss:0.0000, train acc: 57.74%, train F1: 0.5747 | ssl acc: 86.37%
+2025-05-22 04:51:08 - => val acc (cls): 72.88%, val F1 (cls): 0.7256 / val acc (ssl): 84.18%
+2025-05-22 04:51:08 - => cls_loss: 0.8754 / ssl_loss: 0.5446
+2025-05-22 04:53:09 - Epoch: [152/200] - loss:0.0000, train acc: 57.73%, train F1: 0.5752 | ssl acc: 85.95%
+2025-05-22 04:54:16 - => val acc (cls): 72.73%, val F1 (cls): 0.7239 / val acc (ssl): 83.80%
+2025-05-22 04:54:16 - => cls_loss: 0.8776 / ssl_loss: 0.5537
+2025-05-22 04:55:56 - Epoch: [153/200] - loss:0.0000, train acc: 57.40%, train F1: 0.5713 | ssl acc: 86.35%
+2025-05-22 04:57:01 - => val acc (cls): 72.51%, val F1 (cls): 0.7221 / val acc (ssl): 83.78%
+2025-05-22 04:57:01 - => cls_loss: 0.8823 / ssl_loss: 0.5490
+2025-05-22 04:58:59 - Epoch: [154/200] - loss:0.0000, train acc: 57.44%, train F1: 0.5719 | ssl acc: 86.22%
+2025-05-22 04:59:50 - => val acc (cls): 72.79%, val F1 (cls): 0.7252 / val acc (ssl): 83.84%
+2025-05-22 04:59:50 - => cls_loss: 0.8808 / ssl_loss: 0.5525
+2025-05-22 05:02:07 - Epoch: [155/200] - loss:0.0000, train acc: 57.86%, train F1: 0.5762 | ssl acc: 86.29%
+2025-05-22 05:02:55 - => val acc (cls): 72.79%, val F1 (cls): 0.7247 / val acc (ssl): 84.28%
+2025-05-22 05:02:55 - => cls_loss: 0.8723 / ssl_loss: 0.5403
+2025-05-22 05:05:00 - Epoch: [156/200] - loss:0.0000, train acc: 57.67%, train F1: 0.5740 | ssl acc: 86.21%
+2025-05-22 05:06:01 - => val acc (cls): 72.73%, val F1 (cls): 0.7238 / val acc (ssl): 84.08%
+2025-05-22 05:06:01 - => cls_loss: 0.8817 / ssl_loss: 0.5496
+2025-05-22 05:07:47 - Epoch: [157/200] - loss:0.0000, train acc: 58.04%, train F1: 0.5782 | ssl acc: 86.21%
+2025-05-22 05:09:00 - => val acc (cls): 72.94%, val F1 (cls): 0.7264 / val acc (ssl): 84.11%
+2025-05-22 05:09:00 - => cls_loss: 0.8774 / ssl_loss: 0.5442
+2025-05-22 05:10:45 - Epoch: [158/200] - loss:0.0000, train acc: 58.00%, train F1: 0.5776 | ssl acc: 86.13%
+2025-05-22 05:11:51 - => val acc (cls): 72.86%, val F1 (cls): 0.7259 / val acc (ssl): 83.96%
+2025-05-22 05:11:51 - => cls_loss: 0.8737 / ssl_loss: 0.5488
+2025-05-22 05:13:44 - Epoch: [159/200] - loss:0.0000, train acc: 57.62%, train F1: 0.5739 | ssl acc: 86.34%
+2025-05-22 05:14:44 - => val acc (cls): 72.66%, val F1 (cls): 0.7233 / val acc (ssl): 84.08%
+2025-05-22 05:14:44 - => cls_loss: 0.8742 / ssl_loss: 0.5412
+2025-05-22 05:16:50 - Epoch: [160/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5745 | ssl acc: 86.31%
+2025-05-22 05:17:46 - => val acc (cls): 72.85%, val F1 (cls): 0.7253 / val acc (ssl): 84.05%
+2025-05-22 05:17:46 - => cls_loss: 0.8687 / ssl_loss: 0.5473
+2025-05-22 05:19:37 - Epoch: [161/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5738 | ssl acc: 86.18%
+2025-05-22 05:20:43 - => val acc (cls): 72.95%, val F1 (cls): 0.7263 / val acc (ssl): 84.27%
+2025-05-22 05:20:43 - => cls_loss: 0.8686 / ssl_loss: 0.5496
+2025-05-22 05:22:22 - Epoch: [162/200] - loss:0.0000, train acc: 57.53%, train F1: 0.5728 | ssl acc: 86.11%
+2025-05-22 05:23:33 - => val acc (cls): 73.03%, val F1 (cls): 0.7273 / val acc (ssl): 84.45%
+2025-05-22 05:23:33 - => cls_loss: 0.8738 / ssl_loss: 0.5487
+2025-05-22 05:25:18 - Epoch: [163/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5742 | ssl acc: 86.19%
+2025-05-22 05:26:15 - => val acc (cls): 72.93%, val F1 (cls): 0.7259 / val acc (ssl): 84.46%
+2025-05-22 05:26:15 - => cls_loss: 0.8752 / ssl_loss: 0.5469
+2025-05-22 05:28:21 - Epoch: [164/200] - loss:0.0000, train acc: 57.93%, train F1: 0.5770 | ssl acc: 86.35%
+2025-05-22 05:29:09 - => val acc (cls): 72.26%, val F1 (cls): 0.7193 / val acc (ssl): 84.21%
+2025-05-22 05:29:09 - => cls_loss: 0.9007 / ssl_loss: 0.5424
+2025-05-22 05:31:17 - Epoch: [165/200] - loss:0.0000, train acc: 57.69%, train F1: 0.5745 | ssl acc: 86.22%
+2025-05-22 05:32:10 - => val acc (cls): 73.09%, val F1 (cls): 0.7277 / val acc (ssl): 83.81%
+2025-05-22 05:32:10 - => cls_loss: 0.8879 / ssl_loss: 0.5512
+2025-05-22 05:34:09 - Epoch: [166/200] - loss:0.0000, train acc: 57.87%, train F1: 0.5764 | ssl acc: 86.47%
+2025-05-22 05:35:16 - => val acc (cls): 72.53%, val F1 (cls): 0.7220 / val acc (ssl): 84.15%
+2025-05-22 05:35:16 - => cls_loss: 0.8823 / ssl_loss: 0.5517
+2025-05-22 05:37:07 - Epoch: [167/200] - loss:0.0000, train acc: 57.53%, train F1: 0.5728 | ssl acc: 86.22%
+2025-05-22 05:38:10 - => val acc (cls): 72.93%, val F1 (cls): 0.7258 / val acc (ssl): 83.76%
+2025-05-22 05:38:10 - => cls_loss: 0.8735 / ssl_loss: 0.5490
+2025-05-22 05:40:07 - Epoch: [168/200] - loss:0.0000, train acc: 57.52%, train F1: 0.5729 | ssl acc: 86.22%
+2025-05-22 05:40:59 - => val acc (cls): 72.78%, val F1 (cls): 0.7253 / val acc (ssl): 84.63%
+2025-05-22 05:40:59 - => cls_loss: 0.8832 / ssl_loss: 0.5365
+2025-05-22 05:43:15 - Epoch: [169/200] - loss:0.0000, train acc: 57.58%, train F1: 0.5734 | ssl acc: 86.39%
+2025-05-22 05:44:07 - => val acc (cls): 72.91%, val F1 (cls): 0.7259 / val acc (ssl): 83.84%
+2025-05-22 05:44:07 - => cls_loss: 0.8875 / ssl_loss: 0.5492
+2025-05-22 05:46:04 - Epoch: [170/200] - loss:0.0000, train acc: 57.49%, train F1: 0.5727 | ssl acc: 86.37%
+2025-05-22 05:47:08 - => val acc (cls): 72.84%, val F1 (cls): 0.7253 / val acc (ssl): 84.11%
+2025-05-22 05:47:08 - => cls_loss: 0.8777 / ssl_loss: 0.5440
+2025-05-22 05:48:45 - Epoch: [171/200] - loss:0.0000, train acc: 57.33%, train F1: 0.5709 | ssl acc: 86.56%
+2025-05-22 05:50:01 - => val acc (cls): 72.91%, val F1 (cls): 0.7258 / val acc (ssl): 84.17%
+2025-05-22 05:50:01 - => cls_loss: 0.8743 / ssl_loss: 0.5454
+2025-05-22 05:51:37 - Epoch: [172/200] - loss:0.0000, train acc: 57.42%, train F1: 0.5718 | ssl acc: 86.25%
+2025-05-22 05:52:38 - => val acc (cls): 72.82%, val F1 (cls): 0.7248 / val acc (ssl): 84.08%
+2025-05-22 05:52:38 - => cls_loss: 0.8765 / ssl_loss: 0.5451
+2025-05-22 05:54:30 - Epoch: [173/200] - loss:0.0000, train acc: 57.77%, train F1: 0.5753 | ssl acc: 86.34%
+2025-05-22 05:55:23 - => val acc (cls): 72.76%, val F1 (cls): 0.7239 / val acc (ssl): 84.32%
+2025-05-22 05:55:23 - => cls_loss: 0.8743 / ssl_loss: 0.5417
+2025-05-22 05:57:31 - Epoch: [174/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5741 | ssl acc: 86.38%
+2025-05-22 05:58:22 - => val acc (cls): 72.88%, val F1 (cls): 0.7261 / val acc (ssl): 84.34%
+2025-05-22 05:58:22 - => cls_loss: 0.8732 / ssl_loss: 0.5434
+2025-05-22 06:00:17 - Epoch: [175/200] - loss:0.0000, train acc: 57.50%, train F1: 0.5724 | ssl acc: 86.42%
+2025-05-22 06:01:21 - => val acc (cls): 72.91%, val F1 (cls): 0.7261 / val acc (ssl): 83.86%
+2025-05-22 06:01:21 - => cls_loss: 0.8716 / ssl_loss: 0.5501
+2025-05-22 06:03:01 - Epoch: [176/200] - loss:0.0000, train acc: 57.88%, train F1: 0.5762 | ssl acc: 86.40%
+2025-05-22 06:04:09 - => val acc (cls): 72.67%, val F1 (cls): 0.7236 / val acc (ssl): 84.50%
+2025-05-22 06:04:09 - => cls_loss: 0.8841 / ssl_loss: 0.5411
+2025-05-22 06:06:00 - Epoch: [177/200] - loss:0.0000, train acc: 57.77%, train F1: 0.5752 | ssl acc: 86.31%
+2025-05-22 06:06:52 - => val acc (cls): 73.04%, val F1 (cls): 0.7276 / val acc (ssl): 84.20%
+2025-05-22 06:06:52 - => cls_loss: 0.8693 / ssl_loss: 0.5542
+2025-05-22 06:09:05 - Epoch: [178/200] - loss:0.0000, train acc: 57.55%, train F1: 0.5732 | ssl acc: 86.23%
+2025-05-22 06:09:52 - => val acc (cls): 72.79%, val F1 (cls): 0.7246 / val acc (ssl): 84.12%
+2025-05-22 06:09:52 - => cls_loss: 0.8704 / ssl_loss: 0.5403
+2025-05-22 06:12:07 - Epoch: [179/200] - loss:0.0000, train acc: 57.81%, train F1: 0.5757 | ssl acc: 86.40%
+2025-05-22 06:13:04 - => val acc (cls): 72.70%, val F1 (cls): 0.7246 / val acc (ssl): 84.18%
+2025-05-22 06:13:04 - => cls_loss: 0.8767 / ssl_loss: 0.5429
+2025-05-22 06:14:51 - Epoch: [180/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5741 | ssl acc: 86.23%
+2025-05-22 06:16:00 - => val acc (cls): 73.01%, val F1 (cls): 0.7267 / val acc (ssl): 84.26%
+2025-05-22 06:16:00 - => cls_loss: 0.8768 / ssl_loss: 0.5407
+2025-05-22 06:17:48 - Epoch: [181/200] - loss:0.0000, train acc: 57.58%, train F1: 0.5732 | ssl acc: 86.32%
+2025-05-22 06:18:45 - => val acc (cls): 72.92%, val F1 (cls): 0.7256 / val acc (ssl): 84.39%
+2025-05-22 06:18:45 - => cls_loss: 0.8705 / ssl_loss: 0.5455
+2025-05-22 06:20:55 - Epoch: [182/200] - loss:0.0000, train acc: 57.92%, train F1: 0.5768 | ssl acc: 86.20%
+2025-05-22 06:21:47 - => val acc (cls): 72.61%, val F1 (cls): 0.7233 / val acc (ssl): 84.38%
+2025-05-22 06:21:47 - => cls_loss: 0.8859 / ssl_loss: 0.5447
+2025-05-22 06:23:44 - Epoch: [183/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5744 | ssl acc: 86.48%
+2025-05-22 06:24:55 - => val acc (cls): 73.03%, val F1 (cls): 0.7269 / val acc (ssl): 84.15%
+2025-05-22 06:24:55 - => cls_loss: 0.8750 / ssl_loss: 0.5446
+2025-05-22 06:26:33 - Epoch: [184/200] - loss:0.0000, train acc: 57.31%, train F1: 0.5709 | ssl acc: 86.24%
+2025-05-22 06:27:50 - => val acc (cls): 72.91%, val F1 (cls): 0.7260 / val acc (ssl): 84.00%
+2025-05-22 06:27:50 - => cls_loss: 0.8701 / ssl_loss: 0.5489
+2025-05-22 06:29:32 - Epoch: [185/200] - loss:0.0000, train acc: 57.41%, train F1: 0.5718 | ssl acc: 86.49%
+2025-05-22 06:30:29 - => val acc (cls): 72.78%, val F1 (cls): 0.7242 / val acc (ssl): 84.33%
+2025-05-22 06:30:29 - => cls_loss: 0.8815 / ssl_loss: 0.5401
+2025-05-22 06:32:27 - Epoch: [186/200] - loss:0.0000, train acc: 57.76%, train F1: 0.5753 | ssl acc: 86.47%
+2025-05-22 06:33:17 - => val acc (cls): 73.04%, val F1 (cls): 0.7283 / val acc (ssl): 84.00%
+2025-05-22 06:33:17 - => cls_loss: 0.8778 / ssl_loss: 0.5482
+2025-05-22 06:35:23 - Epoch: [187/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5725 | ssl acc: 86.30%
+2025-05-22 06:36:15 - => val acc (cls): 72.83%, val F1 (cls): 0.7254 / val acc (ssl): 84.12%
+2025-05-22 06:36:15 - => cls_loss: 0.8788 / ssl_loss: 0.5496
+2025-05-22 06:38:08 - Epoch: [188/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5739 | ssl acc: 86.34%
+2025-05-22 06:39:15 - => val acc (cls): 72.75%, val F1 (cls): 0.7239 / val acc (ssl): 83.63%
+2025-05-22 06:39:15 - => cls_loss: 0.8793 / ssl_loss: 0.5522
+2025-05-22 06:40:54 - Epoch: [189/200] - loss:0.0000, train acc: 57.26%, train F1: 0.5701 | ssl acc: 86.36%
+2025-05-22 06:42:00 - => val acc (cls): 73.01%, val F1 (cls): 0.7275 / val acc (ssl): 84.30%
+2025-05-22 06:42:00 - => cls_loss: 0.8756 / ssl_loss: 0.5470
+2025-05-22 06:43:59 - Epoch: [190/200] - loss:0.0000, train acc: 57.79%, train F1: 0.5757 | ssl acc: 86.34%
+2025-05-22 06:44:52 - => val acc (cls): 72.92%, val F1 (cls): 0.7256 / val acc (ssl): 84.05%
+2025-05-22 06:44:52 - => cls_loss: 0.8719 / ssl_loss: 0.5460
+2025-05-22 06:47:03 - Epoch: [191/200] - loss:0.0000, train acc: 57.56%, train F1: 0.5732 | ssl acc: 86.44%
+2025-05-22 06:47:50 - => val acc (cls): 72.88%, val F1 (cls): 0.7261 / val acc (ssl): 83.78%
+2025-05-22 06:47:50 - => cls_loss: 0.8789 / ssl_loss: 0.5546
+2025-05-22 06:49:56 - Epoch: [192/200] - loss:0.0000, train acc: 57.56%, train F1: 0.5732 | ssl acc: 86.15%
+2025-05-22 06:50:51 - => val acc (cls): 72.43%, val F1 (cls): 0.7212 / val acc (ssl): 84.40%
+2025-05-22 06:50:51 - => cls_loss: 0.8838 / ssl_loss: 0.5409
+2025-05-22 06:52:41 - Epoch: [193/200] - loss:0.0000, train acc: 57.80%, train F1: 0.5757 | ssl acc: 86.20%
+2025-05-22 06:53:51 - => val acc (cls): 72.76%, val F1 (cls): 0.7246 / val acc (ssl): 84.02%
+2025-05-22 06:53:51 - => cls_loss: 0.8820 / ssl_loss: 0.5436
+2025-05-22 06:55:39 - Epoch: [194/200] - loss:0.0000, train acc: 57.92%, train F1: 0.5767 | ssl acc: 86.48%
+2025-05-22 06:56:40 - => val acc (cls): 72.77%, val F1 (cls): 0.7249 / val acc (ssl): 84.08%
+2025-05-22 06:56:40 - => cls_loss: 0.8788 / ssl_loss: 0.5471
+2025-05-22 06:58:37 - Epoch: [195/200] - loss:0.0000, train acc: 57.78%, train F1: 0.5754 | ssl acc: 86.37%
+2025-05-22 06:59:32 - => val acc (cls): 72.70%, val F1 (cls): 0.7240 / val acc (ssl): 84.19%
+2025-05-22 06:59:32 - => cls_loss: 0.8805 / ssl_loss: 0.5481
+2025-05-22 07:01:35 - Epoch: [196/200] - loss:0.0000, train acc: 57.62%, train F1: 0.5739 | ssl acc: 86.59%
+2025-05-22 07:02:32 - => val acc (cls): 73.15%, val F1 (cls): 0.7285 / val acc (ssl): 83.66%
+2025-05-22 07:02:32 - => cls_loss: 0.8716 / ssl_loss: 0.5480
+2025-05-22 07:04:21 - Epoch: [197/200] - loss:0.0000, train acc: 57.53%, train F1: 0.5731 | ssl acc: 86.35%
+2025-05-22 07:05:30 - => val acc (cls): 72.67%, val F1 (cls): 0.7237 / val acc (ssl): 84.05%
+2025-05-22 07:05:30 - => cls_loss: 0.8774 / ssl_loss: 0.5495
+2025-05-22 07:07:05 - Epoch: [198/200] - loss:0.0000, train acc: 57.93%, train F1: 0.5771 | ssl acc: 86.28%
+2025-05-22 07:08:15 - => val acc (cls): 72.76%, val F1 (cls): 0.7247 / val acc (ssl): 84.20%
+2025-05-22 07:08:15 - => cls_loss: 0.8773 / ssl_loss: 0.5441
+2025-05-22 07:10:04 - Epoch: [199/200] - loss:0.0000, train acc: 57.55%, train F1: 0.5731 | ssl acc: 86.34%
+2025-05-22 07:10:59 - => val acc (cls): 72.89%, val F1 (cls): 0.7255 / val acc (ssl): 83.96%
+2025-05-22 07:10:59 - => cls_loss: 0.8747 / ssl_loss: 0.5481
+2025-05-22 07:12:15 - => test acc: 73.65%, test F1: 0.7333 / ssl acc: 84.26%
+2025-05-22 07:13:08 - => test acc: 73.44%, test F1: 0.7308 / ssl acc: 84.31%
+2025-05-22 07:13:55 - => test acc: 72.89%, test F1: 0.7255 / ssl acc: 84.08%
+2025-05-26 16:28:40 - TensorFlow version 2.18.0 available.
+2025-05-26 16:28:40 - PyTorch version 2.1.2 available.
+2025-05-26 16:28:40 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 16:31:24 - Epoch: [0/200] - loss:0.0001, train acc: 26.71%, train F1: 0.2619 | ssl acc: 7.38%
+2025-05-26 16:33:28 - => val acc (cls): 38.88%, val F1 (cls): 0.3723 / val acc (ssl): 15.97%
+2025-05-26 16:33:28 - => cls_loss: 1.7738 / ssl_loss: 3.8457
+2025-05-26 16:35:58 - Epoch: [1/200] - loss:0.0001, train acc: 36.19%, train F1: 0.3563 | ssl acc: 22.01%
+2025-05-26 16:37:43 - => val acc (cls): 46.39%, val F1 (cls): 0.4470 / val acc (ssl): 26.40%
+2025-05-26 16:37:43 - => cls_loss: 1.5236 / ssl_loss: 3.2404
+2025-05-26 16:40:46 - Epoch: [2/200] - loss:0.0001, train acc: 40.54%, train F1: 0.4005 | ssl acc: 29.52%
+2025-05-26 16:42:06 - => val acc (cls): 51.85%, val F1 (cls): 0.5095 / val acc (ssl): 31.12%
+2025-05-26 16:42:06 - => cls_loss: 1.3931 / ssl_loss: 2.8071
+2025-05-26 16:44:24 - Epoch: [3/200] - loss:0.0001, train acc: 43.02%, train F1: 0.4261 | ssl acc: 33.51%
+2025-05-26 16:45:56 - => val acc (cls): 55.15%, val F1 (cls): 0.5420 / val acc (ssl): 34.89%
+2025-05-26 16:45:56 - => cls_loss: 1.3123 / ssl_loss: 2.5282
+2025-05-26 16:47:46 - Epoch: [4/200] - loss:0.0001, train acc: 44.56%, train F1: 0.4416 | ssl acc: 36.64%
+2025-05-26 16:48:29 - => val acc (cls): 56.64%, val F1 (cls): 0.5587 / val acc (ssl): 37.74%
+2025-05-26 16:48:29 - => cls_loss: 1.2878 / ssl_loss: 2.3472
+2025-05-26 16:50:34 - Epoch: [5/200] - loss:0.0001, train acc: 46.36%, train F1: 0.4598 | ssl acc: 39.47%
+2025-05-26 16:51:57 - => val acc (cls): 59.03%, val F1 (cls): 0.5822 / val acc (ssl): 41.54%
+2025-05-26 16:51:57 - => cls_loss: 1.2211 / ssl_loss: 2.1825
+2025-05-26 16:53:31 - Epoch: [6/200] - loss:0.0001, train acc: 46.95%, train F1: 0.4663 | ssl acc: 41.83%
+2025-05-26 16:54:42 - => val acc (cls): 59.06%, val F1 (cls): 0.5815 / val acc (ssl): 43.21%
+2025-05-26 16:54:42 - => cls_loss: 1.2009 / ssl_loss: 2.0961
+2025-05-26 16:55:54 - Epoch: [7/200] - loss:0.0001, train acc: 48.18%, train F1: 0.4789 | ssl acc: 43.50%
+2025-05-26 16:56:50 - => val acc (cls): 60.91%, val F1 (cls): 0.6006 / val acc (ssl): 45.16%
+2025-05-26 16:56:50 - => cls_loss: 1.1763 / ssl_loss: 1.9998
+2025-05-26 16:59:04 - Epoch: [8/200] - loss:0.0001, train acc: 48.81%, train F1: 0.4846 | ssl acc: 45.17%
+2025-05-26 17:00:25 - => val acc (cls): 62.76%, val F1 (cls): 0.6215 / val acc (ssl): 45.46%
+2025-05-26 17:00:25 - => cls_loss: 1.1285 / ssl_loss: 1.9548
+2025-05-26 17:03:37 - TensorFlow version 2.18.0 available.
+2025-05-26 17:03:37 - PyTorch version 2.1.2 available.
+2025-05-26 17:03:37 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-26 17:05:46 - Epoch: [0/200] - loss:0.0001, train acc: 26.71%, train F1: 0.2619 | ssl acc: 7.38%
+2025-05-26 17:06:41 - => val acc (cls): 38.88%, val F1 (cls): 0.3723 / val acc (ssl): 15.97%
+2025-05-26 17:06:41 - => cls_loss: 1.7738 / ssl_loss: 3.8457
+2025-05-26 17:08:06 - Epoch: [1/200] - loss:0.0001, train acc: 36.19%, train F1: 0.3563 | ssl acc: 22.01%
+2025-05-26 17:08:52 - => val acc (cls): 46.39%, val F1 (cls): 0.4470 / val acc (ssl): 26.40%
+2025-05-26 17:08:52 - => cls_loss: 1.5236 / ssl_loss: 3.2404
+2025-05-26 17:10:26 - Epoch: [2/200] - loss:0.0001, train acc: 40.54%, train F1: 0.4005 | ssl acc: 29.52%
+2025-05-26 17:11:25 - => val acc (cls): 51.85%, val F1 (cls): 0.5095 / val acc (ssl): 31.12%
+2025-05-26 17:11:25 - => cls_loss: 1.3931 / ssl_loss: 2.8071
+2025-05-26 17:12:47 - Epoch: [3/200] - loss:0.0001, train acc: 43.02%, train F1: 0.4261 | ssl acc: 33.51%
+2025-05-26 17:13:54 - => val acc (cls): 55.15%, val F1 (cls): 0.5420 / val acc (ssl): 34.89%
+2025-05-26 17:13:54 - => cls_loss: 1.3123 / ssl_loss: 2.5282
+2025-05-26 17:15:18 - Epoch: [4/200] - loss:0.0001, train acc: 44.56%, train F1: 0.4416 | ssl acc: 36.64%
+2025-05-26 17:16:02 - => val acc (cls): 56.64%, val F1 (cls): 0.5587 / val acc (ssl): 37.74%
+2025-05-26 17:16:02 - => cls_loss: 1.2878 / ssl_loss: 2.3472
+2025-05-26 17:17:44 - Epoch: [5/200] - loss:0.0001, train acc: 46.36%, train F1: 0.4598 | ssl acc: 39.47%
+2025-05-26 17:18:34 - => val acc (cls): 59.03%, val F1 (cls): 0.5822 / val acc (ssl): 41.54%
+2025-05-26 17:18:34 - => cls_loss: 1.2211 / ssl_loss: 2.1825
+2025-05-26 17:20:10 - Epoch: [6/200] - loss:0.0001, train acc: 46.95%, train F1: 0.4663 | ssl acc: 41.83%
+2025-05-26 17:21:17 - => val acc (cls): 59.06%, val F1 (cls): 0.5815 / val acc (ssl): 43.21%
+2025-05-26 17:21:17 - => cls_loss: 1.2009 / ssl_loss: 2.0961
+2025-05-26 17:22:49 - Epoch: [7/200] - loss:0.0001, train acc: 48.18%, train F1: 0.4789 | ssl acc: 43.50%
+2025-05-26 17:23:30 - => val acc (cls): 60.91%, val F1 (cls): 0.6006 / val acc (ssl): 45.16%
+2025-05-26 17:23:30 - => cls_loss: 1.1763 / ssl_loss: 1.9998
+2025-05-26 17:25:24 - Epoch: [8/200] - loss:0.0001, train acc: 48.81%, train F1: 0.4846 | ssl acc: 45.17%
+2025-05-26 17:26:07 - => val acc (cls): 62.76%, val F1 (cls): 0.6215 / val acc (ssl): 45.46%
+2025-05-26 17:26:07 - => cls_loss: 1.1285 / ssl_loss: 1.9548
+2025-05-26 17:27:22 - Epoch: [9/200] - loss:0.0001, train acc: 49.35%, train F1: 0.4904 | ssl acc: 47.12%
+2025-05-26 17:28:13 - => val acc (cls): 62.96%, val F1 (cls): 0.6239 / val acc (ssl): 48.34%
+2025-05-26 17:28:13 - => cls_loss: 1.1157 / ssl_loss: 1.8641
+2025-05-26 17:29:40 - Epoch: [10/200] - loss:0.0001, train acc: 49.48%, train F1: 0.4919 | ssl acc: 49.40%
+2025-05-26 17:30:24 - => val acc (cls): 63.13%, val F1 (cls): 0.6281 / val acc (ssl): 47.38%
+2025-05-26 17:30:24 - => cls_loss: 1.1086 / ssl_loss: 1.8781
+2025-05-26 17:31:44 - Epoch: [11/200] - loss:0.0001, train acc: 50.68%, train F1: 0.5038 | ssl acc: 50.50%
+2025-05-26 17:32:32 - => val acc (cls): 63.77%, val F1 (cls): 0.6313 / val acc (ssl): 50.75%
+2025-05-26 17:32:32 - => cls_loss: 1.0872 / ssl_loss: 1.7561
+2025-05-26 17:33:47 - Epoch: [12/200] - loss:0.0001, train acc: 50.25%, train F1: 0.4994 | ssl acc: 52.46%
+2025-05-26 17:34:29 - => val acc (cls): 63.84%, val F1 (cls): 0.6323 / val acc (ssl): 52.73%
+2025-05-26 17:34:29 - => cls_loss: 1.1013 / ssl_loss: 1.6809
+2025-05-26 17:35:54 - Epoch: [13/200] - loss:0.0001, train acc: 50.87%, train F1: 0.5059 | ssl acc: 54.22%
+2025-05-26 17:36:36 - => val acc (cls): 65.34%, val F1 (cls): 0.6463 / val acc (ssl): 54.98%
+2025-05-26 17:36:36 - => cls_loss: 1.0803 / ssl_loss: 1.5842
+2025-05-26 17:37:58 - Epoch: [14/200] - loss:0.0001, train acc: 51.13%, train F1: 0.5082 | ssl acc: 55.84%
+2025-05-26 17:38:58 - => val acc (cls): 64.98%, val F1 (cls): 0.6437 / val acc (ssl): 55.73%
+2025-05-26 17:38:58 - => cls_loss: 1.0730 / ssl_loss: 1.5619
+2025-05-26 17:40:34 - Epoch: [15/200] - loss:0.0001, train acc: 51.54%, train F1: 0.5128 | ssl acc: 56.76%
+2025-05-26 17:41:52 - => val acc (cls): 65.17%, val F1 (cls): 0.6469 / val acc (ssl): 58.19%
+2025-05-26 17:41:52 - => cls_loss: 1.0622 / ssl_loss: 1.4842
+2025-05-26 17:44:08 - Epoch: [16/200] - loss:0.0001, train acc: 51.89%, train F1: 0.5160 | ssl acc: 58.43%
+2025-05-26 17:45:18 - => val acc (cls): 65.41%, val F1 (cls): 0.6490 / val acc (ssl): 53.68%
+2025-05-26 17:45:18 - => cls_loss: 1.0543 / ssl_loss: 1.5967
+2025-05-26 17:48:01 - Epoch: [17/200] - loss:0.0001, train acc: 52.04%, train F1: 0.5173 | ssl acc: 58.95%
+2025-05-26 17:49:17 - => val acc (cls): 64.31%, val F1 (cls): 0.6357 / val acc (ssl): 58.75%
+2025-05-26 17:49:17 - => cls_loss: 1.0558 / ssl_loss: 1.4523
+2025-05-26 17:50:50 - Epoch: [18/200] - loss:0.0001, train acc: 52.16%, train F1: 0.5189 | ssl acc: 60.03%
+2025-05-26 17:51:56 - => val acc (cls): 66.31%, val F1 (cls): 0.6581 / val acc (ssl): 59.22%
+2025-05-26 17:51:56 - => cls_loss: 1.0288 / ssl_loss: 1.4305
+2025-05-26 17:54:37 - Epoch: [19/200] - loss:0.0001, train acc: 52.62%, train F1: 0.5232 | ssl acc: 61.11%
+2025-05-26 17:55:48 - => val acc (cls): 66.74%, val F1 (cls): 0.6595 / val acc (ssl): 61.51%
+2025-05-26 17:55:48 - => cls_loss: 1.0240 / ssl_loss: 1.3650
+2025-05-26 17:58:31 - Epoch: [20/200] - loss:0.0000, train acc: 53.36%, train F1: 0.5308 | ssl acc: 64.39%
+2025-05-26 17:59:26 - => val acc (cls): 67.07%, val F1 (cls): 0.6669 / val acc (ssl): 62.51%
+2025-05-26 17:59:26 - => cls_loss: 1.0149 / ssl_loss: 1.3068
+2025-05-26 18:01:00 - Epoch: [21/200] - loss:0.0000, train acc: 53.69%, train F1: 0.5344 | ssl acc: 64.99%
+2025-05-26 18:02:11 - => val acc (cls): 68.12%, val F1 (cls): 0.6748 / val acc (ssl): 64.07%
+2025-05-26 18:02:11 - => cls_loss: 1.0065 / ssl_loss: 1.2504
+2025-05-26 18:03:47 - Epoch: [22/200] - loss:0.0000, train acc: 53.69%, train F1: 0.5341 | ssl acc: 65.64%
+2025-05-26 18:05:00 - => val acc (cls): 67.53%, val F1 (cls): 0.6686 / val acc (ssl): 65.43%
+2025-05-26 18:05:00 - => cls_loss: 0.9910 / ssl_loss: 1.2302
+2025-05-26 18:06:45 - Epoch: [23/200] - loss:0.0000, train acc: 53.94%, train F1: 0.5367 | ssl acc: 66.05%
+2025-05-26 18:07:29 - => val acc (cls): 67.99%, val F1 (cls): 0.6749 / val acc (ssl): 65.83%
+2025-05-26 18:07:29 - => cls_loss: 0.9915 / ssl_loss: 1.2224
+2025-05-26 18:09:18 - Epoch: [24/200] - loss:0.0000, train acc: 54.31%, train F1: 0.5403 | ssl acc: 66.18%
+2025-05-26 18:10:05 - => val acc (cls): 68.22%, val F1 (cls): 0.6759 / val acc (ssl): 65.73%
+2025-05-26 18:10:05 - => cls_loss: 1.0034 / ssl_loss: 1.2223
+2025-05-26 18:11:29 - Epoch: [25/200] - loss:0.0000, train acc: 54.19%, train F1: 0.5392 | ssl acc: 66.57%
+2025-05-26 18:12:17 - => val acc (cls): 68.50%, val F1 (cls): 0.6802 / val acc (ssl): 65.20%
+2025-05-26 18:12:17 - => cls_loss: 0.9922 / ssl_loss: 1.2089
+2025-05-26 18:14:05 - Epoch: [26/200] - loss:0.0000, train acc: 54.20%, train F1: 0.5389 | ssl acc: 67.28%
+2025-05-26 18:15:06 - => val acc (cls): 67.60%, val F1 (cls): 0.6697 / val acc (ssl): 65.97%
+2025-05-26 18:15:06 - => cls_loss: 0.9868 / ssl_loss: 1.1892
+2025-05-26 18:16:41 - Epoch: [27/200] - loss:0.0000, train acc: 54.28%, train F1: 0.5401 | ssl acc: 67.63%
+2025-05-26 18:17:43 - => val acc (cls): 68.71%, val F1 (cls): 0.6821 / val acc (ssl): 66.16%
+2025-05-26 18:17:43 - => cls_loss: 0.9859 / ssl_loss: 1.1840
+2025-05-26 18:19:13 - Epoch: [28/200] - loss:0.0000, train acc: 54.41%, train F1: 0.5416 | ssl acc: 68.34%
+2025-05-26 18:20:00 - => val acc (cls): 68.92%, val F1 (cls): 0.6830 / val acc (ssl): 66.47%
+2025-05-26 18:20:00 - => cls_loss: 0.9740 / ssl_loss: 1.1693
+2025-05-26 18:21:32 - Epoch: [29/200] - loss:0.0000, train acc: 54.36%, train F1: 0.5410 | ssl acc: 68.35%
+2025-05-26 18:22:21 - => val acc (cls): 68.09%, val F1 (cls): 0.6752 / val acc (ssl): 66.29%
+2025-05-26 18:22:21 - => cls_loss: 0.9859 / ssl_loss: 1.1688
+2025-05-26 18:24:03 - Epoch: [30/200] - loss:0.0000, train acc: 54.41%, train F1: 0.5414 | ssl acc: 68.83%
+2025-05-26 18:25:01 - => val acc (cls): 68.85%, val F1 (cls): 0.6822 / val acc (ssl): 68.07%
+2025-05-26 18:25:01 - => cls_loss: 0.9747 / ssl_loss: 1.1190
+2025-05-26 18:26:35 - Epoch: [31/200] - loss:0.0000, train acc: 54.51%, train F1: 0.5424 | ssl acc: 69.12%
+2025-05-26 18:27:29 - => val acc (cls): 68.76%, val F1 (cls): 0.6817 / val acc (ssl): 68.01%
+2025-05-26 18:27:29 - => cls_loss: 0.9687 / ssl_loss: 1.1333
+2025-05-26 18:29:10 - Epoch: [32/200] - loss:0.0000, train acc: 54.75%, train F1: 0.5448 | ssl acc: 69.52%
+2025-05-26 18:30:01 - => val acc (cls): 68.86%, val F1 (cls): 0.6827 / val acc (ssl): 69.22%
+2025-05-26 18:30:01 - => cls_loss: 0.9776 / ssl_loss: 1.0861
+2025-05-26 18:31:43 - Epoch: [33/200] - loss:0.0000, train acc: 54.94%, train F1: 0.5469 | ssl acc: 70.06%
+2025-05-26 18:32:50 - => val acc (cls): 69.04%, val F1 (cls): 0.6856 / val acc (ssl): 69.99%
+2025-05-26 18:32:50 - => cls_loss: 0.9581 / ssl_loss: 1.0868
+2025-05-26 18:34:34 - Epoch: [34/200] - loss:0.0000, train acc: 54.95%, train F1: 0.5471 | ssl acc: 70.42%
+2025-05-26 18:35:43 - => val acc (cls): 69.75%, val F1 (cls): 0.6912 / val acc (ssl): 67.29%
+2025-05-26 18:35:43 - => cls_loss: 0.9609 / ssl_loss: 1.1374
+2025-05-26 18:37:18 - Epoch: [35/200] - loss:0.0000, train acc: 54.94%, train F1: 0.5467 | ssl acc: 70.80%
+2025-05-26 18:37:59 - => val acc (cls): 69.27%, val F1 (cls): 0.6880 / val acc (ssl): 70.07%
+2025-05-26 18:37:59 - => cls_loss: 0.9586 / ssl_loss: 1.0503
+2025-05-26 18:39:28 - Epoch: [36/200] - loss:0.0000, train acc: 54.99%, train F1: 0.5472 | ssl acc: 71.06%
+2025-05-26 18:40:12 - => val acc (cls): 69.26%, val F1 (cls): 0.6894 / val acc (ssl): 70.42%
+2025-05-26 18:40:12 - => cls_loss: 0.9650 / ssl_loss: 1.0484
+2025-05-26 18:41:41 - Epoch: [37/200] - loss:0.0000, train acc: 54.67%, train F1: 0.5440 | ssl acc: 71.04%
+2025-05-26 18:42:46 - => val acc (cls): 69.26%, val F1 (cls): 0.6865 / val acc (ssl): 68.90%
+2025-05-26 18:42:46 - => cls_loss: 0.9637 / ssl_loss: 1.0757
+2025-05-26 18:44:57 - Epoch: [38/200] - loss:0.0000, train acc: 54.87%, train F1: 0.5460 | ssl acc: 71.82%
+2025-05-26 18:46:18 - => val acc (cls): 69.83%, val F1 (cls): 0.6941 / val acc (ssl): 69.68%
+2025-05-26 18:46:18 - => cls_loss: 0.9494 / ssl_loss: 1.0706
+2025-05-26 18:49:39 - Epoch: [39/200] - loss:0.0000, train acc: 54.95%, train F1: 0.5471 | ssl acc: 72.06%
+2025-05-26 18:51:33 - => val acc (cls): 70.11%, val F1 (cls): 0.6969 / val acc (ssl): 68.24%
+2025-05-26 18:51:33 - => cls_loss: 0.9490 / ssl_loss: 1.0892
+2025-05-26 18:54:59 - Epoch: [40/200] - loss:0.0000, train acc: 55.51%, train F1: 0.5528 | ssl acc: 73.96%
+2025-05-26 18:56:19 - => val acc (cls): 70.16%, val F1 (cls): 0.6976 / val acc (ssl): 73.04%
+2025-05-26 18:56:19 - => cls_loss: 0.9411 / ssl_loss: 0.9537
+2025-05-26 18:58:39 - Epoch: [41/200] - loss:0.0000, train acc: 55.83%, train F1: 0.5556 | ssl acc: 73.97%
+2025-05-26 19:01:09 - => val acc (cls): 70.01%, val F1 (cls): 0.6956 / val acc (ssl): 72.20%
+2025-05-26 19:01:09 - => cls_loss: 0.9452 / ssl_loss: 0.9669
+2025-05-26 19:03:23 - Epoch: [42/200] - loss:0.0000, train acc: 55.61%, train F1: 0.5538 | ssl acc: 74.30%
+2025-05-26 19:04:41 - => val acc (cls): 70.41%, val F1 (cls): 0.6988 / val acc (ssl): 72.86%
+2025-05-26 19:04:41 - => cls_loss: 0.9314 / ssl_loss: 0.9722
+2025-05-26 19:06:51 - Epoch: [43/200] - loss:0.0000, train acc: 55.88%, train F1: 0.5564 | ssl acc: 74.41%
+2025-05-26 19:08:22 - => val acc (cls): 70.03%, val F1 (cls): 0.6962 / val acc (ssl): 73.07%
+2025-05-26 19:08:22 - => cls_loss: 0.9401 / ssl_loss: 0.9566
+2025-05-26 19:10:34 - Epoch: [44/200] - loss:0.0000, train acc: 55.89%, train F1: 0.5564 | ssl acc: 74.64%
+2025-05-26 19:12:08 - => val acc (cls): 70.20%, val F1 (cls): 0.6983 / val acc (ssl): 72.69%
+2025-05-26 19:12:08 - => cls_loss: 0.9331 / ssl_loss: 0.9770
+2025-05-26 19:15:10 - Epoch: [45/200] - loss:0.0000, train acc: 56.08%, train F1: 0.5586 | ssl acc: 74.79%
+2025-05-26 19:15:52 - => val acc (cls): 70.19%, val F1 (cls): 0.6973 / val acc (ssl): 73.18%
+2025-05-26 19:15:52 - => cls_loss: 0.9394 / ssl_loss: 0.9553
+2025-05-26 19:17:12 - Epoch: [46/200] - loss:0.0000, train acc: 56.22%, train F1: 0.5599 | ssl acc: 74.78%
+2025-05-26 19:18:07 - => val acc (cls): 70.21%, val F1 (cls): 0.6979 / val acc (ssl): 72.92%
+2025-05-26 19:18:07 - => cls_loss: 0.9362 / ssl_loss: 0.9610
+2025-05-26 19:19:14 - Epoch: [47/200] - loss:0.0000, train acc: 56.28%, train F1: 0.5604 | ssl acc: 75.04%
+2025-05-26 19:20:07 - => val acc (cls): 69.74%, val F1 (cls): 0.6920 / val acc (ssl): 73.15%
+2025-05-26 19:20:07 - => cls_loss: 0.9352 / ssl_loss: 0.9718
+2025-05-26 19:21:27 - Epoch: [48/200] - loss:0.0000, train acc: 56.18%, train F1: 0.5595 | ssl acc: 74.92%
+2025-05-26 19:22:06 - => val acc (cls): 70.20%, val F1 (cls): 0.6970 / val acc (ssl): 73.65%
+2025-05-26 19:22:06 - => cls_loss: 0.9340 / ssl_loss: 0.9353
+2025-05-26 19:23:42 - Epoch: [49/200] - loss:0.0000, train acc: 56.34%, train F1: 0.5611 | ssl acc: 75.57%
+2025-05-26 19:24:21 - => val acc (cls): 70.33%, val F1 (cls): 0.6977 / val acc (ssl): 73.12%
+2025-05-26 19:24:21 - => cls_loss: 0.9343 / ssl_loss: 0.9711
+2025-05-26 19:25:41 - Epoch: [50/200] - loss:0.0000, train acc: 56.41%, train F1: 0.5617 | ssl acc: 75.55%
+2025-05-26 19:26:35 - => val acc (cls): 70.65%, val F1 (cls): 0.7018 / val acc (ssl): 73.44%
+2025-05-26 19:26:35 - => cls_loss: 0.9253 / ssl_loss: 0.9365
+2025-05-26 19:27:42 - Epoch: [51/200] - loss:0.0000, train acc: 56.52%, train F1: 0.5628 | ssl acc: 75.25%
+2025-05-26 19:28:36 - => val acc (cls): 70.78%, val F1 (cls): 0.7035 / val acc (ssl): 73.38%
+2025-05-26 19:28:36 - => cls_loss: 0.9337 / ssl_loss: 0.9445
+2025-05-26 19:29:54 - Epoch: [52/200] - loss:0.0000, train acc: 56.08%, train F1: 0.5586 | ssl acc: 75.51%
+2025-05-26 19:30:35 - => val acc (cls): 70.66%, val F1 (cls): 0.7009 / val acc (ssl): 73.65%
+2025-05-26 19:30:35 - => cls_loss: 0.9228 / ssl_loss: 0.9167
+2025-05-26 19:32:09 - Epoch: [53/200] - loss:0.0000, train acc: 56.06%, train F1: 0.5583 | ssl acc: 75.78%
+2025-05-26 19:32:47 - => val acc (cls): 70.64%, val F1 (cls): 0.7014 / val acc (ssl): 73.10%
+2025-05-26 19:32:47 - => cls_loss: 0.9311 / ssl_loss: 0.9349
+2025-05-26 19:34:09 - Epoch: [54/200] - loss:0.0000, train acc: 56.61%, train F1: 0.5638 | ssl acc: 75.96%
+2025-05-26 19:34:59 - => val acc (cls): 70.86%, val F1 (cls): 0.7049 / val acc (ssl): 73.90%
+2025-05-26 19:34:59 - => cls_loss: 0.9200 / ssl_loss: 0.9357
+2025-05-26 19:36:08 - Epoch: [55/200] - loss:0.0000, train acc: 56.40%, train F1: 0.5618 | ssl acc: 75.96%
+2025-05-26 19:37:05 - => val acc (cls): 70.38%, val F1 (cls): 0.6992 / val acc (ssl): 74.19%
+2025-05-26 19:37:05 - => cls_loss: 0.9228 / ssl_loss: 0.9242
+2025-05-26 19:38:21 - Epoch: [56/200] - loss:0.0000, train acc: 56.52%, train F1: 0.5629 | ssl acc: 75.56%
+2025-05-26 19:39:04 - => val acc (cls): 70.52%, val F1 (cls): 0.7005 / val acc (ssl): 74.35%
+2025-05-26 19:39:04 - => cls_loss: 0.9180 / ssl_loss: 0.9053
+2025-05-26 19:40:33 - Epoch: [57/200] - loss:0.0000, train acc: 56.46%, train F1: 0.5622 | ssl acc: 76.11%
+2025-05-26 19:41:12 - => val acc (cls): 70.66%, val F1 (cls): 0.7032 / val acc (ssl): 74.55%
+2025-05-26 19:41:12 - => cls_loss: 0.9154 / ssl_loss: 0.9041
+2025-05-26 19:42:40 - Epoch: [58/200] - loss:0.0000, train acc: 56.49%, train F1: 0.5623 | ssl acc: 76.07%
+2025-05-26 19:43:26 - => val acc (cls): 70.44%, val F1 (cls): 0.7002 / val acc (ssl): 74.01%
+2025-05-26 19:43:26 - => cls_loss: 0.9195 / ssl_loss: 0.9166
+2025-05-26 19:44:40 - Epoch: [59/200] - loss:0.0000, train acc: 56.76%, train F1: 0.5655 | ssl acc: 76.03%
+2025-05-26 19:45:37 - => val acc (cls): 71.31%, val F1 (cls): 0.7092 / val acc (ssl): 74.30%
+2025-05-26 19:45:37 - => cls_loss: 0.9157 / ssl_loss: 0.9067
+2025-05-26 19:46:46 - Epoch: [60/200] - loss:0.0000, train acc: 56.48%, train F1: 0.5624 | ssl acc: 77.50%
+2025-05-26 19:47:34 - => val acc (cls): 71.16%, val F1 (cls): 0.7076 / val acc (ssl): 75.47%
+2025-05-26 19:47:34 - => cls_loss: 0.9194 / ssl_loss: 0.8791
+2025-05-26 19:48:57 - Epoch: [61/200] - loss:0.0000, train acc: 57.04%, train F1: 0.5680 | ssl acc: 77.68%
+2025-05-26 19:49:35 - => val acc (cls): 71.13%, val F1 (cls): 0.7081 / val acc (ssl): 75.27%
+2025-05-26 19:49:35 - => cls_loss: 0.9112 / ssl_loss: 0.8705
+2025-05-26 19:51:08 - Epoch: [62/200] - loss:0.0000, train acc: 57.02%, train F1: 0.5682 | ssl acc: 77.59%
+2025-05-26 19:51:47 - => val acc (cls): 71.16%, val F1 (cls): 0.7082 / val acc (ssl): 75.08%
+2025-05-26 19:51:47 - => cls_loss: 0.9135 / ssl_loss: 0.8772
+2025-05-26 19:53:06 - Epoch: [63/200] - loss:0.0000, train acc: 57.11%, train F1: 0.5689 | ssl acc: 77.39%
+2025-05-26 19:54:01 - => val acc (cls): 71.46%, val F1 (cls): 0.7111 / val acc (ssl): 75.57%
+2025-05-26 19:54:01 - => cls_loss: 0.9104 / ssl_loss: 0.8684
+2025-05-26 19:55:08 - Epoch: [64/200] - loss:0.0000, train acc: 57.31%, train F1: 0.5708 | ssl acc: 77.68%
+2025-05-26 19:56:04 - => val acc (cls): 71.26%, val F1 (cls): 0.7085 / val acc (ssl): 76.02%
+2025-05-26 19:56:04 - => cls_loss: 0.9129 / ssl_loss: 0.8627
+2025-05-26 19:57:22 - Epoch: [65/200] - loss:0.0000, train acc: 56.63%, train F1: 0.5640 | ssl acc: 77.61%
+2025-05-26 19:58:01 - => val acc (cls): 71.40%, val F1 (cls): 0.7102 / val acc (ssl): 75.64%
+2025-05-26 19:58:01 - => cls_loss: 0.9095 / ssl_loss: 0.8673
+2025-05-26 19:59:35 - Epoch: [66/200] - loss:0.0000, train acc: 56.94%, train F1: 0.5675 | ssl acc: 77.65%
+2025-05-26 20:00:14 - => val acc (cls): 71.25%, val F1 (cls): 0.7088 / val acc (ssl): 74.85%
+2025-05-26 20:00:14 - => cls_loss: 0.9074 / ssl_loss: 0.8762
+2025-05-26 20:01:35 - Epoch: [67/200] - loss:0.0000, train acc: 57.12%, train F1: 0.5687 | ssl acc: 77.66%
+2025-05-26 20:02:25 - => val acc (cls): 71.16%, val F1 (cls): 0.7080 / val acc (ssl): 75.11%
+2025-05-26 20:02:25 - => cls_loss: 0.9103 / ssl_loss: 0.8765
+2025-05-26 20:03:32 - Epoch: [68/200] - loss:0.0000, train acc: 57.10%, train F1: 0.5686 | ssl acc: 77.68%
+2025-05-26 20:04:29 - => val acc (cls): 71.20%, val F1 (cls): 0.7074 / val acc (ssl): 75.83%
+2025-05-26 20:04:29 - => cls_loss: 0.9083 / ssl_loss: 0.8634
+2025-05-26 20:05:43 - Epoch: [69/200] - loss:0.0000, train acc: 56.88%, train F1: 0.5662 | ssl acc: 77.61%
+2025-05-26 20:06:25 - => val acc (cls): 71.18%, val F1 (cls): 0.7083 / val acc (ssl): 75.80%
+2025-05-26 20:06:25 - => cls_loss: 0.9067 / ssl_loss: 0.8661
+2025-05-26 20:07:54 - Epoch: [70/200] - loss:0.0000, train acc: 56.86%, train F1: 0.5663 | ssl acc: 78.16%
+2025-05-26 20:08:33 - => val acc (cls): 71.23%, val F1 (cls): 0.7080 / val acc (ssl): 75.11%
+2025-05-26 20:08:33 - => cls_loss: 0.9089 / ssl_loss: 0.8870
+2025-05-26 20:10:04 - Epoch: [71/200] - loss:0.0000, train acc: 57.13%, train F1: 0.5690 | ssl acc: 77.66%
+2025-05-26 20:10:48 - => val acc (cls): 71.37%, val F1 (cls): 0.7098 / val acc (ssl): 76.24%
+2025-05-26 20:10:48 - => cls_loss: 0.9073 / ssl_loss: 0.8613
+2025-05-26 20:12:01 - Epoch: [72/200] - loss:0.0000, train acc: 57.16%, train F1: 0.5693 | ssl acc: 78.05%
+2025-05-26 20:12:58 - => val acc (cls): 71.47%, val F1 (cls): 0.7103 / val acc (ssl): 75.23%
+2025-05-26 20:12:58 - => cls_loss: 0.9056 / ssl_loss: 0.8680
+2025-05-26 20:14:09 - Epoch: [73/200] - loss:0.0000, train acc: 57.18%, train F1: 0.5697 | ssl acc: 77.89%
+2025-05-26 20:14:56 - => val acc (cls): 71.27%, val F1 (cls): 0.7086 / val acc (ssl): 75.80%
+2025-05-26 20:14:56 - => cls_loss: 0.9025 / ssl_loss: 0.8494
+2025-05-26 20:16:22 - Epoch: [74/200] - loss:0.0000, train acc: 57.08%, train F1: 0.5687 | ssl acc: 77.84%
+2025-05-26 20:17:00 - => val acc (cls): 71.59%, val F1 (cls): 0.7133 / val acc (ssl): 75.77%
+2025-05-26 20:17:00 - => cls_loss: 0.9013 / ssl_loss: 0.8582
+2025-05-26 20:18:31 - Epoch: [75/200] - loss:0.0000, train acc: 57.18%, train F1: 0.5697 | ssl acc: 78.32%
+2025-05-26 20:19:11 - => val acc (cls): 71.47%, val F1 (cls): 0.7107 / val acc (ssl): 75.71%
+2025-05-26 20:19:11 - => cls_loss: 0.9032 / ssl_loss: 0.8563
+2025-05-26 20:20:27 - Epoch: [76/200] - loss:0.0000, train acc: 56.71%, train F1: 0.5647 | ssl acc: 78.26%
+2025-05-26 20:21:25 - => val acc (cls): 71.62%, val F1 (cls): 0.7126 / val acc (ssl): 75.82%
+2025-05-26 20:21:25 - => cls_loss: 0.9025 / ssl_loss: 0.8686
+2025-05-26 20:22:32 - Epoch: [77/200] - loss:0.0000, train acc: 57.12%, train F1: 0.5690 | ssl acc: 78.14%
+2025-05-26 20:23:22 - => val acc (cls): 71.18%, val F1 (cls): 0.7088 / val acc (ssl): 75.71%
+2025-05-26 20:23:22 - => cls_loss: 0.9109 / ssl_loss: 0.8498
+2025-05-26 20:24:43 - Epoch: [78/200] - loss:0.0000, train acc: 57.02%, train F1: 0.5681 | ssl acc: 78.17%
+2025-05-26 20:25:21 - => val acc (cls): 71.33%, val F1 (cls): 0.7087 / val acc (ssl): 76.01%
+2025-05-26 20:25:21 - => cls_loss: 0.9049 / ssl_loss: 0.8492
+2025-05-26 20:26:55 - Epoch: [79/200] - loss:0.0000, train acc: 57.28%, train F1: 0.5705 | ssl acc: 78.19%
+2025-05-26 20:27:33 - => val acc (cls): 71.29%, val F1 (cls): 0.7088 / val acc (ssl): 75.54%
+2025-05-26 20:27:33 - => cls_loss: 0.9029 / ssl_loss: 0.8589
+2025-05-26 20:28:52 - Epoch: [80/200] - loss:0.0000, train acc: 57.11%, train F1: 0.5689 | ssl acc: 78.82%
+2025-05-26 20:29:48 - => val acc (cls): 71.44%, val F1 (cls): 0.7107 / val acc (ssl): 76.56%
+2025-05-26 20:29:48 - => cls_loss: 0.9020 / ssl_loss: 0.8342
+2025-05-26 20:30:55 - Epoch: [81/200] - loss:0.0000, train acc: 57.22%, train F1: 0.5699 | ssl acc: 78.80%
+2025-05-26 20:31:49 - => val acc (cls): 71.60%, val F1 (cls): 0.7121 / val acc (ssl): 76.32%
+2025-05-26 20:31:49 - => cls_loss: 0.9005 / ssl_loss: 0.8461
+2025-05-26 20:33:07 - Epoch: [82/200] - loss:0.0000, train acc: 57.53%, train F1: 0.5730 | ssl acc: 78.89%
+2025-05-26 20:33:45 - => val acc (cls): 71.66%, val F1 (cls): 0.7124 / val acc (ssl): 76.67%
+2025-05-26 20:33:45 - => cls_loss: 0.8948 / ssl_loss: 0.8273
+2025-05-26 20:35:18 - Epoch: [83/200] - loss:0.0000, train acc: 57.54%, train F1: 0.5732 | ssl acc: 79.12%
+2025-05-26 20:35:57 - => val acc (cls): 71.54%, val F1 (cls): 0.7111 / val acc (ssl): 75.80%
+2025-05-26 20:35:57 - => cls_loss: 0.9006 / ssl_loss: 0.8487
+2025-05-26 20:37:20 - Epoch: [84/200] - loss:0.0000, train acc: 57.39%, train F1: 0.5718 | ssl acc: 78.80%
+2025-05-26 20:38:12 - => val acc (cls): 71.41%, val F1 (cls): 0.7104 / val acc (ssl): 76.80%
+2025-05-26 20:38:12 - => cls_loss: 0.9060 / ssl_loss: 0.8303
+2025-05-26 20:39:22 - Epoch: [85/200] - loss:0.0000, train acc: 57.19%, train F1: 0.5697 | ssl acc: 78.85%
+2025-05-26 20:40:19 - => val acc (cls): 71.33%, val F1 (cls): 0.7095 / val acc (ssl): 76.62%
+2025-05-26 20:40:19 - => cls_loss: 0.9050 / ssl_loss: 0.8308
+2025-05-26 20:41:33 - Epoch: [86/200] - loss:0.0000, train acc: 57.43%, train F1: 0.5720 | ssl acc: 78.97%
+2025-05-26 20:42:16 - => val acc (cls): 71.53%, val F1 (cls): 0.7119 / val acc (ssl): 76.93%
+2025-05-26 20:42:16 - => cls_loss: 0.9020 / ssl_loss: 0.8298
+2025-05-26 20:43:45 - Epoch: [87/200] - loss:0.0000, train acc: 57.64%, train F1: 0.5742 | ssl acc: 79.17%
+2025-05-26 20:44:23 - => val acc (cls): 71.46%, val F1 (cls): 0.7108 / val acc (ssl): 76.47%
+2025-05-26 20:44:23 - => cls_loss: 0.9040 / ssl_loss: 0.8286
+2025-05-26 20:45:50 - Epoch: [88/200] - loss:0.0000, train acc: 57.66%, train F1: 0.5746 | ssl acc: 79.15%
+2025-05-26 20:46:34 - => val acc (cls): 71.63%, val F1 (cls): 0.7131 / val acc (ssl): 76.17%
+2025-05-26 20:46:34 - => cls_loss: 0.8962 / ssl_loss: 0.8356
+2025-05-26 20:47:47 - Epoch: [89/200] - loss:0.0000, train acc: 57.60%, train F1: 0.5739 | ssl acc: 79.29%
+2025-05-26 20:48:43 - => val acc (cls): 71.49%, val F1 (cls): 0.7118 / val acc (ssl): 76.80%
+2025-05-26 20:48:43 - => cls_loss: 0.8998 / ssl_loss: 0.8313
+2025-05-26 20:49:53 - Epoch: [90/200] - loss:0.0000, train acc: 57.54%, train F1: 0.5732 | ssl acc: 79.11%
+2025-05-26 20:50:41 - => val acc (cls): 71.58%, val F1 (cls): 0.7121 / val acc (ssl): 76.12%
+2025-05-26 20:50:41 - => cls_loss: 0.8998 / ssl_loss: 0.8300
+2025-05-26 20:52:05 - Epoch: [91/200] - loss:0.0000, train acc: 57.66%, train F1: 0.5744 | ssl acc: 78.98%
+2025-05-26 20:52:43 - => val acc (cls): 71.52%, val F1 (cls): 0.7118 / val acc (ssl): 76.68%
+2025-05-26 20:52:43 - => cls_loss: 0.8936 / ssl_loss: 0.8243
+2025-05-26 20:54:15 - Epoch: [92/200] - loss:0.0000, train acc: 57.69%, train F1: 0.5747 | ssl acc: 79.34%
+2025-05-26 20:54:54 - => val acc (cls): 71.35%, val F1 (cls): 0.7097 / val acc (ssl): 76.68%
+2025-05-26 20:54:54 - => cls_loss: 0.8975 / ssl_loss: 0.8232
+2025-05-26 20:56:21 - Epoch: [93/200] - loss:0.0000, train acc: 57.47%, train F1: 0.5725 | ssl acc: 79.24%
+2025-05-26 20:57:19 - => val acc (cls): 71.68%, val F1 (cls): 0.7129 / val acc (ssl): 77.03%
+2025-05-26 20:57:19 - => cls_loss: 0.8900 / ssl_loss: 0.8199
+2025-05-26 20:58:27 - Epoch: [94/200] - loss:0.0000, train acc: 57.46%, train F1: 0.5727 | ssl acc: 79.23%
+2025-05-26 20:59:16 - => val acc (cls): 71.52%, val F1 (cls): 0.7114 / val acc (ssl): 76.67%
+2025-05-26 20:59:16 - => cls_loss: 0.9036 / ssl_loss: 0.8327
+2025-05-26 21:00:37 - Epoch: [95/200] - loss:0.0000, train acc: 57.45%, train F1: 0.5724 | ssl acc: 79.22%
+2025-05-26 21:01:15 - => val acc (cls): 71.53%, val F1 (cls): 0.7114 / val acc (ssl): 76.72%
+2025-05-26 21:01:15 - => cls_loss: 0.8910 / ssl_loss: 0.8171
+2025-05-26 21:02:48 - Epoch: [96/200] - loss:0.0000, train acc: 57.52%, train F1: 0.5733 | ssl acc: 79.07%
+2025-05-26 21:03:28 - => val acc (cls): 71.48%, val F1 (cls): 0.7113 / val acc (ssl): 77.49%
+2025-05-26 21:03:28 - => cls_loss: 0.8944 / ssl_loss: 0.8187
+2025-05-26 21:04:45 - Epoch: [97/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5748 | ssl acc: 79.14%
+2025-05-26 21:05:39 - => val acc (cls): 71.72%, val F1 (cls): 0.7136 / val acc (ssl): 77.17%
+2025-05-26 21:05:39 - => cls_loss: 0.9001 / ssl_loss: 0.8199
+2025-05-26 21:06:47 - Epoch: [98/200] - loss:0.0000, train acc: 57.03%, train F1: 0.5680 | ssl acc: 79.04%
+2025-05-26 21:07:41 - => val acc (cls): 71.86%, val F1 (cls): 0.7155 / val acc (ssl): 77.10%
+2025-05-26 21:07:41 - => cls_loss: 0.8947 / ssl_loss: 0.8282
+2025-05-26 21:08:59 - Epoch: [99/200] - loss:0.0000, train acc: 57.67%, train F1: 0.5744 | ssl acc: 79.35%
+2025-05-26 21:09:39 - => val acc (cls): 71.68%, val F1 (cls): 0.7134 / val acc (ssl): 76.46%
+2025-05-26 21:09:39 - => cls_loss: 0.8995 / ssl_loss: 0.8282
+2025-05-26 21:11:16 - Epoch: [100/200] - loss:0.0000, train acc: 57.71%, train F1: 0.5749 | ssl acc: 79.81%
+2025-05-26 21:11:55 - => val acc (cls): 71.85%, val F1 (cls): 0.7146 / val acc (ssl): 76.81%
+2025-05-26 21:11:55 - => cls_loss: 0.8947 / ssl_loss: 0.8217
+2025-05-26 21:13:17 - Epoch: [101/200] - loss:0.0000, train acc: 57.71%, train F1: 0.5750 | ssl acc: 79.75%
+2025-05-26 21:14:06 - => val acc (cls): 71.78%, val F1 (cls): 0.7140 / val acc (ssl): 77.17%
+2025-05-26 21:14:06 - => cls_loss: 0.8954 / ssl_loss: 0.8106
+2025-05-26 21:15:15 - Epoch: [102/200] - loss:0.0000, train acc: 57.52%, train F1: 0.5730 | ssl acc: 79.62%
+2025-05-26 21:16:12 - => val acc (cls): 71.80%, val F1 (cls): 0.7143 / val acc (ssl): 76.99%
+2025-05-26 21:16:12 - => cls_loss: 0.8946 / ssl_loss: 0.8152
+2025-05-26 21:17:27 - Epoch: [103/200] - loss:0.0000, train acc: 57.72%, train F1: 0.5750 | ssl acc: 79.85%
+2025-05-26 21:18:10 - => val acc (cls): 71.84%, val F1 (cls): 0.7149 / val acc (ssl): 77.35%
+2025-05-26 21:18:10 - => cls_loss: 0.8916 / ssl_loss: 0.8092
+2025-05-26 21:19:40 - Epoch: [104/200] - loss:0.0000, train acc: 57.68%, train F1: 0.5745 | ssl acc: 79.59%
+2025-05-26 21:20:19 - => val acc (cls): 71.97%, val F1 (cls): 0.7159 / val acc (ssl): 77.13%
+2025-05-26 21:20:19 - => cls_loss: 0.8965 / ssl_loss: 0.8131
+2025-05-26 21:21:49 - Epoch: [105/200] - loss:0.0000, train acc: 57.80%, train F1: 0.5761 | ssl acc: 79.69%
+2025-05-26 21:22:33 - => val acc (cls): 71.87%, val F1 (cls): 0.7152 / val acc (ssl): 76.85%
+2025-05-26 21:22:33 - => cls_loss: 0.8926 / ssl_loss: 0.8157
+2025-05-26 21:23:46 - Epoch: [106/200] - loss:0.0000, train acc: 57.48%, train F1: 0.5725 | ssl acc: 79.84%
+2025-05-26 21:24:45 - => val acc (cls): 71.73%, val F1 (cls): 0.7138 / val acc (ssl): 77.13%
+2025-05-26 21:24:45 - => cls_loss: 0.8945 / ssl_loss: 0.8154
+2025-05-26 21:25:55 - Epoch: [107/200] - loss:0.0000, train acc: 57.52%, train F1: 0.5730 | ssl acc: 79.77%
+2025-05-26 21:26:42 - => val acc (cls): 71.96%, val F1 (cls): 0.7164 / val acc (ssl): 76.81%
+2025-05-26 21:26:42 - => cls_loss: 0.8949 / ssl_loss: 0.8102
+2025-05-26 21:28:07 - Epoch: [108/200] - loss:0.0000, train acc: 57.65%, train F1: 0.5742 | ssl acc: 79.78%
+2025-05-26 21:28:45 - => val acc (cls): 71.95%, val F1 (cls): 0.7162 / val acc (ssl): 77.49%
+2025-05-26 21:28:45 - => cls_loss: 0.8916 / ssl_loss: 0.7969
+2025-05-26 21:30:18 - Epoch: [109/200] - loss:0.0000, train acc: 57.97%, train F1: 0.5778 | ssl acc: 79.97%
+2025-05-26 21:31:30 - => val acc (cls): 71.72%, val F1 (cls): 0.7137 / val acc (ssl): 77.01%
+2025-05-26 21:31:30 - => cls_loss: 0.8934 / ssl_loss: 0.8081
+2025-05-26 21:32:48 - Epoch: [110/200] - loss:0.0000, train acc: 57.55%, train F1: 0.5735 | ssl acc: 79.71%
+2025-05-26 21:33:42 - => val acc (cls): 71.78%, val F1 (cls): 0.7144 / val acc (ssl): 77.16%
+2025-05-26 21:33:42 - => cls_loss: 0.8965 / ssl_loss: 0.8086
+2025-05-26 21:34:49 - Epoch: [111/200] - loss:0.0000, train acc: 57.64%, train F1: 0.5743 | ssl acc: 79.69%
+2025-05-26 21:35:43 - => val acc (cls): 71.76%, val F1 (cls): 0.7136 / val acc (ssl): 77.54%
+2025-05-26 21:35:43 - => cls_loss: 0.8940 / ssl_loss: 0.8017
+2025-05-26 21:37:03 - Epoch: [112/200] - loss:0.0000, train acc: 57.83%, train F1: 0.5762 | ssl acc: 79.91%
+2025-05-26 21:37:41 - => val acc (cls): 71.72%, val F1 (cls): 0.7138 / val acc (ssl): 77.27%
+2025-05-26 21:37:41 - => cls_loss: 0.8922 / ssl_loss: 0.8015
+2025-05-26 21:39:15 - Epoch: [113/200] - loss:0.0000, train acc: 57.80%, train F1: 0.5761 | ssl acc: 79.84%
+2025-05-26 21:39:53 - => val acc (cls): 71.89%, val F1 (cls): 0.7156 / val acc (ssl): 76.99%
+2025-05-26 21:39:53 - => cls_loss: 0.8868 / ssl_loss: 0.8114
+2025-05-26 21:41:16 - Epoch: [114/200] - loss:0.0000, train acc: 57.86%, train F1: 0.5764 | ssl acc: 80.08%
+2025-05-26 21:42:05 - => val acc (cls): 71.90%, val F1 (cls): 0.7157 / val acc (ssl): 77.16%
+2025-05-26 21:42:05 - => cls_loss: 0.8988 / ssl_loss: 0.8193
+2025-05-26 21:43:15 - Epoch: [115/200] - loss:0.0000, train acc: 57.77%, train F1: 0.5756 | ssl acc: 79.70%
+2025-05-26 21:44:12 - => val acc (cls): 71.87%, val F1 (cls): 0.7147 / val acc (ssl): 77.59%
+2025-05-26 21:44:12 - => cls_loss: 0.8947 / ssl_loss: 0.8090
+2025-05-26 21:45:26 - Epoch: [116/200] - loss:0.0000, train acc: 57.76%, train F1: 0.5755 | ssl acc: 79.67%
+2025-05-26 21:46:09 - => val acc (cls): 71.92%, val F1 (cls): 0.7158 / val acc (ssl): 77.65%
+2025-05-26 21:46:09 - => cls_loss: 0.8872 / ssl_loss: 0.8059
+2025-05-26 21:47:37 - Epoch: [117/200] - loss:0.0000, train acc: 57.95%, train F1: 0.5775 | ssl acc: 79.77%
+2025-05-26 21:48:16 - => val acc (cls): 71.90%, val F1 (cls): 0.7153 / val acc (ssl): 77.91%
+2025-05-26 21:48:16 - => cls_loss: 0.8929 / ssl_loss: 0.8030
+2025-05-26 21:49:45 - Epoch: [118/200] - loss:0.0000, train acc: 57.92%, train F1: 0.5769 | ssl acc: 79.93%
+2025-05-26 21:50:29 - => val acc (cls): 71.85%, val F1 (cls): 0.7147 / val acc (ssl): 77.42%
+2025-05-26 21:50:29 - => cls_loss: 0.8942 / ssl_loss: 0.8032
+2025-05-26 21:51:43 - Epoch: [119/200] - loss:0.0000, train acc: 57.81%, train F1: 0.5760 | ssl acc: 80.10%
+2025-05-26 21:52:41 - => val acc (cls): 72.11%, val F1 (cls): 0.7179 / val acc (ssl): 77.21%
+2025-05-26 21:52:41 - => cls_loss: 0.8907 / ssl_loss: 0.8009
+2025-05-26 21:53:50 - Epoch: [120/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5749 | ssl acc: 80.15%
+2025-05-26 21:54:38 - => val acc (cls): 71.93%, val F1 (cls): 0.7160 / val acc (ssl): 77.34%
+2025-05-26 21:54:38 - => cls_loss: 0.8896 / ssl_loss: 0.8011
+2025-05-26 21:56:01 - Epoch: [121/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5747 | ssl acc: 80.14%
+2025-05-26 21:56:41 - => val acc (cls): 71.71%, val F1 (cls): 0.7130 / val acc (ssl): 77.90%
+2025-05-26 21:56:41 - => cls_loss: 0.9018 / ssl_loss: 0.8005
+2025-05-26 21:58:14 - Epoch: [122/200] - loss:0.0000, train acc: 57.92%, train F1: 0.5769 | ssl acc: 80.15%
+2025-05-26 21:58:54 - => val acc (cls): 72.01%, val F1 (cls): 0.7168 / val acc (ssl): 77.90%
+2025-05-26 21:58:54 - => cls_loss: 0.8903 / ssl_loss: 0.8030
+2025-05-26 22:00:12 - Epoch: [123/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5748 | ssl acc: 79.92%
+2025-05-26 22:01:07 - => val acc (cls): 71.97%, val F1 (cls): 0.7161 / val acc (ssl): 77.44%
+2025-05-26 22:01:07 - => cls_loss: 0.8914 / ssl_loss: 0.8026
+2025-05-26 22:02:14 - Epoch: [124/200] - loss:0.0000, train acc: 58.03%, train F1: 0.5781 | ssl acc: 80.22%
+2025-05-26 22:03:08 - => val acc (cls): 71.83%, val F1 (cls): 0.7147 / val acc (ssl): 77.65%
+2025-05-26 22:03:08 - => cls_loss: 0.8894 / ssl_loss: 0.7929
+2025-05-26 22:04:26 - Epoch: [125/200] - loss:0.0000, train acc: 57.49%, train F1: 0.5728 | ssl acc: 80.15%
+2025-05-26 22:05:05 - => val acc (cls): 71.94%, val F1 (cls): 0.7158 / val acc (ssl): 77.63%
+2025-05-26 22:05:05 - => cls_loss: 0.8913 / ssl_loss: 0.8029
+2025-05-26 22:06:38 - Epoch: [126/200] - loss:0.0000, train acc: 57.98%, train F1: 0.5776 | ssl acc: 79.97%
+2025-05-26 22:07:17 - => val acc (cls): 72.00%, val F1 (cls): 0.7165 / val acc (ssl): 77.35%
+2025-05-26 22:07:17 - => cls_loss: 0.8926 / ssl_loss: 0.7970
+2025-05-26 22:08:41 - Epoch: [127/200] - loss:0.0000, train acc: 57.66%, train F1: 0.5744 | ssl acc: 79.94%
+2025-05-26 22:09:29 - => val acc (cls): 72.11%, val F1 (cls): 0.7176 / val acc (ssl): 77.59%
+2025-05-26 22:09:29 - => cls_loss: 0.8884 / ssl_loss: 0.8009
+2025-05-26 22:10:38 - Epoch: [128/200] - loss:0.0000, train acc: 57.63%, train F1: 0.5743 | ssl acc: 80.31%
+2025-05-26 22:11:39 - => val acc (cls): 72.12%, val F1 (cls): 0.7174 / val acc (ssl): 77.68%
+2025-05-26 22:11:39 - => cls_loss: 0.8894 / ssl_loss: 0.7982
+2025-05-26 22:12:54 - Epoch: [129/200] - loss:0.0000, train acc: 58.25%, train F1: 0.5803 | ssl acc: 80.14%
+2025-05-26 22:13:38 - => val acc (cls): 72.01%, val F1 (cls): 0.7167 / val acc (ssl): 77.54%
+2025-05-26 22:13:38 - => cls_loss: 0.8875 / ssl_loss: 0.7976
+2025-05-26 22:15:08 - Epoch: [130/200] - loss:0.0000, train acc: 57.73%, train F1: 0.5750 | ssl acc: 80.24%
+2025-05-26 22:15:47 - => val acc (cls): 71.96%, val F1 (cls): 0.7169 / val acc (ssl): 77.83%
+2025-05-26 22:15:47 - => cls_loss: 0.8920 / ssl_loss: 0.7998
+2025-05-26 22:17:15 - Epoch: [131/200] - loss:0.0000, train acc: 57.83%, train F1: 0.5760 | ssl acc: 80.10%
+2025-05-26 22:18:00 - => val acc (cls): 71.89%, val F1 (cls): 0.7151 / val acc (ssl): 77.86%
+2025-05-26 22:18:00 - => cls_loss: 0.8879 / ssl_loss: 0.8023
+2025-05-26 22:19:15 - Epoch: [132/200] - loss:0.0000, train acc: 57.96%, train F1: 0.5775 | ssl acc: 80.11%
+2025-05-26 22:20:12 - => val acc (cls): 71.99%, val F1 (cls): 0.7165 / val acc (ssl): 77.70%
+2025-05-26 22:20:12 - => cls_loss: 0.8918 / ssl_loss: 0.7958
+2025-05-26 22:21:22 - Epoch: [133/200] - loss:0.0000, train acc: 57.46%, train F1: 0.5723 | ssl acc: 79.97%
+2025-05-26 22:22:10 - => val acc (cls): 72.03%, val F1 (cls): 0.7172 / val acc (ssl): 77.80%
+2025-05-26 22:22:10 - => cls_loss: 0.8898 / ssl_loss: 0.7962
+2025-05-26 22:23:35 - Epoch: [134/200] - loss:0.0000, train acc: 57.69%, train F1: 0.5749 | ssl acc: 80.13%
+2025-05-26 22:24:14 - => val acc (cls): 71.83%, val F1 (cls): 0.7145 / val acc (ssl): 77.59%
+2025-05-26 22:24:14 - => cls_loss: 0.8961 / ssl_loss: 0.8031
+2025-05-26 22:25:47 - Epoch: [135/200] - loss:0.0000, train acc: 58.12%, train F1: 0.5791 | ssl acc: 80.34%
+2025-05-26 22:26:28 - => val acc (cls): 71.96%, val F1 (cls): 0.7157 / val acc (ssl): 77.44%
+2025-05-26 22:26:28 - => cls_loss: 0.8904 / ssl_loss: 0.8030
+2025-05-26 22:27:47 - Epoch: [136/200] - loss:0.0000, train acc: 57.94%, train F1: 0.5771 | ssl acc: 80.18%
+2025-05-26 22:28:41 - => val acc (cls): 72.01%, val F1 (cls): 0.7170 / val acc (ssl): 77.84%
+2025-05-26 22:28:41 - => cls_loss: 0.8892 / ssl_loss: 0.7938
+2025-05-26 22:29:48 - Epoch: [137/200] - loss:0.0000, train acc: 57.93%, train F1: 0.5770 | ssl acc: 80.04%
+2025-05-26 22:30:42 - => val acc (cls): 72.17%, val F1 (cls): 0.7186 / val acc (ssl): 77.92%
+2025-05-26 22:30:42 - => cls_loss: 0.8886 / ssl_loss: 0.7984
+2025-05-26 22:32:00 - Epoch: [138/200] - loss:0.0000, train acc: 57.83%, train F1: 0.5761 | ssl acc: 80.32%
+2025-05-26 22:32:38 - => val acc (cls): 72.03%, val F1 (cls): 0.7173 / val acc (ssl): 78.20%
+2025-05-26 22:32:38 - => cls_loss: 0.8883 / ssl_loss: 0.7917
+2025-05-26 22:34:12 - Epoch: [139/200] - loss:0.0000, train acc: 57.87%, train F1: 0.5767 | ssl acc: 80.21%
+2025-05-26 22:34:51 - => val acc (cls): 71.95%, val F1 (cls): 0.7157 / val acc (ssl): 77.85%
+2025-05-26 22:34:51 - => cls_loss: 0.8903 / ssl_loss: 0.7912
+2025-05-26 22:36:14 - Epoch: [140/200] - loss:0.0000, train acc: 57.74%, train F1: 0.5754 | ssl acc: 80.45%
+2025-05-26 22:37:03 - => val acc (cls): 72.00%, val F1 (cls): 0.7162 / val acc (ssl): 77.72%
+2025-05-26 22:37:03 - => cls_loss: 0.8890 / ssl_loss: 0.7949
+2025-05-26 22:38:13 - Epoch: [141/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5748 | ssl acc: 80.51%
+2025-05-26 22:39:10 - => val acc (cls): 71.90%, val F1 (cls): 0.7149 / val acc (ssl): 77.37%
+2025-05-26 22:39:10 - => cls_loss: 0.8885 / ssl_loss: 0.8082
+2025-05-26 22:40:25 - Epoch: [142/200] - loss:0.0000, train acc: 57.71%, train F1: 0.5751 | ssl acc: 80.12%
+2025-05-26 22:41:08 - => val acc (cls): 72.00%, val F1 (cls): 0.7166 / val acc (ssl): 77.65%
+2025-05-26 22:41:08 - => cls_loss: 0.8918 / ssl_loss: 0.7971
+2025-05-26 22:42:38 - Epoch: [143/200] - loss:0.0000, train acc: 57.89%, train F1: 0.5767 | ssl acc: 80.22%
+2025-05-26 22:43:16 - => val acc (cls): 71.95%, val F1 (cls): 0.7157 / val acc (ssl): 77.49%
+2025-05-26 22:43:16 - => cls_loss: 0.8881 / ssl_loss: 0.7970
+2025-05-26 22:44:43 - Epoch: [144/200] - loss:0.0000, train acc: 57.74%, train F1: 0.5752 | ssl acc: 80.57%
+2025-05-26 22:45:48 - => val acc (cls): 71.89%, val F1 (cls): 0.7147 / val acc (ssl): 77.71%
+2025-05-26 22:45:48 - => cls_loss: 0.8916 / ssl_loss: 0.7909
+2025-05-26 22:48:09 - Epoch: [145/200] - loss:0.0000, train acc: 57.85%, train F1: 0.5765 | ssl acc: 80.31%
+2025-05-26 22:49:32 - => val acc (cls): 71.95%, val F1 (cls): 0.7156 / val acc (ssl): 77.71%
+2025-05-26 22:49:32 - => cls_loss: 0.8882 / ssl_loss: 0.7943
+2025-05-26 22:54:00 - Epoch: [146/200] - loss:0.0000, train acc: 57.54%, train F1: 0.5732 | ssl acc: 80.61%
+2025-05-26 22:55:33 - => val acc (cls): 72.08%, val F1 (cls): 0.7174 / val acc (ssl): 77.91%
+2025-05-26 22:55:33 - => cls_loss: 0.8863 / ssl_loss: 0.7889
+2025-05-26 22:57:38 - Epoch: [147/200] - loss:0.0000, train acc: 57.90%, train F1: 0.5769 | ssl acc: 80.13%
+2025-05-26 22:58:21 - => val acc (cls): 71.95%, val F1 (cls): 0.7160 / val acc (ssl): 77.50%
+2025-05-26 22:58:21 - => cls_loss: 0.8865 / ssl_loss: 0.7942
+2025-05-26 23:00:05 - Epoch: [148/200] - loss:0.0000, train acc: 57.87%, train F1: 0.5766 | ssl acc: 80.28%
+2025-05-26 23:00:58 - => val acc (cls): 72.06%, val F1 (cls): 0.7171 / val acc (ssl): 77.78%
+2025-05-26 23:00:58 - => cls_loss: 0.8941 / ssl_loss: 0.7910
+2025-05-26 23:02:25 - Epoch: [149/200] - loss:0.0000, train acc: 57.87%, train F1: 0.5766 | ssl acc: 80.43%
+2025-05-26 23:03:26 - => val acc (cls): 71.93%, val F1 (cls): 0.7163 / val acc (ssl): 77.89%
+2025-05-26 23:03:26 - => cls_loss: 0.8833 / ssl_loss: 0.7900
+2025-05-26 23:05:35 - Epoch: [150/200] - loss:0.0000, train acc: 57.56%, train F1: 0.5734 | ssl acc: 80.19%
+2025-05-26 23:06:38 - => val acc (cls): 71.76%, val F1 (cls): 0.7141 / val acc (ssl): 77.65%
+2025-05-26 23:06:38 - => cls_loss: 0.8880 / ssl_loss: 0.7992
+2025-05-26 23:08:33 - Epoch: [151/200] - loss:0.0000, train acc: 58.19%, train F1: 0.5795 | ssl acc: 80.27%
+2025-05-26 23:09:12 - => val acc (cls): 72.10%, val F1 (cls): 0.7174 / val acc (ssl): 77.80%
+2025-05-26 23:09:12 - => cls_loss: 0.8847 / ssl_loss: 0.7978
+2025-05-26 23:10:37 - Epoch: [152/200] - loss:0.0000, train acc: 57.86%, train F1: 0.5764 | ssl acc: 80.52%
+2025-05-26 23:11:30 - => val acc (cls): 71.83%, val F1 (cls): 0.7149 / val acc (ssl): 77.14%
+2025-05-26 23:11:30 - => cls_loss: 0.8876 / ssl_loss: 0.8027
+2025-05-26 23:12:59 - Epoch: [153/200] - loss:0.0000, train acc: 57.99%, train F1: 0.5776 | ssl acc: 80.44%
+2025-05-26 23:13:41 - => val acc (cls): 72.07%, val F1 (cls): 0.7171 / val acc (ssl): 77.70%
+2025-05-26 23:13:41 - => cls_loss: 0.8895 / ssl_loss: 0.8019
+2025-05-26 23:15:11 - Epoch: [154/200] - loss:0.0000, train acc: 57.94%, train F1: 0.5770 | ssl acc: 80.35%
+2025-05-26 23:15:53 - => val acc (cls): 71.88%, val F1 (cls): 0.7160 / val acc (ssl): 77.54%
+2025-05-26 23:15:53 - => cls_loss: 0.8916 / ssl_loss: 0.7975
+2025-05-26 23:17:16 - Epoch: [155/200] - loss:0.0000, train acc: 57.77%, train F1: 0.5756 | ssl acc: 80.31%
+2025-05-26 23:18:07 - => val acc (cls): 72.07%, val F1 (cls): 0.7170 / val acc (ssl): 77.95%
+2025-05-26 23:18:07 - => cls_loss: 0.8843 / ssl_loss: 0.7961
+2025-05-26 23:19:38 - Epoch: [156/200] - loss:0.0000, train acc: 57.79%, train F1: 0.5757 | ssl acc: 80.38%
+2025-05-26 23:20:22 - => val acc (cls): 72.06%, val F1 (cls): 0.7167 / val acc (ssl): 77.73%
+2025-05-26 23:20:22 - => cls_loss: 0.8914 / ssl_loss: 0.7968
+2025-05-26 23:21:57 - Epoch: [157/200] - loss:0.0000, train acc: 58.27%, train F1: 0.5806 | ssl acc: 80.30%
+2025-05-26 23:22:36 - => val acc (cls): 72.05%, val F1 (cls): 0.7172 / val acc (ssl): 77.84%
+2025-05-26 23:22:36 - => cls_loss: 0.8893 / ssl_loss: 0.7944
+2025-05-26 23:23:59 - Epoch: [158/200] - loss:0.0000, train acc: 57.70%, train F1: 0.5749 | ssl acc: 80.33%
+2025-05-26 23:24:49 - => val acc (cls): 71.94%, val F1 (cls): 0.7157 / val acc (ssl): 77.96%
+2025-05-26 23:24:49 - => cls_loss: 0.8933 / ssl_loss: 0.7963
+2025-05-26 23:26:03 - Epoch: [159/200] - loss:0.0000, train acc: 57.73%, train F1: 0.5752 | ssl acc: 80.29%
+2025-05-26 23:26:53 - => val acc (cls): 71.99%, val F1 (cls): 0.7162 / val acc (ssl): 77.95%
+2025-05-26 23:26:53 - => cls_loss: 0.8895 / ssl_loss: 0.7963
+2025-05-26 23:28:17 - Epoch: [160/200] - loss:0.0000, train acc: 58.04%, train F1: 0.5782 | ssl acc: 80.50%
+2025-05-26 23:28:56 - => val acc (cls): 72.03%, val F1 (cls): 0.7161 / val acc (ssl): 77.53%
+2025-05-26 23:28:56 - => cls_loss: 0.8893 / ssl_loss: 0.8018
+2025-05-26 23:30:26 - Epoch: [161/200] - loss:0.0000, train acc: 57.91%, train F1: 0.5769 | ssl acc: 80.53%
+2025-05-26 23:31:05 - => val acc (cls): 71.84%, val F1 (cls): 0.7152 / val acc (ssl): 77.37%
+2025-05-26 23:31:05 - => cls_loss: 0.8968 / ssl_loss: 0.8036
+2025-05-26 23:32:31 - Epoch: [162/200] - loss:0.0000, train acc: 57.90%, train F1: 0.5769 | ssl acc: 80.52%
+2025-05-26 23:33:22 - => val acc (cls): 72.08%, val F1 (cls): 0.7169 / val acc (ssl): 77.87%
+2025-05-26 23:33:22 - => cls_loss: 0.8912 / ssl_loss: 0.7976
+2025-05-26 23:34:36 - Epoch: [163/200] - loss:0.0000, train acc: 57.97%, train F1: 0.5776 | ssl acc: 80.51%
+2025-05-26 23:35:31 - => val acc (cls): 71.99%, val F1 (cls): 0.7164 / val acc (ssl): 77.82%
+2025-05-26 23:35:31 - => cls_loss: 0.8889 / ssl_loss: 0.7926
+2025-05-26 23:37:16 - Epoch: [164/200] - loss:0.0000, train acc: 57.90%, train F1: 0.5768 | ssl acc: 80.60%
+2025-05-26 23:38:03 - => val acc (cls): 72.02%, val F1 (cls): 0.7166 / val acc (ssl): 78.00%
+2025-05-26 23:38:03 - => cls_loss: 0.8892 / ssl_loss: 0.7904
+2025-05-26 23:39:44 - Epoch: [165/200] - loss:0.0000, train acc: 57.71%, train F1: 0.5750 | ssl acc: 80.25%
+2025-05-26 23:40:40 - => val acc (cls): 72.19%, val F1 (cls): 0.7185 / val acc (ssl): 77.42%
+2025-05-26 23:40:40 - => cls_loss: 0.8855 / ssl_loss: 0.7931
+2025-05-26 23:42:12 - Epoch: [166/200] - loss:0.0000, train acc: 57.90%, train F1: 0.5769 | ssl acc: 80.71%
+2025-05-26 23:43:11 - => val acc (cls): 72.13%, val F1 (cls): 0.7173 / val acc (ssl): 77.65%
+2025-05-26 23:43:11 - => cls_loss: 0.8850 / ssl_loss: 0.7904
+2025-05-26 23:44:59 - Epoch: [167/200] - loss:0.0000, train acc: 57.83%, train F1: 0.5761 | ssl acc: 80.38%
+2025-05-26 23:45:45 - => val acc (cls): 71.86%, val F1 (cls): 0.7145 / val acc (ssl): 78.03%
+2025-05-26 23:45:45 - => cls_loss: 0.8898 / ssl_loss: 0.7903
+2025-05-26 23:47:39 - Epoch: [168/200] - loss:0.0000, train acc: 58.12%, train F1: 0.5791 | ssl acc: 80.33%
+2025-05-26 23:48:34 - => val acc (cls): 71.94%, val F1 (cls): 0.7157 / val acc (ssl): 77.55%
+2025-05-26 23:48:34 - => cls_loss: 0.8924 / ssl_loss: 0.7925
+2025-05-26 23:50:15 - Epoch: [169/200] - loss:0.0000, train acc: 58.05%, train F1: 0.5782 | ssl acc: 80.28%
+2025-05-26 23:51:12 - => val acc (cls): 71.99%, val F1 (cls): 0.7168 / val acc (ssl): 77.67%
+2025-05-26 23:51:12 - => cls_loss: 0.8866 / ssl_loss: 0.7986
+2025-05-26 23:52:47 - Epoch: [170/200] - loss:0.0000, train acc: 57.96%, train F1: 0.5774 | ssl acc: 80.36%
+2025-05-26 23:53:29 - => val acc (cls): 72.01%, val F1 (cls): 0.7171 / val acc (ssl): 77.72%
+2025-05-26 23:53:29 - => cls_loss: 0.8918 / ssl_loss: 0.8032
+2025-05-26 23:55:16 - Epoch: [171/200] - loss:0.0000, train acc: 58.04%, train F1: 0.5783 | ssl acc: 80.30%
+2025-05-26 23:56:01 - => val acc (cls): 72.01%, val F1 (cls): 0.7165 / val acc (ssl): 77.35%
+2025-05-26 23:56:01 - => cls_loss: 0.8874 / ssl_loss: 0.7975
+2025-05-26 23:57:31 - Epoch: [172/200] - loss:0.0000, train acc: 58.18%, train F1: 0.5797 | ssl acc: 80.54%
+2025-05-26 23:58:17 - => val acc (cls): 71.85%, val F1 (cls): 0.7148 / val acc (ssl): 77.29%
+2025-05-26 23:58:17 - => cls_loss: 0.8892 / ssl_loss: 0.7978
+2025-05-26 23:59:47 - Epoch: [173/200] - loss:0.0000, train acc: 57.86%, train F1: 0.5763 | ssl acc: 80.27%
+2025-05-27 00:00:35 - => val acc (cls): 71.95%, val F1 (cls): 0.7161 / val acc (ssl): 77.80%
+2025-05-27 00:00:35 - => cls_loss: 0.8873 / ssl_loss: 0.7939
+2025-05-27 00:02:13 - Epoch: [174/200] - loss:0.0000, train acc: 58.18%, train F1: 0.5796 | ssl acc: 80.49%
+2025-05-27 00:02:54 - => val acc (cls): 72.11%, val F1 (cls): 0.7175 / val acc (ssl): 77.50%
+2025-05-27 00:02:54 - => cls_loss: 0.8920 / ssl_loss: 0.7970
+2025-05-27 00:04:20 - Epoch: [175/200] - loss:0.0000, train acc: 57.93%, train F1: 0.5770 | ssl acc: 80.13%
+2025-05-27 00:05:11 - => val acc (cls): 72.08%, val F1 (cls): 0.7171 / val acc (ssl): 77.12%
+2025-05-27 00:05:11 - => cls_loss: 0.8851 / ssl_loss: 0.8081
+2025-05-27 00:06:39 - Epoch: [176/200] - loss:0.0000, train acc: 58.07%, train F1: 0.5785 | ssl acc: 80.38%
+2025-05-27 00:07:16 - => val acc (cls): 72.15%, val F1 (cls): 0.7179 / val acc (ssl): 77.77%
+2025-05-27 00:07:16 - => cls_loss: 0.8924 / ssl_loss: 0.7955
+2025-05-27 00:08:45 - Epoch: [177/200] - loss:0.0000, train acc: 58.00%, train F1: 0.5779 | ssl acc: 80.38%
+2025-05-27 00:09:31 - => val acc (cls): 72.26%, val F1 (cls): 0.7192 / val acc (ssl): 77.58%
+2025-05-27 00:09:31 - => cls_loss: 0.8907 / ssl_loss: 0.7952
+2025-05-27 00:10:53 - Epoch: [178/200] - loss:0.0000, train acc: 58.11%, train F1: 0.5789 | ssl acc: 80.24%
+2025-05-27 00:11:39 - => val acc (cls): 72.07%, val F1 (cls): 0.7172 / val acc (ssl): 77.85%
+2025-05-27 00:11:39 - => cls_loss: 0.8874 / ssl_loss: 0.7888
+2025-05-27 00:13:05 - Epoch: [179/200] - loss:0.0000, train acc: 57.56%, train F1: 0.5734 | ssl acc: 80.30%
+2025-05-27 00:13:43 - => val acc (cls): 72.06%, val F1 (cls): 0.7170 / val acc (ssl): 78.32%
+2025-05-27 00:13:43 - => cls_loss: 0.8945 / ssl_loss: 0.7831
+2025-05-27 00:15:04 - Epoch: [180/200] - loss:0.0000, train acc: 57.85%, train F1: 0.5764 | ssl acc: 80.43%
+2025-05-27 00:15:43 - => val acc (cls): 72.26%, val F1 (cls): 0.7188 / val acc (ssl): 77.65%
+2025-05-27 00:15:43 - => cls_loss: 0.8850 / ssl_loss: 0.7933
+2025-05-27 00:17:04 - Epoch: [181/200] - loss:0.0000, train acc: 58.02%, train F1: 0.5779 | ssl acc: 80.57%
+2025-05-27 00:17:43 - => val acc (cls): 72.13%, val F1 (cls): 0.7173 / val acc (ssl): 77.56%
+2025-05-27 00:17:43 - => cls_loss: 0.8839 / ssl_loss: 0.7967
+2025-05-27 00:19:06 - Epoch: [182/200] - loss:0.0000, train acc: 58.14%, train F1: 0.5791 | ssl acc: 80.48%
+2025-05-27 00:19:43 - => val acc (cls): 72.32%, val F1 (cls): 0.7202 / val acc (ssl): 77.57%
+2025-05-27 00:19:43 - => cls_loss: 0.8797 / ssl_loss: 0.8041
+2025-05-27 00:21:02 - Epoch: [183/200] - loss:0.0000, train acc: 58.04%, train F1: 0.5782 | ssl acc: 80.32%
+2025-05-27 00:21:42 - => val acc (cls): 71.93%, val F1 (cls): 0.7150 / val acc (ssl): 78.02%
+2025-05-27 00:21:42 - => cls_loss: 0.8915 / ssl_loss: 0.7985
+2025-05-27 00:23:07 - Epoch: [184/200] - loss:0.0000, train acc: 57.77%, train F1: 0.5755 | ssl acc: 80.38%
+2025-05-27 00:23:45 - => val acc (cls): 71.97%, val F1 (cls): 0.7162 / val acc (ssl): 77.47%
+2025-05-27 00:23:45 - => cls_loss: 0.8881 / ssl_loss: 0.7905
+2025-05-27 00:25:05 - Epoch: [185/200] - loss:0.0000, train acc: 57.95%, train F1: 0.5772 | ssl acc: 80.20%
+2025-05-27 00:25:43 - => val acc (cls): 72.18%, val F1 (cls): 0.7178 / val acc (ssl): 78.29%
+2025-05-27 00:25:43 - => cls_loss: 0.8897 / ssl_loss: 0.7858
+2025-05-27 00:27:02 - Epoch: [186/200] - loss:0.0000, train acc: 57.90%, train F1: 0.5766 | ssl acc: 80.41%
+2025-05-27 00:27:41 - => val acc (cls): 71.93%, val F1 (cls): 0.7162 / val acc (ssl): 77.65%
+2025-05-27 00:27:41 - => cls_loss: 0.8947 / ssl_loss: 0.7974
+2025-05-27 00:29:04 - Epoch: [187/200] - loss:0.0000, train acc: 57.96%, train F1: 0.5776 | ssl acc: 80.62%
+2025-05-27 00:29:50 - => val acc (cls): 72.13%, val F1 (cls): 0.7181 / val acc (ssl): 77.93%
+2025-05-27 00:29:50 - => cls_loss: 0.8901 / ssl_loss: 0.7872
+2025-05-27 00:31:50 - Epoch: [188/200] - loss:0.0000, train acc: 58.35%, train F1: 0.5813 | ssl acc: 80.57%
+2025-05-27 00:32:36 - => val acc (cls): 71.92%, val F1 (cls): 0.7152 / val acc (ssl): 78.10%
+2025-05-27 00:32:36 - => cls_loss: 0.8853 / ssl_loss: 0.7900
+2025-05-27 00:34:26 - Epoch: [189/200] - loss:0.0000, train acc: 57.91%, train F1: 0.5770 | ssl acc: 80.37%
+2025-05-27 00:35:25 - => val acc (cls): 72.19%, val F1 (cls): 0.7179 / val acc (ssl): 77.86%
+2025-05-27 00:35:25 - => cls_loss: 0.8876 / ssl_loss: 0.7855
+2025-05-27 00:37:00 - Epoch: [190/200] - loss:0.0000, train acc: 57.85%, train F1: 0.5763 | ssl acc: 80.48%
+2025-05-27 00:37:45 - => val acc (cls): 71.97%, val F1 (cls): 0.7163 / val acc (ssl): 77.99%
+2025-05-27 00:37:45 - => cls_loss: 0.8923 / ssl_loss: 0.7921
+2025-05-27 00:39:17 - Epoch: [191/200] - loss:0.0000, train acc: 57.75%, train F1: 0.5752 | ssl acc: 80.39%
+2025-05-27 00:39:56 - => val acc (cls): 72.26%, val F1 (cls): 0.7195 / val acc (ssl): 77.47%
+2025-05-27 00:39:56 - => cls_loss: 0.8898 / ssl_loss: 0.7917
+2025-05-27 00:41:21 - Epoch: [192/200] - loss:0.0000, train acc: 57.66%, train F1: 0.5743 | ssl acc: 80.45%
+2025-05-27 00:42:02 - => val acc (cls): 72.01%, val F1 (cls): 0.7168 / val acc (ssl): 77.66%
+2025-05-27 00:42:02 - => cls_loss: 0.8905 / ssl_loss: 0.7993
+2025-05-27 00:43:28 - Epoch: [193/200] - loss:0.0000, train acc: 57.76%, train F1: 0.5756 | ssl acc: 80.49%
+2025-05-27 00:44:20 - => val acc (cls): 72.06%, val F1 (cls): 0.7170 / val acc (ssl): 78.24%
+2025-05-27 00:44:20 - => cls_loss: 0.8915 / ssl_loss: 0.7921
+2025-05-27 00:45:58 - Epoch: [194/200] - loss:0.0000, train acc: 57.84%, train F1: 0.5763 | ssl acc: 80.29%
+2025-05-27 00:46:42 - => val acc (cls): 72.16%, val F1 (cls): 0.7177 / val acc (ssl): 77.81%
+2025-05-27 00:46:42 - => cls_loss: 0.8834 / ssl_loss: 0.7991
+2025-05-27 00:48:21 - Epoch: [195/200] - loss:0.0000, train acc: 57.59%, train F1: 0.5739 | ssl acc: 80.31%
+2025-05-27 00:49:15 - => val acc (cls): 72.04%, val F1 (cls): 0.7167 / val acc (ssl): 77.83%
+2025-05-27 00:49:15 - => cls_loss: 0.8921 / ssl_loss: 0.7957
+2025-05-27 00:50:48 - Epoch: [196/200] - loss:0.0000, train acc: 57.92%, train F1: 0.5770 | ssl acc: 80.57%
+2025-05-27 00:51:39 - => val acc (cls): 72.17%, val F1 (cls): 0.7181 / val acc (ssl): 77.82%
+2025-05-27 00:51:39 - => cls_loss: 0.8862 / ssl_loss: 0.7895
+2025-05-27 00:53:11 - Epoch: [197/200] - loss:0.0000, train acc: 58.11%, train F1: 0.5788 | ssl acc: 80.54%
+2025-05-27 00:53:47 - => val acc (cls): 72.07%, val F1 (cls): 0.7171 / val acc (ssl): 77.96%
+2025-05-27 00:53:47 - => cls_loss: 0.8870 / ssl_loss: 0.7915
+2025-05-27 00:55:09 - Epoch: [198/200] - loss:0.0000, train acc: 57.84%, train F1: 0.5762 | ssl acc: 80.38%
+2025-05-27 00:55:50 - => val acc (cls): 72.09%, val F1 (cls): 0.7169 / val acc (ssl): 78.14%
+2025-05-27 00:55:50 - => cls_loss: 0.8895 / ssl_loss: 0.7957
+2025-05-27 00:57:14 - Epoch: [199/200] - loss:0.0000, train acc: 58.01%, train F1: 0.5779 | ssl acc: 80.43%
+2025-05-27 00:57:57 - => val acc (cls): 72.06%, val F1 (cls): 0.7171 / val acc (ssl): 77.91%
+2025-05-27 00:57:57 - => cls_loss: 0.8846 / ssl_loss: 0.7903
+2025-05-27 00:58:36 - => test acc: 72.78%, test F1: 0.7247 / ssl acc: 77.18%
+2025-05-27 00:59:14 - => test acc: 72.67%, test F1: 0.7231 / ssl acc: 76.86%
+2025-05-27 00:59:51 - => test acc: 72.06%, test F1: 0.7171 / ssl acc: 78.09%
+2025-05-27 01:22:40 - TensorFlow version 2.18.0 available.
+2025-05-27 01:22:40 - PyTorch version 2.1.2 available.
+2025-05-27 01:22:40 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 01:24:15 - Epoch: [0/200] - loss:0.0001, train acc: 26.71%, train F1: 0.2619 | ssl acc: 7.38%
+2025-05-27 01:24:53 - => val acc (cls): 38.88%, val F1 (cls): 0.3723 / val acc (ssl): 15.97%
+2025-05-27 01:24:53 - => cls_loss: 1.7738 / ssl_loss: 3.8457
+2025-05-27 01:26:15 - Epoch: [1/200] - loss:0.0001, train acc: 36.19%, train F1: 0.3563 | ssl acc: 22.01%
+2025-05-27 01:26:57 - => val acc (cls): 46.39%, val F1 (cls): 0.4470 / val acc (ssl): 26.40%
+2025-05-27 01:26:57 - => cls_loss: 1.5236 / ssl_loss: 3.2404
+2025-05-27 01:28:07 - Epoch: [2/200] - loss:0.0001, train acc: 40.54%, train F1: 0.4005 | ssl acc: 29.52%
+2025-05-27 01:28:46 - => val acc (cls): 51.85%, val F1 (cls): 0.5095 / val acc (ssl): 31.12%
+2025-05-27 01:28:46 - => cls_loss: 1.3931 / ssl_loss: 2.8071
+2025-05-27 01:29:56 - Epoch: [3/200] - loss:0.0001, train acc: 43.02%, train F1: 0.4261 | ssl acc: 33.51%
+2025-05-27 01:30:33 - => val acc (cls): 55.15%, val F1 (cls): 0.5420 / val acc (ssl): 34.89%
+2025-05-27 01:30:33 - => cls_loss: 1.3123 / ssl_loss: 2.5282
+2025-05-27 01:31:46 - Epoch: [4/200] - loss:0.0001, train acc: 44.56%, train F1: 0.4416 | ssl acc: 36.64%
+2025-05-27 01:32:29 - => val acc (cls): 56.64%, val F1 (cls): 0.5587 / val acc (ssl): 37.74%
+2025-05-27 01:32:29 - => cls_loss: 1.2878 / ssl_loss: 2.3472
+2025-05-27 01:33:42 - Epoch: [5/200] - loss:0.0001, train acc: 46.36%, train F1: 0.4598 | ssl acc: 39.47%
+2025-05-27 01:34:19 - => val acc (cls): 59.03%, val F1 (cls): 0.5822 / val acc (ssl): 41.54%
+2025-05-27 01:34:19 - => cls_loss: 1.2211 / ssl_loss: 2.1825
+2025-05-27 01:35:30 - Epoch: [6/200] - loss:0.0001, train acc: 46.95%, train F1: 0.4663 | ssl acc: 41.83%
+2025-05-27 01:36:12 - => val acc (cls): 59.06%, val F1 (cls): 0.5815 / val acc (ssl): 43.21%
+2025-05-27 01:36:12 - => cls_loss: 1.2009 / ssl_loss: 2.0961
+2025-05-27 01:37:23 - Epoch: [7/200] - loss:0.0001, train acc: 48.18%, train F1: 0.4789 | ssl acc: 43.50%
+2025-05-27 01:38:01 - => val acc (cls): 60.91%, val F1 (cls): 0.6006 / val acc (ssl): 45.16%
+2025-05-27 01:38:01 - => cls_loss: 1.1763 / ssl_loss: 1.9998
+2025-05-27 01:39:37 - Epoch: [8/200] - loss:0.0001, train acc: 48.81%, train F1: 0.4846 | ssl acc: 45.17%
+2025-05-27 01:40:27 - => val acc (cls): 62.76%, val F1 (cls): 0.6215 / val acc (ssl): 45.46%
+2025-05-27 01:40:27 - => cls_loss: 1.1285 / ssl_loss: 1.9548
+2025-05-27 01:41:31 - TensorFlow version 2.18.0 available.
+2025-05-27 01:41:31 - PyTorch version 2.1.2 available.
+2025-05-27 01:41:31 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 01:44:15 - TensorFlow version 2.18.0 available.
+2025-05-27 01:44:15 - PyTorch version 2.1.2 available.
+2025-05-27 01:44:15 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 01:46:09 - Epoch: [0/1] - loss:0.0001, train acc: 26.71%, train F1: 0.2619 | ssl acc: 7.38%
+2025-05-27 01:47:17 - => val acc (cls): 38.88%, val F1 (cls): 0.3723 / val acc (ssl): 15.97%
+2025-05-27 01:47:17 - => cls_loss: 1.7738 / ssl_loss: 3.8457
+2025-05-27 01:48:13 - => test acc: 39.04%, test F1: 0.3763 / ssl acc: 16.16%
+2025-05-27 01:49:12 - => test acc: 39.04%, test F1: 0.3763 / ssl acc: 16.16%
+2025-05-27 01:50:34 - => test acc: 38.88%, test F1: 0.3723 / ssl acc: 15.94%

@@ -1,0 +1,492 @@
+2025-05-27 01:58:10 - TensorFlow version 2.18.0 available.
+2025-05-27 01:58:10 - PyTorch version 2.1.2 available.
+2025-05-27 01:58:10 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 02:12:37 - TensorFlow version 2.18.0 available.
+2025-05-27 02:12:37 - PyTorch version 2.1.2 available.
+2025-05-27 02:12:37 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 02:17:40 - TensorFlow version 2.18.0 available.
+2025-05-27 02:17:40 - PyTorch version 2.1.2 available.
+2025-05-27 02:17:41 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 02:20:20 - Epoch: [0/1] - loss:7.9723, train acc: 23.66%, train F1: 0.2293 | ssl acc: 0.00%
+2025-05-27 02:22:51 - TensorFlow version 2.18.0 available.
+2025-05-27 02:22:51 - PyTorch version 2.1.2 available.
+2025-05-27 02:22:51 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 02:27:24 - Epoch: [0/200] - loss:7.9723, train acc: 23.66%, train F1: 0.2293 | ssl acc: 0.00%
+2025-05-27 02:30:45 - Epoch: [1/200] - loss:6.6340, train acc: 38.95%, train F1: 0.3827 | ssl acc: 0.00%
+2025-05-27 02:33:09 - Epoch: [2/200] - loss:5.8616, train acc: 47.83%, train F1: 0.4748 | ssl acc: 0.00%
+2025-05-27 02:36:24 - Epoch: [3/200] - loss:5.3700, train acc: 53.70%, train F1: 0.5348 | ssl acc: 0.00%
+2025-05-27 02:39:16 - Epoch: [4/200] - loss:5.1023, train acc: 57.25%, train F1: 0.5708 | ssl acc: 0.00%
+2025-05-27 02:41:57 - Epoch: [5/200] - loss:4.9392, train acc: 60.14%, train F1: 0.5999 | ssl acc: 0.00%
+2025-05-27 02:44:46 - Epoch: [6/200] - loss:4.8326, train acc: 61.78%, train F1: 0.6163 | ssl acc: 0.00%
+2025-05-27 02:48:03 - Epoch: [7/200] - loss:4.7330, train acc: 63.45%, train F1: 0.6334 | ssl acc: 0.00%
+2025-05-27 02:51:16 - Epoch: [8/200] - loss:4.6552, train acc: 64.78%, train F1: 0.6466 | ssl acc: 0.00%
+2025-05-27 02:53:45 - Epoch: [9/200] - loss:4.5953, train acc: 65.95%, train F1: 0.6584 | ssl acc: 0.00%
+2025-05-27 02:56:24 - Epoch: [10/200] - loss:4.5410, train acc: 66.82%, train F1: 0.6670 | ssl acc: 0.00%
+2025-05-27 02:59:54 - Epoch: [11/200] - loss:4.4849, train acc: 67.81%, train F1: 0.6771 | ssl acc: 0.00%
+2025-05-27 03:03:11 - Epoch: [12/200] - loss:4.4452, train acc: 68.84%, train F1: 0.6874 | ssl acc: 0.00%
+2025-05-27 03:06:26 - Epoch: [13/200] - loss:4.4025, train acc: 69.31%, train F1: 0.6922 | ssl acc: 0.00%
+2025-05-27 03:09:50 - Epoch: [14/200] - loss:4.3583, train acc: 69.92%, train F1: 0.6983 | ssl acc: 0.00%
+2025-05-27 03:13:34 - Epoch: [15/200] - loss:4.3134, train acc: 70.76%, train F1: 0.7067 | ssl acc: 0.00%
+2025-05-27 03:17:48 - Epoch: [16/200] - loss:4.2666, train acc: 71.01%, train F1: 0.7092 | ssl acc: 0.00%
+2025-05-27 03:22:39 - Epoch: [17/200] - loss:4.2337, train acc: 71.35%, train F1: 0.7127 | ssl acc: 0.00%
+2025-05-27 03:28:22 - Epoch: [18/200] - loss:4.1835, train acc: 72.12%, train F1: 0.7203 | ssl acc: 0.00%
+2025-05-27 03:34:11 - Epoch: [19/200] - loss:4.1357, train acc: 72.38%, train F1: 0.7231 | ssl acc: 0.00%
+2025-05-27 03:39:41 - Epoch: [20/200] - loss:4.0921, train acc: 73.08%, train F1: 0.7300 | ssl acc: 0.00%
+2025-05-27 03:44:55 - Epoch: [21/200] - loss:4.0633, train acc: 73.33%, train F1: 0.7325 | ssl acc: 0.00%
+2025-05-27 13:24:17 - TensorFlow version 2.18.0 available.
+2025-05-27 13:24:17 - PyTorch version 2.1.2 available.
+2025-05-27 13:24:17 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 13:26:05 - Epoch: [0/200] - loss:7.9723, train acc: 23.66%, train F1: 0.2293 | ssl acc: 0.00%
+2025-05-27 13:28:00 - Epoch: [1/200] - loss:6.6340, train acc: 38.95%, train F1: 0.3827 | ssl acc: 0.00%
+2025-05-27 13:30:12 - Epoch: [2/200] - loss:5.8616, train acc: 47.83%, train F1: 0.4748 | ssl acc: 0.00%
+2025-05-27 13:32:24 - Epoch: [3/200] - loss:5.3700, train acc: 53.70%, train F1: 0.5348 | ssl acc: 0.00%
+2025-05-27 13:34:20 - Epoch: [4/200] - loss:5.1023, train acc: 57.25%, train F1: 0.5708 | ssl acc: 0.00%
+2025-05-27 13:36:35 - Epoch: [5/200] - loss:4.9392, train acc: 60.14%, train F1: 0.5999 | ssl acc: 0.00%
+2025-05-27 13:38:51 - Epoch: [6/200] - loss:4.8326, train acc: 61.78%, train F1: 0.6163 | ssl acc: 0.00%
+2025-05-27 13:40:48 - Epoch: [7/200] - loss:4.7330, train acc: 63.45%, train F1: 0.6334 | ssl acc: 0.00%
+2025-05-27 13:42:56 - Epoch: [8/200] - loss:4.6552, train acc: 64.78%, train F1: 0.6466 | ssl acc: 0.00%
+2025-05-27 13:45:07 - Epoch: [9/200] - loss:4.5953, train acc: 65.95%, train F1: 0.6584 | ssl acc: 0.00%
+2025-05-27 13:47:06 - Epoch: [10/200] - loss:4.5410, train acc: 66.82%, train F1: 0.6670 | ssl acc: 0.00%
+2025-05-27 13:49:12 - Epoch: [11/200] - loss:4.4849, train acc: 67.81%, train F1: 0.6771 | ssl acc: 0.00%
+2025-05-27 13:51:29 - Epoch: [12/200] - loss:4.4452, train acc: 68.84%, train F1: 0.6874 | ssl acc: 0.00%
+2025-05-27 13:53:29 - Epoch: [13/200] - loss:4.4025, train acc: 69.31%, train F1: 0.6922 | ssl acc: 0.00%
+2025-05-27 13:55:30 - Epoch: [14/200] - loss:4.3583, train acc: 69.92%, train F1: 0.6983 | ssl acc: 0.00%
+2025-05-27 13:57:48 - Epoch: [15/200] - loss:4.3134, train acc: 70.76%, train F1: 0.7067 | ssl acc: 0.00%
+2025-05-27 13:59:55 - Epoch: [16/200] - loss:4.2666, train acc: 71.01%, train F1: 0.7092 | ssl acc: 0.00%
+2025-05-27 14:01:59 - Epoch: [17/200] - loss:4.2337, train acc: 71.35%, train F1: 0.7127 | ssl acc: 0.00%
+2025-05-27 14:04:20 - Epoch: [18/200] - loss:4.1835, train acc: 72.12%, train F1: 0.7203 | ssl acc: 0.00%
+2025-05-27 14:06:42 - Epoch: [19/200] - loss:4.1357, train acc: 72.38%, train F1: 0.7231 | ssl acc: 0.00%
+2025-05-27 14:08:52 - Epoch: [20/200] - loss:4.0921, train acc: 73.08%, train F1: 0.7300 | ssl acc: 0.00%
+2025-05-27 14:10:57 - Epoch: [21/200] - loss:4.0633, train acc: 73.33%, train F1: 0.7325 | ssl acc: 0.00%
+2025-05-27 14:13:24 - Epoch: [22/200] - loss:4.0466, train acc: 73.47%, train F1: 0.7340 | ssl acc: 0.00%
+2025-05-27 14:15:48 - Epoch: [23/200] - loss:4.0144, train acc: 73.52%, train F1: 0.7344 | ssl acc: 0.00%
+2025-05-27 14:17:55 - Epoch: [24/200] - loss:3.9915, train acc: 73.99%, train F1: 0.7392 | ssl acc: 0.00%
+2025-05-27 14:20:06 - Epoch: [25/200] - loss:3.9663, train acc: 74.34%, train F1: 0.7426 | ssl acc: 0.00%
+2025-05-27 14:22:35 - Epoch: [26/200] - loss:3.9509, train acc: 74.42%, train F1: 0.7435 | ssl acc: 0.00%
+2025-05-27 14:24:53 - Epoch: [27/200] - loss:3.9317, train acc: 74.82%, train F1: 0.7475 | ssl acc: 0.00%
+2025-05-27 14:27:40 - Epoch: [28/200] - loss:3.9182, train acc: 75.00%, train F1: 0.7493 | ssl acc: 0.00%
+2025-05-27 14:30:28 - Epoch: [29/200] - loss:3.8974, train acc: 74.98%, train F1: 0.7491 | ssl acc: 0.00%
+2025-05-27 14:33:21 - Epoch: [30/200] - loss:3.8723, train acc: 75.35%, train F1: 0.7528 | ssl acc: 0.00%
+2025-05-27 14:36:34 - Epoch: [31/200] - loss:3.8699, train acc: 75.49%, train F1: 0.7543 | ssl acc: 0.00%
+2025-05-27 14:39:46 - Epoch: [32/200] - loss:3.8492, train acc: 75.63%, train F1: 0.7557 | ssl acc: 0.00%
+2025-05-27 14:42:51 - Epoch: [33/200] - loss:3.8385, train acc: 76.16%, train F1: 0.7611 | ssl acc: 0.00%
+2025-05-27 14:46:01 - Epoch: [34/200] - loss:3.8227, train acc: 76.13%, train F1: 0.7606 | ssl acc: 0.00%
+2025-05-27 14:49:16 - Epoch: [35/200] - loss:3.8051, train acc: 76.50%, train F1: 0.7644 | ssl acc: 0.00%
+2025-05-27 14:52:34 - Epoch: [36/200] - loss:3.7942, train acc: 76.64%, train F1: 0.7659 | ssl acc: 0.00%
+2025-05-27 14:55:18 - Epoch: [37/200] - loss:3.7828, train acc: 76.61%, train F1: 0.7655 | ssl acc: 0.00%
+2025-05-27 14:57:59 - Epoch: [38/200] - loss:3.7770, train acc: 76.86%, train F1: 0.7681 | ssl acc: 0.00%
+2025-05-27 15:00:34 - Epoch: [39/200] - loss:3.7525, train acc: 77.19%, train F1: 0.7714 | ssl acc: 0.00%
+2025-05-27 15:03:19 - Epoch: [40/200] - loss:3.7375, train acc: 77.19%, train F1: 0.7713 | ssl acc: 0.00%
+2025-05-27 15:06:17 - Epoch: [41/200] - loss:3.7363, train acc: 77.33%, train F1: 0.7727 | ssl acc: 0.00%
+2025-05-27 15:08:57 - Epoch: [42/200] - loss:3.7239, train acc: 77.58%, train F1: 0.7755 | ssl acc: 0.00%
+2025-05-27 15:12:04 - Epoch: [43/200] - loss:3.7114, train acc: 77.64%, train F1: 0.7759 | ssl acc: 0.00%
+2025-05-27 15:14:31 - Epoch: [44/200] - loss:3.7028, train acc: 77.92%, train F1: 0.7788 | ssl acc: 0.00%
+2025-05-27 15:17:04 - Epoch: [45/200] - loss:3.7088, train acc: 77.68%, train F1: 0.7763 | ssl acc: 0.00%
+2025-05-27 15:20:03 - Epoch: [46/200] - loss:3.6808, train acc: 78.24%, train F1: 0.7820 | ssl acc: 0.00%
+2025-05-27 15:23:07 - Epoch: [47/200] - loss:3.6710, train acc: 78.37%, train F1: 0.7832 | ssl acc: 0.00%
+2025-05-27 15:26:53 - Epoch: [48/200] - loss:3.6704, train acc: 78.26%, train F1: 0.7821 | ssl acc: 0.00%
+2025-05-27 15:30:44 - Epoch: [49/200] - loss:3.6461, train acc: 78.78%, train F1: 0.7873 | ssl acc: 0.00%
+2025-05-27 15:33:51 - Epoch: [50/200] - loss:3.6415, train acc: 78.72%, train F1: 0.7867 | ssl acc: 0.00%
+2025-05-27 15:36:22 - Epoch: [51/200] - loss:3.6386, train acc: 78.75%, train F1: 0.7871 | ssl acc: 0.00%
+2025-05-27 15:38:59 - Epoch: [52/200] - loss:3.6252, train acc: 78.68%, train F1: 0.7865 | ssl acc: 0.00%
+2025-05-27 15:41:22 - Epoch: [53/200] - loss:3.6188, train acc: 78.97%, train F1: 0.7893 | ssl acc: 0.00%
+2025-05-27 15:43:39 - Epoch: [54/200] - loss:3.6085, train acc: 79.17%, train F1: 0.7913 | ssl acc: 0.00%
+2025-05-27 15:45:55 - Epoch: [55/200] - loss:3.6032, train acc: 79.38%, train F1: 0.7934 | ssl acc: 0.00%
+2025-05-27 15:48:06 - Epoch: [56/200] - loss:3.6001, train acc: 79.41%, train F1: 0.7936 | ssl acc: 0.00%
+2025-05-27 15:50:27 - Epoch: [57/200] - loss:3.5905, train acc: 79.50%, train F1: 0.7945 | ssl acc: 0.00%
+2025-05-27 15:52:39 - Epoch: [58/200] - loss:3.5860, train acc: 79.47%, train F1: 0.7944 | ssl acc: 0.00%
+2025-05-27 15:55:03 - Epoch: [59/200] - loss:3.5771, train acc: 79.74%, train F1: 0.7970 | ssl acc: 0.00%
+2025-05-27 15:57:13 - Epoch: [60/200] - loss:3.5643, train acc: 80.06%, train F1: 0.8002 | ssl acc: 0.00%
+2025-05-27 15:59:40 - Epoch: [61/200] - loss:3.5614, train acc: 80.01%, train F1: 0.7997 | ssl acc: 0.00%
+2025-05-27 16:01:58 - Epoch: [62/200] - loss:3.5468, train acc: 80.14%, train F1: 0.8010 | ssl acc: 0.00%
+2025-05-27 16:04:21 - Epoch: [63/200] - loss:3.5452, train acc: 80.16%, train F1: 0.8013 | ssl acc: 0.00%
+2025-05-27 16:06:37 - Epoch: [64/200] - loss:3.5337, train acc: 80.35%, train F1: 0.8032 | ssl acc: 0.00%
+2025-05-27 16:08:55 - Epoch: [65/200] - loss:3.5259, train acc: 80.63%, train F1: 0.8059 | ssl acc: 0.00%
+2025-05-27 16:11:09 - Epoch: [66/200] - loss:3.5204, train acc: 80.60%, train F1: 0.8056 | ssl acc: 0.00%
+2025-05-27 16:13:42 - Epoch: [67/200] - loss:3.5155, train acc: 80.57%, train F1: 0.8053 | ssl acc: 0.00%
+2025-05-27 16:16:00 - Epoch: [68/200] - loss:3.5116, train acc: 80.63%, train F1: 0.8059 | ssl acc: 0.00%
+2025-05-27 16:18:16 - Epoch: [69/200] - loss:3.5039, train acc: 81.05%, train F1: 0.8101 | ssl acc: 0.00%
+2025-05-27 16:20:35 - Epoch: [70/200] - loss:3.4954, train acc: 81.02%, train F1: 0.8098 | ssl acc: 0.00%
+2025-05-27 16:22:57 - Epoch: [71/200] - loss:3.4977, train acc: 80.88%, train F1: 0.8085 | ssl acc: 0.00%
+2025-05-27 16:25:23 - Epoch: [72/200] - loss:3.4787, train acc: 81.02%, train F1: 0.8099 | ssl acc: 0.00%
+2025-05-27 16:27:42 - Epoch: [73/200] - loss:3.4728, train acc: 81.16%, train F1: 0.8113 | ssl acc: 0.00%
+2025-05-27 16:30:09 - Epoch: [74/200] - loss:3.4726, train acc: 81.22%, train F1: 0.8118 | ssl acc: 0.00%
+2025-05-27 16:32:27 - Epoch: [75/200] - loss:3.4623, train acc: 81.39%, train F1: 0.8136 | ssl acc: 0.00%
+2025-05-27 16:34:41 - Epoch: [76/200] - loss:3.4601, train acc: 81.74%, train F1: 0.8171 | ssl acc: 0.00%
+2025-05-27 16:37:01 - Epoch: [77/200] - loss:3.4554, train acc: 81.60%, train F1: 0.8157 | ssl acc: 0.00%
+2025-05-27 16:39:14 - Epoch: [78/200] - loss:3.4523, train acc: 81.50%, train F1: 0.8148 | ssl acc: 0.00%
+2025-05-27 16:41:34 - Epoch: [79/200] - loss:3.4425, train acc: 81.82%, train F1: 0.8179 | ssl acc: 0.00%
+2025-05-27 16:43:39 - Epoch: [80/200] - loss:3.4371, train acc: 81.92%, train F1: 0.8189 | ssl acc: 0.00%
+2025-05-27 16:45:56 - Epoch: [81/200] - loss:3.4347, train acc: 81.80%, train F1: 0.8177 | ssl acc: 0.00%
+2025-05-27 16:48:03 - Epoch: [82/200] - loss:3.4286, train acc: 82.07%, train F1: 0.8203 | ssl acc: 0.00%
+2025-05-27 16:50:20 - Epoch: [83/200] - loss:3.4211, train acc: 82.08%, train F1: 0.8205 | ssl acc: 0.00%
+2025-05-27 16:52:31 - Epoch: [84/200] - loss:3.4188, train acc: 82.29%, train F1: 0.8226 | ssl acc: 0.00%
+2025-05-27 16:54:57 - Epoch: [85/200] - loss:3.4104, train acc: 82.60%, train F1: 0.8258 | ssl acc: 0.00%
+2025-05-27 16:57:12 - Epoch: [86/200] - loss:3.4009, train acc: 82.58%, train F1: 0.8255 | ssl acc: 0.00%
+2025-05-27 16:59:25 - Epoch: [87/200] - loss:3.4022, train acc: 82.52%, train F1: 0.8249 | ssl acc: 0.00%
+2025-05-27 17:01:45 - Epoch: [88/200] - loss:3.3979, train acc: 82.47%, train F1: 0.8244 | ssl acc: 0.00%
+2025-05-27 17:03:56 - Epoch: [89/200] - loss:3.3881, train acc: 82.64%, train F1: 0.8261 | ssl acc: 0.00%
+2025-05-27 17:06:17 - Epoch: [90/200] - loss:3.3878, train acc: 82.73%, train F1: 0.8271 | ssl acc: 0.00%
+2025-05-27 17:08:24 - Epoch: [91/200] - loss:3.3826, train acc: 82.62%, train F1: 0.8259 | ssl acc: 0.00%
+2025-05-27 17:10:54 - Epoch: [92/200] - loss:3.3767, train acc: 82.84%, train F1: 0.8282 | ssl acc: 0.00%
+2025-05-27 17:13:05 - Epoch: [93/200] - loss:3.3693, train acc: 82.81%, train F1: 0.8279 | ssl acc: 0.00%
+2025-05-27 17:15:29 - Epoch: [94/200] - loss:3.3639, train acc: 83.06%, train F1: 0.8304 | ssl acc: 0.00%
+2025-05-27 17:17:44 - Epoch: [95/200] - loss:3.3569, train acc: 83.32%, train F1: 0.8329 | ssl acc: 0.00%
+2025-05-27 17:20:03 - Epoch: [96/200] - loss:3.3558, train acc: 83.10%, train F1: 0.8307 | ssl acc: 0.00%
+2025-05-27 17:22:21 - Epoch: [97/200] - loss:3.3537, train acc: 83.36%, train F1: 0.8333 | ssl acc: 0.00%
+2025-05-27 17:24:29 - Epoch: [98/200] - loss:3.3467, train acc: 83.47%, train F1: 0.8344 | ssl acc: 0.00%
+2025-05-27 17:26:50 - Epoch: [99/200] - loss:3.3412, train acc: 83.34%, train F1: 0.8331 | ssl acc: 0.00%
+2025-05-27 17:29:02 - Epoch: [100/200] - loss:3.3286, train acc: 83.64%, train F1: 0.8362 | ssl acc: 0.00%
+2025-05-27 17:31:14 - Epoch: [101/200] - loss:3.3330, train acc: 83.72%, train F1: 0.8370 | ssl acc: 0.00%
+2025-05-27 17:33:32 - Epoch: [102/200] - loss:3.3242, train acc: 83.71%, train F1: 0.8369 | ssl acc: 0.00%
+2025-05-27 17:35:39 - Epoch: [103/200] - loss:3.3235, train acc: 83.88%, train F1: 0.8386 | ssl acc: 0.00%
+2025-05-27 17:38:02 - Epoch: [104/200] - loss:3.3159, train acc: 83.89%, train F1: 0.8387 | ssl acc: 0.00%
+2025-05-27 17:40:21 - Epoch: [105/200] - loss:3.3132, train acc: 84.00%, train F1: 0.8397 | ssl acc: 0.00%
+2025-05-27 17:42:36 - Epoch: [106/200] - loss:3.3082, train acc: 84.24%, train F1: 0.8421 | ssl acc: 0.00%
+2025-05-27 17:44:58 - Epoch: [107/200] - loss:3.3044, train acc: 84.02%, train F1: 0.8399 | ssl acc: 0.00%
+2025-05-27 17:47:10 - Epoch: [108/200] - loss:3.3043, train acc: 84.07%, train F1: 0.8405 | ssl acc: 0.00%
+2025-05-27 17:49:26 - Epoch: [109/200] - loss:3.3023, train acc: 83.99%, train F1: 0.8398 | ssl acc: 0.00%
+2025-05-27 17:51:40 - Epoch: [110/200] - loss:3.2953, train acc: 84.26%, train F1: 0.8423 | ssl acc: 0.00%
+2025-05-27 17:54:00 - Epoch: [111/200] - loss:3.2808, train acc: 84.52%, train F1: 0.8450 | ssl acc: 0.00%
+2025-05-27 17:56:29 - Epoch: [112/200] - loss:3.2831, train acc: 84.37%, train F1: 0.8435 | ssl acc: 0.00%
+2025-05-27 17:58:36 - Epoch: [113/200] - loss:3.2751, train acc: 84.67%, train F1: 0.8465 | ssl acc: 0.00%
+2025-05-27 18:01:02 - Epoch: [114/200] - loss:3.2758, train acc: 84.62%, train F1: 0.8460 | ssl acc: 0.00%
+2025-05-27 18:03:18 - Epoch: [115/200] - loss:3.2783, train acc: 84.43%, train F1: 0.8442 | ssl acc: 0.00%
+2025-05-27 18:05:36 - Epoch: [116/200] - loss:3.2710, train acc: 84.57%, train F1: 0.8455 | ssl acc: 0.00%
+2025-05-27 18:08:00 - Epoch: [117/200] - loss:3.2696, train acc: 84.67%, train F1: 0.8466 | ssl acc: 0.00%
+2025-05-27 18:10:05 - Epoch: [118/200] - loss:3.2646, train acc: 84.62%, train F1: 0.8459 | ssl acc: 0.00%
+2025-05-27 18:12:34 - Epoch: [119/200] - loss:3.2581, train acc: 84.97%, train F1: 0.8495 | ssl acc: 0.00%
+2025-05-27 18:14:40 - Epoch: [120/200] - loss:3.2532, train acc: 85.10%, train F1: 0.8508 | ssl acc: 0.00%
+2025-05-27 18:17:27 - Epoch: [121/200] - loss:3.2470, train acc: 84.99%, train F1: 0.8497 | ssl acc: 0.00%
+2025-05-27 23:32:32 - TensorFlow version 2.18.0 available.
+2025-05-27 23:32:32 - PyTorch version 2.1.2 available.
+2025-05-27 23:32:33 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-05-27 23:35:11 - Epoch: [0/200] - Loss: 7.9723, Train Acc: 23.66%, Train F1: 0.2293, SSL Acc: 0.00%
+2025-05-27 23:36:16 - New best model saved at epoch 0
+2025-05-27 23:38:48 - Epoch: [1/200] - Loss: 6.6287, Train Acc: 39.46%, Train F1: 0.3872, SSL Acc: 0.00%
+2025-05-27 23:39:52 - New best model saved at epoch 1
+2025-05-27 23:41:51 - Epoch: [2/200] - Loss: 5.8703, Train Acc: 47.94%, Train F1: 0.4749, SSL Acc: 0.00%
+2025-05-27 23:42:57 - New best model saved at epoch 2
+2025-05-27 23:45:38 - Epoch: [3/200] - Loss: 5.3908, Train Acc: 53.49%, Train F1: 0.5321, SSL Acc: 0.00%
+2025-05-27 23:46:48 - New best model saved at epoch 3
+2025-05-27 23:49:18 - Epoch: [4/200] - Loss: 5.1194, Train Acc: 57.08%, Train F1: 0.5685, SSL Acc: 0.00%
+2025-05-27 23:50:13 - New best model saved at epoch 4
+2025-05-27 23:52:22 - Epoch: [5/200] - Loss: 4.9447, Train Acc: 59.66%, Train F1: 0.5948, SSL Acc: 0.00%
+2025-05-27 23:53:27 - New best model saved at epoch 5
+2025-05-27 23:55:49 - Epoch: [6/200] - Loss: 4.8325, Train Acc: 61.66%, Train F1: 0.6149, SSL Acc: 0.00%
+2025-05-27 23:56:51 - New best model saved at epoch 6
+2025-05-27 23:58:55 - Epoch: [7/200] - Loss: 4.7437, Train Acc: 63.37%, Train F1: 0.6323, SSL Acc: 0.00%
+2025-05-28 00:02:08 - Epoch: [8/200] - Loss: 4.6689, Train Acc: 64.86%, Train F1: 0.6475, SSL Acc: 0.00%
+2025-05-28 00:03:15 - New best model saved at epoch 8
+2025-05-28 00:05:42 - Epoch: [9/200] - Loss: 4.6072, Train Acc: 65.71%, Train F1: 0.6561, SSL Acc: 0.00%
+2025-05-28 00:08:43 - Epoch: [10/200] - Loss: 4.5489, Train Acc: 67.05%, Train F1: 0.6691, SSL Acc: 0.00%
+2025-05-28 00:09:58 - New best model saved at epoch 10
+2025-05-28 00:12:20 - Epoch: [11/200] - Loss: 4.4972, Train Acc: 67.70%, Train F1: 0.6760, SSL Acc: 0.00%
+2025-05-28 00:13:37 - New best model saved at epoch 11
+2025-05-28 00:15:50 - Epoch: [12/200] - Loss: 4.4483, Train Acc: 68.88%, Train F1: 0.6878, SSL Acc: 0.00%
+2025-05-28 00:18:39 - Epoch: [13/200] - Loss: 4.4118, Train Acc: 69.28%, Train F1: 0.6918, SSL Acc: 0.00%
+2025-05-28 00:19:48 - New best model saved at epoch 13
+2025-05-28 00:22:14 - Epoch: [14/200] - Loss: 4.3742, Train Acc: 70.08%, Train F1: 0.6998, SSL Acc: 0.00%
+2025-05-28 00:25:51 - Epoch: [15/200] - Loss: 4.3312, Train Acc: 70.61%, Train F1: 0.7051, SSL Acc: 0.00%
+2025-05-28 00:27:04 - New best model saved at epoch 15
+2025-05-28 00:28:45 - Epoch: [16/200] - Loss: 4.3000, Train Acc: 71.47%, Train F1: 0.7139, SSL Acc: 0.00%
+2025-05-28 00:29:59 - New best model saved at epoch 16
+2025-05-28 00:32:34 - Epoch: [17/200] - Loss: 4.2586, Train Acc: 71.96%, Train F1: 0.7186, SSL Acc: 0.00%
+2025-05-28 00:33:49 - New best model saved at epoch 17
+2025-05-28 00:36:13 - Epoch: [18/200] - Loss: 4.2228, Train Acc: 72.32%, Train F1: 0.7223, SSL Acc: 0.00%
+2025-05-28 00:37:15 - New best model saved at epoch 18
+2025-05-28 00:39:50 - Epoch: [19/200] - Loss: 4.1730, Train Acc: 72.93%, Train F1: 0.7284, SSL Acc: 0.00%
+2025-05-28 00:43:36 - Epoch: [20/200] - Loss: 4.1341, Train Acc: 73.25%, Train F1: 0.7316, SSL Acc: 0.00%
+2025-05-28 00:44:45 - New best model saved at epoch 20
+2025-05-28 00:46:48 - Epoch: [21/200] - Loss: 4.1027, Train Acc: 73.44%, Train F1: 0.7337, SSL Acc: 0.00%
+2025-05-28 00:47:44 - New best model saved at epoch 21
+2025-05-28 00:50:27 - Epoch: [22/200] - Loss: 4.0630, Train Acc: 73.72%, Train F1: 0.7364, SSL Acc: 0.00%
+2025-05-28 00:51:31 - New best model saved at epoch 22
+2025-05-28 00:54:11 - Epoch: [23/200] - Loss: 4.0298, Train Acc: 74.04%, Train F1: 0.7395, SSL Acc: 0.00%
+2025-05-28 00:55:11 - New best model saved at epoch 23
+2025-05-28 00:57:29 - Epoch: [24/200] - Loss: 3.9994, Train Acc: 74.42%, Train F1: 0.7435, SSL Acc: 0.00%
+2025-05-28 01:01:30 - Epoch: [25/200] - Loss: 3.9745, Train Acc: 74.67%, Train F1: 0.7460, SSL Acc: 0.00%
+2025-05-28 01:05:02 - Epoch: [26/200] - Loss: 3.9457, Train Acc: 74.81%, Train F1: 0.7474, SSL Acc: 0.00%
+2025-05-28 01:08:27 - Epoch: [27/200] - Loss: 3.9355, Train Acc: 74.96%, Train F1: 0.7489, SSL Acc: 0.00%
+2025-05-28 01:11:53 - Epoch: [28/200] - Loss: 3.9105, Train Acc: 75.14%, Train F1: 0.7506, SSL Acc: 0.00%
+2025-05-28 01:15:08 - Epoch: [29/200] - Loss: 3.8974, Train Acc: 75.40%, Train F1: 0.7534, SSL Acc: 0.00%
+2025-05-28 01:18:32 - Epoch: [30/200] - Loss: 3.8851, Train Acc: 75.20%, Train F1: 0.7514, SSL Acc: 0.00%
+2025-05-28 01:19:33 - New best model saved at epoch 30
+2025-05-28 01:22:02 - Epoch: [31/200] - Loss: 3.8703, Train Acc: 75.88%, Train F1: 0.7582, SSL Acc: 0.00%
+2025-05-28 01:25:22 - Epoch: [32/200] - Loss: 3.8544, Train Acc: 75.96%, Train F1: 0.7590, SSL Acc: 0.00%
+2025-05-28 01:26:14 - New best model saved at epoch 32
+2025-05-28 01:29:00 - Epoch: [33/200] - Loss: 3.8388, Train Acc: 76.26%, Train F1: 0.7619, SSL Acc: 0.00%
+2025-05-28 01:30:10 - New best model saved at epoch 33
+2025-05-28 01:32:33 - Epoch: [34/200] - Loss: 3.8273, Train Acc: 76.06%, Train F1: 0.7600, SSL Acc: 0.00%
+2025-05-28 01:35:43 - Epoch: [35/200] - Loss: 3.8080, Train Acc: 76.45%, Train F1: 0.7638, SSL Acc: 0.00%
+2025-05-28 01:39:38 - Epoch: [36/200] - Loss: 3.7924, Train Acc: 76.77%, Train F1: 0.7671, SSL Acc: 0.00%
+2025-05-28 01:43:12 - Epoch: [37/200] - Loss: 3.7855, Train Acc: 76.76%, Train F1: 0.7670, SSL Acc: 0.00%
+2025-05-28 01:46:26 - Epoch: [38/200] - Loss: 3.7701, Train Acc: 77.17%, Train F1: 0.7711, SSL Acc: 0.00%
+2025-05-28 01:50:19 - Epoch: [39/200] - Loss: 3.7577, Train Acc: 77.27%, Train F1: 0.7722, SSL Acc: 0.00%
+2025-05-28 01:51:18 - New best model saved at epoch 39
+2025-05-28 01:53:51 - Epoch: [40/200] - Loss: 3.7486, Train Acc: 77.47%, Train F1: 0.7742, SSL Acc: 0.00%
+2025-05-28 01:57:13 - Epoch: [41/200] - Loss: 3.7362, Train Acc: 77.58%, Train F1: 0.7753, SSL Acc: 0.00%
+2025-05-28 02:00:51 - Epoch: [42/200] - Loss: 3.7255, Train Acc: 77.90%, Train F1: 0.7785, SSL Acc: 0.00%
+2025-05-28 02:01:50 - New best model saved at epoch 42
+2025-05-28 02:04:20 - Epoch: [43/200] - Loss: 3.7167, Train Acc: 77.84%, Train F1: 0.7780, SSL Acc: 0.00%
+2025-05-28 02:05:14 - New best model saved at epoch 43
+2025-05-28 02:07:44 - Epoch: [44/200] - Loss: 3.6998, Train Acc: 78.07%, Train F1: 0.7802, SSL Acc: 0.00%
+2025-05-28 02:11:19 - Epoch: [45/200] - Loss: 3.6932, Train Acc: 78.14%, Train F1: 0.7809, SSL Acc: 0.00%
+2025-05-28 02:14:39 - Epoch: [46/200] - Loss: 3.6843, Train Acc: 78.20%, Train F1: 0.7816, SSL Acc: 0.00%
+2025-05-28 02:15:20 - New best model saved at epoch 46
+2025-05-28 02:17:09 - Epoch: [47/200] - Loss: 3.6684, Train Acc: 78.54%, Train F1: 0.7849, SSL Acc: 0.00%
+2025-05-28 02:19:40 - Epoch: [48/200] - Loss: 3.6710, Train Acc: 78.52%, Train F1: 0.7847, SSL Acc: 0.00%
+2025-05-28 02:22:18 - Epoch: [49/200] - Loss: 3.6612, Train Acc: 78.92%, Train F1: 0.7888, SSL Acc: 0.00%
+2025-05-28 02:23:04 - New best model saved at epoch 49
+2025-05-28 02:24:45 - Epoch: [50/200] - Loss: 3.6478, Train Acc: 78.81%, Train F1: 0.7876, SSL Acc: 0.00%
+2025-05-28 02:25:31 - New best model saved at epoch 50
+2025-05-28 02:27:18 - Epoch: [51/200] - Loss: 3.6397, Train Acc: 79.01%, Train F1: 0.7897, SSL Acc: 0.00%
+2025-05-28 02:29:44 - Epoch: [52/200] - Loss: 3.6263, Train Acc: 78.98%, Train F1: 0.7894, SSL Acc: 0.00%
+2025-05-28 02:30:29 - New best model saved at epoch 52
+2025-05-28 02:32:00 - Epoch: [53/200] - Loss: 3.6278, Train Acc: 79.30%, Train F1: 0.7926, SSL Acc: 0.00%
+2025-05-28 02:34:31 - Epoch: [54/200] - Loss: 3.6162, Train Acc: 79.22%, Train F1: 0.7917, SSL Acc: 0.00%
+2025-05-28 02:35:16 - New best model saved at epoch 54
+2025-05-28 02:37:00 - Epoch: [55/200] - Loss: 3.6049, Train Acc: 79.25%, Train F1: 0.7921, SSL Acc: 0.00%
+2025-05-28 02:37:46 - New best model saved at epoch 55
+2025-05-28 02:39:19 - Epoch: [56/200] - Loss: 3.5907, Train Acc: 79.70%, Train F1: 0.7966, SSL Acc: 0.00%
+2025-05-28 02:41:46 - Epoch: [57/200] - Loss: 3.5851, Train Acc: 79.96%, Train F1: 0.7992, SSL Acc: 0.00%
+2025-05-28 02:44:12 - Epoch: [58/200] - Loss: 3.5809, Train Acc: 79.91%, Train F1: 0.7987, SSL Acc: 0.00%
+2025-05-28 02:46:37 - Epoch: [59/200] - Loss: 3.5711, Train Acc: 79.97%, Train F1: 0.7993, SSL Acc: 0.00%
+2025-05-28 02:47:17 - New best model saved at epoch 59
+2025-05-28 02:48:59 - Epoch: [60/200] - Loss: 3.5688, Train Acc: 79.90%, Train F1: 0.7986, SSL Acc: 0.00%
+2025-05-28 02:51:26 - Epoch: [61/200] - Loss: 3.5658, Train Acc: 80.09%, Train F1: 0.8004, SSL Acc: 0.00%
+2025-05-28 02:54:06 - Epoch: [62/200] - Loss: 3.5578, Train Acc: 80.10%, Train F1: 0.8005, SSL Acc: 0.00%
+2025-05-28 02:56:30 - Epoch: [63/200] - Loss: 3.5454, Train Acc: 80.27%, Train F1: 0.8024, SSL Acc: 0.00%
+2025-05-28 02:59:05 - Epoch: [64/200] - Loss: 3.5376, Train Acc: 80.42%, Train F1: 0.8038, SSL Acc: 0.00%
+2025-05-28 03:01:33 - Epoch: [65/200] - Loss: 3.5361, Train Acc: 80.42%, Train F1: 0.8039, SSL Acc: 0.00%
+2025-05-28 03:03:53 - Epoch: [66/200] - Loss: 3.5221, Train Acc: 80.96%, Train F1: 0.8093, SSL Acc: 0.00%
+2025-05-28 03:06:23 - Epoch: [67/200] - Loss: 3.5202, Train Acc: 80.80%, Train F1: 0.8076, SSL Acc: 0.00%
+2025-05-28 03:07:14 - New best model saved at epoch 67
+2025-05-28 03:08:56 - Epoch: [68/200] - Loss: 3.5136, Train Acc: 80.89%, Train F1: 0.8084, SSL Acc: 0.00%
+2025-05-28 03:11:13 - Epoch: [69/200] - Loss: 3.5053, Train Acc: 80.95%, Train F1: 0.8093, SSL Acc: 0.00%
+2025-05-28 03:11:59 - New best model saved at epoch 69
+2025-05-28 03:13:43 - Epoch: [70/200] - Loss: 3.4988, Train Acc: 80.99%, Train F1: 0.8096, SSL Acc: 0.00%
+2025-05-28 03:16:10 - Epoch: [71/200] - Loss: 3.4897, Train Acc: 81.27%, Train F1: 0.8124, SSL Acc: 0.00%
+2025-05-28 03:18:29 - Epoch: [72/200] - Loss: 3.4851, Train Acc: 81.25%, Train F1: 0.8122, SSL Acc: 0.00%
+2025-05-28 03:20:56 - Epoch: [73/200] - Loss: 3.4814, Train Acc: 81.35%, Train F1: 0.8131, SSL Acc: 0.00%
+2025-05-28 03:23:32 - Epoch: [74/200] - Loss: 3.4806, Train Acc: 81.50%, Train F1: 0.8147, SSL Acc: 0.00%
+2025-05-28 03:25:52 - Epoch: [75/200] - Loss: 3.4637, Train Acc: 81.49%, Train F1: 0.8145, SSL Acc: 0.00%
+2025-05-28 03:26:34 - New best model saved at epoch 75
+2025-05-28 03:28:23 - Epoch: [76/200] - Loss: 3.4593, Train Acc: 81.48%, Train F1: 0.8144, SSL Acc: 0.00%
+2025-05-28 03:30:53 - Epoch: [77/200] - Loss: 3.4572, Train Acc: 81.75%, Train F1: 0.8171, SSL Acc: 0.00%
+2025-05-28 03:33:19 - Epoch: [78/200] - Loss: 3.4505, Train Acc: 81.86%, Train F1: 0.8181, SSL Acc: 0.00%
+2025-05-28 03:35:47 - Epoch: [79/200] - Loss: 3.4424, Train Acc: 81.93%, Train F1: 0.8190, SSL Acc: 0.00%
+2025-05-28 03:36:34 - New best model saved at epoch 79
+2025-05-28 03:38:19 - Epoch: [80/200] - Loss: 3.4424, Train Acc: 81.97%, Train F1: 0.8194, SSL Acc: 0.00%
+2025-05-28 03:40:53 - Epoch: [81/200] - Loss: 3.4302, Train Acc: 82.11%, Train F1: 0.8208, SSL Acc: 0.00%
+2025-05-28 03:43:18 - Epoch: [82/200] - Loss: 3.4292, Train Acc: 81.99%, Train F1: 0.8196, SSL Acc: 0.00%
+2025-05-28 03:45:47 - Epoch: [83/200] - Loss: 3.4192, Train Acc: 82.36%, Train F1: 0.8233, SSL Acc: 0.00%
+2025-05-28 03:48:16 - Epoch: [84/200] - Loss: 3.4073, Train Acc: 82.48%, Train F1: 0.8245, SSL Acc: 0.00%
+2025-05-28 03:50:41 - Epoch: [85/200] - Loss: 3.4120, Train Acc: 82.36%, Train F1: 0.8233, SSL Acc: 0.00%
+2025-05-28 03:53:12 - Epoch: [86/200] - Loss: 3.4109, Train Acc: 82.21%, Train F1: 0.8217, SSL Acc: 0.00%
+2025-05-28 03:55:43 - Epoch: [87/200] - Loss: 3.3989, Train Acc: 82.62%, Train F1: 0.8259, SSL Acc: 0.00%
+2025-05-28 03:58:00 - Epoch: [88/200] - Loss: 3.4000, Train Acc: 82.53%, Train F1: 0.8250, SSL Acc: 0.00%
+2025-05-28 04:00:30 - Epoch: [89/200] - Loss: 3.3902, Train Acc: 82.59%, Train F1: 0.8257, SSL Acc: 0.00%
+2025-05-28 04:01:15 - New best model saved at epoch 89
+2025-05-28 04:02:59 - Epoch: [90/200] - Loss: 3.3792, Train Acc: 82.85%, Train F1: 0.8282, SSL Acc: 0.00%
+2025-05-28 04:05:17 - Epoch: [91/200] - Loss: 3.3794, Train Acc: 82.85%, Train F1: 0.8282, SSL Acc: 0.00%
+2025-05-28 04:07:47 - Epoch: [92/200] - Loss: 3.3720, Train Acc: 82.86%, Train F1: 0.8283, SSL Acc: 0.00%
+2025-05-28 04:10:24 - Epoch: [93/200] - Loss: 3.3700, Train Acc: 82.92%, Train F1: 0.8289, SSL Acc: 0.00%
+2025-05-28 04:12:46 - Epoch: [94/200] - Loss: 3.3630, Train Acc: 83.09%, Train F1: 0.8307, SSL Acc: 0.00%
+2025-05-28 04:13:26 - New best model saved at epoch 94
+2025-05-28 04:15:12 - Epoch: [95/200] - Loss: 3.3608, Train Acc: 83.05%, Train F1: 0.8302, SSL Acc: 0.00%
+2025-05-28 04:17:44 - Epoch: [96/200] - Loss: 3.3543, Train Acc: 83.17%, Train F1: 0.8314, SSL Acc: 0.00%
+2025-05-28 04:20:12 - Epoch: [97/200] - Loss: 3.3439, Train Acc: 83.47%, Train F1: 0.8344, SSL Acc: 0.00%
+2025-05-28 04:20:52 - New best model saved at epoch 97
+2025-05-28 04:22:47 - Epoch: [98/200] - Loss: 3.3452, Train Acc: 83.35%, Train F1: 0.8332, SSL Acc: 0.00%
+2025-05-28 04:25:17 - Epoch: [99/200] - Loss: 3.3380, Train Acc: 83.48%, Train F1: 0.8345, SSL Acc: 0.00%
+2025-05-28 04:27:49 - Epoch: [100/200] - Loss: 3.3304, Train Acc: 83.59%, Train F1: 0.8357, SSL Acc: 0.00%
+2025-05-28 04:30:19 - Epoch: [101/200] - Loss: 3.3289, Train Acc: 83.56%, Train F1: 0.8354, SSL Acc: 0.00%
+2025-05-28 04:31:05 - New best model saved at epoch 101
+2025-05-28 04:32:51 - Epoch: [102/200] - Loss: 3.3235, Train Acc: 83.80%, Train F1: 0.8378, SSL Acc: 0.00%
+2025-05-28 04:35:22 - Epoch: [103/200] - Loss: 3.3156, Train Acc: 83.70%, Train F1: 0.8368, SSL Acc: 0.00%
+2025-05-28 04:37:45 - Epoch: [104/200] - Loss: 3.3119, Train Acc: 83.85%, Train F1: 0.8383, SSL Acc: 0.00%
+2025-05-28 04:40:22 - Epoch: [105/200] - Loss: 3.3091, Train Acc: 83.96%, Train F1: 0.8393, SSL Acc: 0.00%
+2025-05-28 04:42:55 - Epoch: [106/200] - Loss: 3.3033, Train Acc: 84.02%, Train F1: 0.8400, SSL Acc: 0.00%
+2025-05-28 04:45:15 - Epoch: [107/200] - Loss: 3.3013, Train Acc: 84.02%, Train F1: 0.8399, SSL Acc: 0.00%
+2025-05-28 04:47:48 - Epoch: [108/200] - Loss: 3.2973, Train Acc: 84.30%, Train F1: 0.8427, SSL Acc: 0.00%
+2025-05-28 04:48:34 - New best model saved at epoch 108
+2025-05-28 04:50:17 - Epoch: [109/200] - Loss: 3.2895, Train Acc: 84.28%, Train F1: 0.8425, SSL Acc: 0.00%
+2025-05-28 04:52:32 - Epoch: [110/200] - Loss: 3.2853, Train Acc: 84.31%, Train F1: 0.8429, SSL Acc: 0.00%
+2025-05-28 04:55:04 - Epoch: [111/200] - Loss: 3.2815, Train Acc: 84.42%, Train F1: 0.8440, SSL Acc: 0.00%
+2025-05-28 04:57:34 - Epoch: [112/200] - Loss: 3.2786, Train Acc: 84.28%, Train F1: 0.8426, SSL Acc: 0.00%
+2025-05-28 04:59:55 - Epoch: [113/200] - Loss: 3.2729, Train Acc: 84.30%, Train F1: 0.8429, SSL Acc: 0.00%
+2025-05-28 05:02:23 - Epoch: [114/200] - Loss: 3.2728, Train Acc: 84.37%, Train F1: 0.8434, SSL Acc: 0.00%
+2025-05-28 05:05:02 - Epoch: [115/200] - Loss: 3.2624, Train Acc: 84.79%, Train F1: 0.8476, SSL Acc: 0.00%
+2025-05-28 05:05:47 - New best model saved at epoch 115
+2025-05-28 05:07:28 - Epoch: [116/200] - Loss: 3.2619, Train Acc: 84.67%, Train F1: 0.8464, SSL Acc: 0.00%
+2025-05-28 05:09:51 - Epoch: [117/200] - Loss: 3.2566, Train Acc: 84.80%, Train F1: 0.8478, SSL Acc: 0.00%
+2025-05-28 05:12:21 - Epoch: [118/200] - Loss: 3.2531, Train Acc: 84.70%, Train F1: 0.8467, SSL Acc: 0.00%
+2025-05-28 05:13:06 - New best model saved at epoch 118
+2025-05-28 05:14:48 - Epoch: [119/200] - Loss: 3.2494, Train Acc: 84.86%, Train F1: 0.8484, SSL Acc: 0.00%
+2025-05-28 05:17:15 - Epoch: [120/200] - Loss: 3.2431, Train Acc: 85.08%, Train F1: 0.8506, SSL Acc: 0.00%
+2025-05-28 05:19:52 - Epoch: [121/200] - Loss: 3.2453, Train Acc: 84.84%, Train F1: 0.8482, SSL Acc: 0.00%
+2025-05-28 05:22:21 - Epoch: [122/200] - Loss: 3.2440, Train Acc: 84.91%, Train F1: 0.8489, SSL Acc: 0.00%
+2025-05-28 05:24:42 - Epoch: [123/200] - Loss: 3.2385, Train Acc: 85.26%, Train F1: 0.8524, SSL Acc: 0.00%
+2025-05-28 05:27:13 - Epoch: [124/200] - Loss: 3.2277, Train Acc: 85.14%, Train F1: 0.8512, SSL Acc: 0.00%
+2025-05-28 05:29:42 - Epoch: [125/200] - Loss: 3.2251, Train Acc: 85.31%, Train F1: 0.8528, SSL Acc: 0.00%
+2025-05-28 05:32:00 - Epoch: [126/200] - Loss: 3.2203, Train Acc: 85.40%, Train F1: 0.8538, SSL Acc: 0.00%
+2025-05-28 05:34:31 - Epoch: [127/200] - Loss: 3.2192, Train Acc: 85.41%, Train F1: 0.8540, SSL Acc: 0.00%
+2025-05-28 05:37:01 - Epoch: [128/200] - Loss: 3.2129, Train Acc: 85.56%, Train F1: 0.8554, SSL Acc: 0.00%
+2025-05-28 05:37:50 - New best model saved at epoch 128
+2025-05-28 05:39:26 - Epoch: [129/200] - Loss: 3.2083, Train Acc: 85.46%, Train F1: 0.8544, SSL Acc: 0.00%
+2025-05-28 05:40:08 - New best model saved at epoch 129
+2025-05-28 05:42:00 - Epoch: [130/200] - Loss: 3.2061, Train Acc: 85.59%, Train F1: 0.8557, SSL Acc: 0.00%
+2025-05-28 05:44:32 - Epoch: [131/200] - Loss: 3.2035, Train Acc: 85.65%, Train F1: 0.8563, SSL Acc: 0.00%
+2025-05-28 05:46:56 - Epoch: [132/200] - Loss: 3.2015, Train Acc: 85.58%, Train F1: 0.8556, SSL Acc: 0.00%
+2025-05-28 05:49:28 - Epoch: [133/200] - Loss: 3.1980, Train Acc: 85.84%, Train F1: 0.8582, SSL Acc: 0.00%
+2025-05-28 05:52:01 - Epoch: [134/200] - Loss: 3.1947, Train Acc: 85.69%, Train F1: 0.8567, SSL Acc: 0.00%
+2025-05-28 05:54:32 - Epoch: [135/200] - Loss: 3.1934, Train Acc: 85.83%, Train F1: 0.8581, SSL Acc: 0.00%
+2025-05-28 05:56:59 - Epoch: [136/200] - Loss: 3.1914, Train Acc: 85.92%, Train F1: 0.8590, SSL Acc: 0.00%
+2025-05-28 05:57:47 - New best model saved at epoch 136
+2025-05-28 05:59:33 - Epoch: [137/200] - Loss: 3.1844, Train Acc: 86.02%, Train F1: 0.8600, SSL Acc: 0.00%
+2025-05-28 06:00:20 - New best model saved at epoch 137
+2025-05-28 06:02:03 - Epoch: [138/200] - Loss: 3.1814, Train Acc: 85.90%, Train F1: 0.8588, SSL Acc: 0.00%
+2025-05-28 06:04:31 - Epoch: [139/200] - Loss: 3.1753, Train Acc: 86.26%, Train F1: 0.8624, SSL Acc: 0.00%
+2025-05-28 06:07:00 - Epoch: [140/200] - Loss: 3.1741, Train Acc: 86.18%, Train F1: 0.8616, SSL Acc: 0.00%
+2025-05-28 06:09:35 - Epoch: [141/200] - Loss: 3.1691, Train Acc: 86.20%, Train F1: 0.8618, SSL Acc: 0.00%
+2025-05-28 06:11:57 - Epoch: [142/200] - Loss: 3.1653, Train Acc: 86.34%, Train F1: 0.8632, SSL Acc: 0.00%
+2025-05-28 06:14:31 - Epoch: [143/200] - Loss: 3.1653, Train Acc: 86.29%, Train F1: 0.8627, SSL Acc: 0.00%
+2025-05-28 06:17:01 - Epoch: [144/200] - Loss: 3.1571, Train Acc: 86.62%, Train F1: 0.8660, SSL Acc: 0.00%
+2025-05-28 06:19:18 - Epoch: [145/200] - Loss: 3.1604, Train Acc: 86.24%, Train F1: 0.8622, SSL Acc: 0.00%
+2025-05-28 06:21:48 - Epoch: [146/200] - Loss: 3.1549, Train Acc: 86.61%, Train F1: 0.8659, SSL Acc: 0.00%
+2025-05-28 06:24:18 - Epoch: [147/200] - Loss: 3.1578, Train Acc: 86.34%, Train F1: 0.8632, SSL Acc: 0.00%
+2025-05-28 06:26:38 - Epoch: [148/200] - Loss: 3.1538, Train Acc: 86.54%, Train F1: 0.8652, SSL Acc: 0.00%
+2025-05-28 06:29:09 - Epoch: [149/200] - Loss: 3.1533, Train Acc: 86.60%, Train F1: 0.8657, SSL Acc: 0.00%
+2025-05-28 06:31:38 - Epoch: [150/200] - Loss: 3.1490, Train Acc: 86.48%, Train F1: 0.8646, SSL Acc: 0.00%
+2025-05-28 06:34:03 - Epoch: [151/200] - Loss: 3.1410, Train Acc: 86.74%, Train F1: 0.8672, SSL Acc: 0.00%
+2025-05-28 06:36:30 - Epoch: [152/200] - Loss: 3.1374, Train Acc: 86.81%, Train F1: 0.8679, SSL Acc: 0.00%
+2025-05-28 06:39:04 - Epoch: [153/200] - Loss: 3.1350, Train Acc: 86.91%, Train F1: 0.8689, SSL Acc: 0.00%
+2025-05-28 06:41:38 - Epoch: [154/200] - Loss: 3.1354, Train Acc: 86.86%, Train F1: 0.8684, SSL Acc: 0.00%
+2025-05-28 06:44:01 - Epoch: [155/200] - Loss: 3.1347, Train Acc: 86.77%, Train F1: 0.8675, SSL Acc: 0.00%
+2025-05-28 06:46:37 - Epoch: [156/200] - Loss: 3.1351, Train Acc: 86.88%, Train F1: 0.8686, SSL Acc: 0.00%
+2025-05-28 06:49:10 - Epoch: [157/200] - Loss: 3.1320, Train Acc: 87.05%, Train F1: 0.8704, SSL Acc: 0.00%
+2025-05-28 06:51:31 - Epoch: [158/200] - Loss: 3.1290, Train Acc: 86.96%, Train F1: 0.8694, SSL Acc: 0.00%
+2025-05-28 06:54:02 - Epoch: [159/200] - Loss: 3.1266, Train Acc: 86.96%, Train F1: 0.8694, SSL Acc: 0.00%
+2025-05-28 06:56:36 - Epoch: [160/200] - Loss: 3.1251, Train Acc: 87.12%, Train F1: 0.8710, SSL Acc: 0.00%
+2025-05-28 06:58:55 - Epoch: [161/200] - Loss: 3.1220, Train Acc: 87.13%, Train F1: 0.8711, SSL Acc: 0.00%
+2025-05-28 07:01:28 - Epoch: [162/200] - Loss: 3.1183, Train Acc: 87.12%, Train F1: 0.8711, SSL Acc: 0.00%
+2025-05-28 07:04:04 - Epoch: [163/200] - Loss: 3.1109, Train Acc: 87.43%, Train F1: 0.8741, SSL Acc: 0.00%
+2025-05-28 07:06:24 - Epoch: [164/200] - Loss: 3.1108, Train Acc: 87.37%, Train F1: 0.8735, SSL Acc: 0.00%
+2025-05-28 07:09:01 - Epoch: [165/200] - Loss: 3.1131, Train Acc: 87.34%, Train F1: 0.8732, SSL Acc: 0.00%
+2025-05-28 07:11:40 - Epoch: [166/200] - Loss: 3.1126, Train Acc: 87.36%, Train F1: 0.8734, SSL Acc: 0.00%
+2025-05-28 07:14:03 - Epoch: [167/200] - Loss: 3.1044, Train Acc: 87.51%, Train F1: 0.8749, SSL Acc: 0.00%
+2025-05-28 07:16:33 - Epoch: [168/200] - Loss: 3.1052, Train Acc: 87.41%, Train F1: 0.8739, SSL Acc: 0.00%
+2025-05-28 07:19:03 - Epoch: [169/200] - Loss: 3.1042, Train Acc: 87.63%, Train F1: 0.8761, SSL Acc: 0.00%
+2025-05-28 07:21:29 - Epoch: [170/200] - Loss: 3.1066, Train Acc: 87.28%, Train F1: 0.8726, SSL Acc: 0.00%
+2025-05-28 07:23:55 - Epoch: [171/200] - Loss: 3.1042, Train Acc: 87.49%, Train F1: 0.8747, SSL Acc: 0.00%
+2025-05-28 07:26:27 - Epoch: [172/200] - Loss: 3.1028, Train Acc: 87.57%, Train F1: 0.8755, SSL Acc: 0.00%
+2025-05-28 07:28:57 - Epoch: [173/200] - Loss: 3.1018, Train Acc: 87.53%, Train F1: 0.8751, SSL Acc: 0.00%
+2025-05-28 07:31:21 - Epoch: [174/200] - Loss: 3.0943, Train Acc: 87.59%, Train F1: 0.8757, SSL Acc: 0.00%
+2025-05-28 07:33:52 - Epoch: [175/200] - Loss: 3.0939, Train Acc: 87.67%, Train F1: 0.8765, SSL Acc: 0.00%
+2025-05-28 07:36:31 - Epoch: [176/200] - Loss: 3.0905, Train Acc: 87.71%, Train F1: 0.8769, SSL Acc: 0.00%
+2025-05-28 07:39:00 - Epoch: [177/200] - Loss: 3.0967, Train Acc: 87.49%, Train F1: 0.8747, SSL Acc: 0.00%
+2025-05-28 07:41:41 - Epoch: [178/200] - Loss: 3.0961, Train Acc: 87.49%, Train F1: 0.8747, SSL Acc: 0.00%
+2025-05-28 07:44:15 - Epoch: [179/200] - Loss: 3.0900, Train Acc: 87.77%, Train F1: 0.8775, SSL Acc: 0.00%
+2025-05-28 07:46:34 - Epoch: [180/200] - Loss: 3.0949, Train Acc: 87.64%, Train F1: 0.8761, SSL Acc: 0.00%
+2025-05-28 07:49:08 - Epoch: [181/200] - Loss: 3.0903, Train Acc: 87.61%, Train F1: 0.8759, SSL Acc: 0.00%
+2025-05-28 07:51:38 - Epoch: [182/200] - Loss: 3.0871, Train Acc: 87.81%, Train F1: 0.8780, SSL Acc: 0.00%
+2025-05-28 07:53:55 - Epoch: [183/200] - Loss: 3.0882, Train Acc: 87.81%, Train F1: 0.8779, SSL Acc: 0.00%
+2025-05-28 07:56:26 - Epoch: [184/200] - Loss: 3.0861, Train Acc: 87.81%, Train F1: 0.8780, SSL Acc: 0.00%
+2025-05-28 07:58:58 - Epoch: [185/200] - Loss: 3.0846, Train Acc: 87.83%, Train F1: 0.8782, SSL Acc: 0.00%
+2025-05-28 08:01:19 - Epoch: [186/200] - Loss: 3.0862, Train Acc: 87.89%, Train F1: 0.8788, SSL Acc: 0.00%
+2025-05-28 08:03:46 - Epoch: [187/200] - Loss: 3.0848, Train Acc: 87.72%, Train F1: 0.8771, SSL Acc: 0.00%
+2025-05-28 08:06:18 - Epoch: [188/200] - Loss: 3.0857, Train Acc: 87.82%, Train F1: 0.8781, SSL Acc: 0.00%
+2025-05-28 08:09:00 - Epoch: [189/200] - Loss: 3.0872, Train Acc: 87.58%, Train F1: 0.8756, SSL Acc: 0.00%
+2025-05-28 08:11:25 - Epoch: [190/200] - Loss: 3.0813, Train Acc: 87.83%, Train F1: 0.8781, SSL Acc: 0.00%
+2025-05-28 08:13:57 - Epoch: [191/200] - Loss: 3.0817, Train Acc: 87.76%, Train F1: 0.8774, SSL Acc: 0.00%
+2025-05-28 08:16:26 - Epoch: [192/200] - Loss: 3.0822, Train Acc: 88.11%, Train F1: 0.8809, SSL Acc: 0.00%
+2025-05-28 08:18:56 - Epoch: [193/200] - Loss: 3.0828, Train Acc: 87.90%, Train F1: 0.8788, SSL Acc: 0.00%
+2025-05-28 08:21:33 - Epoch: [194/200] - Loss: 3.0817, Train Acc: 88.09%, Train F1: 0.8807, SSL Acc: 0.00%
+2025-05-28 08:24:10 - Epoch: [195/200] - Loss: 3.0838, Train Acc: 87.96%, Train F1: 0.8794, SSL Acc: 0.00%
+2025-05-28 08:26:34 - Epoch: [196/200] - Loss: 3.0782, Train Acc: 88.03%, Train F1: 0.8802, SSL Acc: 0.00%
+2025-05-28 08:29:07 - Epoch: [197/200] - Loss: 3.0795, Train Acc: 88.02%, Train F1: 0.8800, SSL Acc: 0.00%
+2025-05-28 08:31:34 - Epoch: [198/200] - Loss: 3.0755, Train Acc: 87.96%, Train F1: 0.8795, SSL Acc: 0.00%
+2025-05-28 08:33:52 - Epoch: [199/200] - Loss: 3.0790, Train Acc: 87.90%, Train F1: 0.8788, SSL Acc: 0.00%
+2025-05-28 08:34:40 - Training completed
+2025-05-28 08:34:54 - 
+=== TRAIN Evaluation ===
+2025-05-28 08:34:54 - Accuracy: 89.15% | F1: 0.8914
+2025-05-28 08:34:54 - Confusion Matrix:
+[[5407   76    4   43   22   58    1    8    4   67   41   12]
+ [ 138 4076    2  393   42  157   23    3   31   14   57    3]
+ [   9    0 5206    4    4    3   72   29    1   10    3  343]
+ [ 100  277    1 3397   10   95    8   59   48   22   53    7]
+ [  85   67    8    7 3664  183    0    8    1   48   43   31]
+ [ 134  137   14  138  176 3353    6    1   10   57   49   12]
+ [  10   10   68   35    0   14 4183   27    8   24   17   34]
+ [   6    1   33   51    5    4   26 3885  153   19   18    3]
+ [   4   38    6   72    1    5    9  200 4032    1   70    1]
+ [  90   10   16   39   39   53   13   13    8 3839    6   29]
+ [ 118  110    2   65   59   57   10   42  154   13 3564   10]
+ [  20    0  307    4    2    7   14    4    1   34    5 3855]]
+2025-05-28 08:34:57 - 
+=== VAL Evaluation ===
+2025-05-28 08:34:57 - Accuracy: 82.32% | F1: 0.8229
+2025-05-28 08:34:57 - Confusion Matrix:
+[[1077   26    3   24   16   15    3   12    5   29   17    4]
+ [  58  768    3  104   21   40    4    0   28    9   24    0]
+ [   7    1 1050    2    4    1   32    8    1    5    2  105]
+ [  24   71    3  645    6   27    8   23   25   12   24    5]
+ [  30   24    4    4  740   40    1    6    2   17   15    5]
+ [  33   36    4   28   57  687    4    1    2   13    8    3]
+ [   6    6   30    8    0    3  845   14    3   10    8   16]
+ [   3    1   19   18    2    1   17  752   65   10    7    6]
+ [   2   18    3   24    2    4    1   63  808    3   23    0]
+ [  33    8    7   11   15   24    7    7    3  760    2   13]
+ [  39   42    0   22   15   15   11   12   48    6  687    4]
+ [   8    0   94    3    3    2   15    4    0    8    4  771]]
+2025-05-28 08:35:00 - 
+=== TEST Evaluation ===
+2025-05-28 08:35:00 - Accuracy: 81.65% | F1: 0.8161
+2025-05-28 08:35:00 - Confusion Matrix:
+[[1066   35    5   22   19   27    3    7    2   26   15    3]
+ [  54  774    1  107   16   43    5    0   20    5   31    2]
+ [   2    0 1052    2    1    1   20   14    0   10    2  114]
+ [  27   82    4  612    4   30    8   31   25   15   32    4]
+ [  26   27    1    5  710   57    0    3    4   26   21    9]
+ [  45   50    4   29   52  636    6    4    9   13   17   10]
+ [   3    5   32   16    4    3  827   13    2   18    6   20]
+ [   4    1   22   23    1    2    9  765   46   14   14    0]
+ [   3   18    0   23    1    1    6   63  808    3   25    1]
+ [  32    3    3   16   19   16    9    7    7  766    2   11]
+ [  35   33    2   15   17   13   12   11   45    6  707    5]
+ [   3    0   93    1    3    4   12    1    0    5    1  788]]
+2025-05-28 08:35:03 - 
+=== VAL Evaluation ===
+2025-05-28 08:35:03 - Accuracy: 82.14% | F1: 0.8209
+2025-05-28 08:35:03 - Confusion Matrix:
+[[1054   27    4   18   22   22    3   11    8   30   27    5]
+ [  47  762    3  104   29   44    5    0   26    6   33    0]
+ [   5    1 1060    3    4    3   29   12    1    3    1   96]
+ [  18   81    2  621    8   28   11   26   29   16   30    3]
+ [  22   25    3    2  758   31    2    5    3   12   19    6]
+ [  27   32    4   26   71  679    4    3    3   11   13    3]
+ [   6    5   31    4    0    2  849   17    3    8   11   13]
+ [   6    0   21   14    4    0   10  750   75    8    8    5]
+ [   2   17    4   17    2    5    2   58  815    3   26    0]
+ [  31    8   11   12   22   27   10   10    4  741    3   11]
+ [  29   28    0   24   18   15   11   14   46    6  706    4]
+ [   6    1   92    2    5    4   15    3    1    6    4  773]]
+2025-05-28 08:35:06 - 
+=== TEST Evaluation ===
+2025-05-28 08:35:06 - Accuracy: 82.34% | F1: 0.8228
+2025-05-28 08:35:06 - Confusion Matrix:
+[[1053   36    6   21   23   24    4    7    3   28   22    3]
+ [  47  789    1   81   23   44    7    1   25    5   33    2]
+ [   3    0 1063    3    1    1   21   10    1    7    3  105]
+ [  21   93    4  599    7   32    6   30   34   15   30    3]
+ [  14   28    2    3  741   41    2    4    4   23   20    7]
+ [  28   53    4   31   63  641    4    4    8   11   19    9]
+ [   4    5   35    6    4    2  844   13    2   13    9   12]
+ [   3    1   20   16    2    1   10  769   55   10   13    1]
+ [   3   11    1   21    1    2    5   64  813    3   27    1]
+ [  25    6    5   17   25   11   11    7    6  767    3    8]
+ [  28   24    2   14   22   11   10    7   46    7  725    5]
+ [   2    0   93    0    3    6   14    1    0    3    1  788]]
+2025-05-28 08:35:06 - Full evaluation results saved to full_results.txt

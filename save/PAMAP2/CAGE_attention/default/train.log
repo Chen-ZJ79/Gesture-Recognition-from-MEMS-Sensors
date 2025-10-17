@@ -1,0 +1,9 @@
+2025-03-16 21:46:28 - TensorFlow version 2.18.0 available.
+2025-03-16 21:46:28 - PyTorch version 2.1.2 available.
+2025-03-16 21:46:28 - Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex .
+2025-03-16 21:47:29 - Epoch: [0/1] - loss:0.0003, train acc: 60.09%, train F1: 0.5921 | ssl acc: 21.70%
+2025-03-16 21:48:03 - => val acc (cls): 73.62%, val F1 (cls): 0.7333 / val acc (ssl): 21.74%
+2025-03-16 21:48:03 - => cls_loss: 0.8478 / ssl_loss: 3.2775
+2025-03-16 21:48:38 - => test acc: 70.06%, test F1: 0.6800 / ssl acc: 24.49%
+2025-03-16 21:49:11 - => test acc: 70.06%, test F1: 0.6800 / ssl acc: 23.64%
+2025-03-16 21:49:46 - => test acc: 73.62%, test F1: 0.7333 / ssl acc: 22.49%
