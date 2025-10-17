@@ -60,23 +60,6 @@ DS-CAN/
 └── README.md                         # This file
 ```
 
-## 🛠️ Installation
-
-### Prerequisites
-
-- Python 3.7+
-- PyTorch 1.8+
-- CUDA (optional, for GPU acceleration)
-
-### Dependencies
-
-```bash
-pip install torch torchvision torchaudio
-pip install numpy pandas scikit-learn
-pip install matplotlib seaborn
-pip install tqdm tensorboard
-```
-
 ## 🎯 Quick Start
 
 ### 1. Prepare Dataset
