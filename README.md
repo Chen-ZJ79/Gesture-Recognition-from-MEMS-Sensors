@@ -1,6 +1,6 @@
 # DS-CAN: Dual-Sensor Self-Supervised Contrastive Attention Network
 
-A PyTorch implementation of DS-CAN, a novel approach for Human Activity Recognition (HAR) that combines self-supervised contrastive learning with multi-head attention mechanisms for dual-sensor (accelerometer and gyroscope) data.
+This is the official implementation of ["Gesture Recognition from Sensors Using Dual-path Encoding and Attention" (ACM ICDIS, 2025)](https://dl.acm.org/doi/10.1145/3772326.3772337). It proposed a novel approach for Human Activity/Gesture Recognition that combines self-supervised contrastive learning with multi-head attention mechanisms for dual-sensor data.
 
 ## 🚀 Overview
 
@@ -8,7 +8,6 @@ DS-CAN is designed to improve human activity recognition by leveraging:
 - **Self-supervised contrastive learning** for better feature representation
 - **Multi-head attention mechanisms** for sensor fusion
 - **Dual-sensor processing** (accelerometer + gyroscope)
-- **Enhanced similarity matrices** combining cross-modal and same-modal similarities
 
 ## 📊 Supported Datasets
 
@@ -121,7 +120,7 @@ python train_baseline.py --model DeepConvLSTM --dataset DMG6
 | `--normalize` | Normalize data | `False` | Flag |
 | `--pretrain` | Pretraining mode | `False` | Flag |
 
-### Dataset Configuration
+### Dataset Augmentation
 
 Update the dataset paths in `dataset/HAR_dataset.py`:
 
@@ -133,20 +132,13 @@ if dataset == 'DMG6':
     self.window_width = 36
 ```
 
-## 🧠 Model Architectures
+## 🧠 Model Overviews
 
-### DS-CAN Models
+### DS-CAN Models and ablation studies
 
 1. **DS_CAN**: Main model with multi-head attention and improved contrastive loss
 2. **DS_CAN_contrastive**: Enhanced version with improved contrastive loss
 3. **DS_CAN_attentonly**: Attention-only version without contrastive learning
-
-### Key Features
-
-- **Dual-sensor processing**: Separate encoders for accelerometer and gyroscope data
-- **Multi-head attention**: Fuses features from both sensors
-- **Contrastive learning**: Self-supervised learning with similarity matrices
-- **Temperature scaling**: Learnable temperature parameter for contrastive loss
 
 ### Baseline Models
 
@@ -174,47 +166,11 @@ if dataset == 'DMG6':
 
 ### Visualization
 
-The training scripts automatically generate:
 - **Training curves**: Loss and accuracy over epochs
 - **Feature visualizations**: 2D PCA plots of SSL features
 - **Similarity matrices**: Cross-modal and same-modal similarities
 - **TensorBoard logs**: Detailed training metrics
 
-## 🔧 Advanced Usage
-
-### Custom Dataset
-
-To add a new dataset:
-
-1. Create dataset class in `dataset/` directory
-2. Add dataset configuration in `HAR_dataset.py`
-3. Update `configs.py` with new dataset option
-
-### Model Customization
-
-To modify model architecture:
-
-1. Edit model files in `models/` directory
-2. Adjust hyperparameters in `configs.py`
-3. Update training scripts if needed
-
-### Hyperparameter Tuning
-
-Key hyperparameters to tune:
-- `--lambda_ssl`: Balance between SSL and classification loss
-- `--proj_dim`: Dimension of projection space
-- `--num_heads`: Number of attention heads
-- `--learning_rate`: Learning rate for optimization
-- `--window_width`: Temporal window size
-
-## 📝 Results
-
-The models automatically save:
-- **Best model**: `best.pth` (highest validation F1-score)
-- **Final model**: `final.pth` (after all epochs)
-- **Training logs**: `train.log`
-- **Results**: `result` file with metrics
-- **Visualizations**: Feature plots and similarity matrices
 
 ## 🙏 Acknowledgments
 
