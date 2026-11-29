@@ -2,14 +2,14 @@
 
 This is the official implementation of ["Gesture Recognition from Sensors Using Dual-path Encoding and Attention" (ACM ICDIS, 2025)](https://dl.acm.org/doi/10.1145/3772326.3772337). It proposed a novel approach for Human Activity/Gesture Recognition that combines self-supervised contrastive learning with multi-head attention mechanisms for dual-sensor data.
 
-## 🚀 Overview
+##  Overview
 
 DS-CAN is designed to improve human activity recognition by leveraging:
 - **Self-supervised contrastive learning** for better feature representation
 - **Multi-head attention mechanisms** for sensor fusion
 - **Dual-sensor processing** (accelerometer + gyroscope)
 
-## 📊 Supported Datasets
+##  Supported Datasets
 
 | Dataset | Description | Sensors | Activities | Sampling Rate |
 |---------|-------------|---------|------------|---------------|
@@ -25,7 +25,7 @@ DS-CAN is designed to improve human activity recognition by leveraging:
 - **UCI-HAR**: [https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones)
 - **PAMAP2**: [https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring](https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring)
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 DS-CAN/
@@ -58,8 +58,6 @@ DS-CAN/
 ├── configs.py                       # Configuration parameters
 └── README.md                         # This file
 ```
-
-## 🎯 Quick Start
 
 ### 1. Prepare Dataset
 
@@ -101,8 +99,6 @@ python train_baseline.py --model LSTM --dataset DMG6
 python train_baseline.py --model DeepConvLSTM --dataset DMG6
 ```
 
-## ⚙️ Configuration
-
 ### Key Parameters
 
 | Parameter | Description | Default | Options |
@@ -132,14 +128,6 @@ if dataset == 'DMG6':
     self.window_width = 36
 ```
 
-## 🧠 Model Overviews
-
-### DS-CAN Models and ablation studies
-
-1. **DS_CAN**: Main model with multi-head attention and improved contrastive loss
-2. **DS_CAN_contrastive**: Enhanced version with improved contrastive loss
-3. **DS_CAN_attentonly**: Attention-only version without contrastive learning
-
 ### Baseline Models
 
 - **BaselineCNN**: Simple CNN architecture
@@ -147,32 +135,7 @@ if dataset == 'DMG6':
 - **DeepConvLSTM**: Deep convolutional LSTM
 - **LSTMConvNet**: Hybrid LSTM-CNN architecture
 
-## 📈 Training and Evaluation
-
-### Training Process
-
-1. **Data Loading**: Loads sensor data with specified window size
-2. **Feature Extraction**: Dual encoders process accelerometer and gyroscope data
-3. **Attention Fusion**: Multi-head attention combines features
-4. **Contrastive Learning**: Self-supervised learning with similarity matrices
-5. **Classification**: Supervised classification with cross-entropy loss
-
-### Evaluation Metrics
-
-- **Accuracy**: Classification accuracy percentage
-- **F1-Score**: Weighted F1-score
-- **Confusion Matrix**: Detailed classification results
-- **SSL Similarity**: Positive/negative similarity statistics
-
-### Visualization
-
-- **Training curves**: Loss and accuracy over epochs
-- **Feature visualizations**: 2D PCA plots of SSL features
-- **Similarity matrices**: Cross-modal and same-modal similarities
-- **TensorBoard logs**: Detailed training metrics
-
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 This work is mainly based on the following research:
 
